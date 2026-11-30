@@ -84,6 +84,14 @@ Datos clave (Español):
 - [X](https://x.com/tookieapp)
 - [LinkedIn](https://www.linkedin.com/company/tookieapp)
 
+## Guides
+
+- [How to stop impulse buying (on your phone, at night, on Amazon)](https://tookieapps.com/guides/how-to-stop-impulse-buying/): To stop impulse buying, make buying slower: remove saved cards, wait at least 24 hours before checkout, and put a pause in front of the shopping apps that tempt you. Willpower alone rarely works; small bits of friction at the moment of buying do.
+- [How to track your spending without linking your bank account](https://tookieapps.com/guides/track-spending-without-linking-your-bank/): You can track your spending without giving any app your bank login: use your bank’s own spending tab, download your transactions to a spreadsheet, or use an expense tracker where you add purchases yourself. Manual entry takes a few seconds per purchase and, for many people, that moment is what makes them notice where their money goes.
+- [How many hours of work does it cost? Work it out before you buy](https://tookieapps.com/guides/hours-of-work-calculator/): Divide the price by what you take home per hour of work: hours of work = price ÷ take-home pay per hour. A US$300 pair of headphones, for someone who keeps US$20 an hour after tax, costs 15 hours of work, or almost two working days.
+- [How to save for a trip when you always end up spending everything](https://tookieapps.com/guides/save-for-a-trip/): Save on payday, not at the end of the month: decide what the trip costs, divide it by the paychecks you have left, and move that amount out as soon as you’re paid. Whatever is left at the end of the month rarely survives; money that is already set aside usually does.
+- [Budget apps compared: which one fits you (2026)](https://tookieapps.com/guides/budget-apps-compared/): If you want your bank synced and a full picture of your money, look at Monarch, Copilot Money or YNAB, at about US$95 to US$109 a year. If you’d rather not link your bank, Goodbudget and the free EveryDollar are manual, and Tookie is a manual iPhone tracker built around spending less and stopping impulse buys.
+
 ## Optional
 
 - [Full text of the site (llms-full.txt)](https://tookieapps.com/llms-full.txt)

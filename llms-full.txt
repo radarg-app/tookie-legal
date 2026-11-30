@@ -1034,3 +1034,209 @@ support@tookieapps.com
 # Contacto / Contact
 
 support@tookieapps.com
+
+# Guides
+
+## How to stop impulse buying (on your phone, at night, on Amazon)
+
+https://tookieapps.com/guides/how-to-stop-impulse-buying/
+
+To stop impulse buying, make buying slower: remove saved cards, wait at least 24 hours before checkout, and put a pause in front of the shopping apps that tempt you. Willpower alone rarely works; small bits of friction at the moment of buying do.
+
+### Why impulse buys happen
+
+Most impulse purchases happen when buying takes one tap and you are bored, tired or stressed. Late at night is the classic moment: self-control is low and the store is in your pocket.
+The fix is not to try harder. It is to put a short pause between wanting something and paying for it, so the urge has time to pass.
+
+### 7 steps that work
+
+- Remove saved cards from Amazon, Shein, Temu and your browser, and turn off one-click buying. Typing a card number gives you a moment to change your mind.
+- Use a waiting rule. Put the item in your cart or a note and wait 24 hours (a week for anything big). If you still want it, buy it.
+- Turn off store notifications and unsubscribe from sale emails. Many late-night sessions start with a "today only" message.
+- Put a pause in front of shopping apps. A 2023 study in PNAS found that a short pause before opening an app made people open it less (Grüning, Riedel and Lorenz-Spreen). You can do this for free with Screen Time (below) or with an app.
+- Translate the price into hours of work. "$120" is abstract; "6 hours of my Saturday" is not. See how to work out hours of work.
+- See your running total. People underestimate what they have already spent. Seeing "you've spent $240 on clothes this month" right after a purchase makes the next one less automatic.
+- Give the money a job. A named goal (a trip, an emergency fund) makes skipping a purchase feel like progress, not a loss.
+
+### The free way on iPhone: Screen Time
+
+iPhone can limit shopping apps without installing anything:
+- Open Settings → Screen Time and tap App Limits (on iOS 27 it’s called Time Allowances).
+- Add Amazon, Shein, Temu and the stores that tempt you, with a limit of 1 minute a day.
+- Set a Screen Time passcode, ideally one someone else chooses. Without it, a limit can just be ignored.
+It works, but it’s easy to switch off, and it doesn’t tell you what you saved by waiting. The exact menus change between iOS versions: Apple explains them in its Screen Time guide.
+
+### Apps that add a pause before you buy
+
+If Screen Time is too easy to get around, an app can add the pause for you. They work in different ways:
+- A pause when you open a shopping app. General apps like one sec and Opal do this for any app you pick. Tookie does it inside an expense tracker: with Shopping block (a Tookie+ feature) you choose the stores, and opening one shows a Tookie screen with a single button, "I'll wait". It can't be unlocked from that screen; you change your decision in Tookie. It uses Apple's Screen Time, and Tookie never sees which apps you have.
+- A waiting list for things you want. Apps like CartPause hold an item for 24 to 72 hours before you decide. Tookie's "Should I buy it?" (free) has "I'll think about it tomorrow", which asks you the next day if you still want it.
+- A budget that shows the trade-off. Apps like YNAB make every purchase a choice between categories.
+Pick by where your impulse buys happen: on your phone, a pause app; when you see something and want it now, a waiting list; when you just don't know where the money goes, a tracker with a running total.
+
+### How Tookie helps (honestly)
+
+Tookie is an iPhone expense tracker designed to help you spend less, not just to keep records. On the free plan you log every expense, see your running total per category, and use "Should I buy it?" to see how many hours of work something costs and how much of your goal it would cover. Shopping block, which pauses the stores you choose, is part of Tookie+ (US$5.99 a month or US$39.99 a year, with a 3-day free trial for new subscribers).
+Who it's not for: if you want your bank transactions imported automatically, Tookie isn't it. It doesn't connect to your bank; you add expenses by hand or with a photo of the receipt.
+
+### What is the 24-hour rule for impulse buying?
+
+Before buying something you didn’t plan, put it in your cart or a note and wait 24 hours. If you still want it the next day, buy it. Most impulse urges fade within a day.
+
+### Can I block Amazon on my iPhone?
+
+Yes. In Settings → Screen Time → App Limits (Time Allowances on iOS 27), give Amazon a 1-minute limit and set a Screen Time passcode so the limit can’t just be ignored. Menu names change between iOS versions, so check Apple’s Screen Time guide for yours.
+
+### Is there an app that pauses shopping apps?
+
+Yes. one sec and Opal add a pause before any app you choose. Tookie’s Shopping block (Tookie+) does it inside an expense tracker, with a single “I’ll wait” button and a count of how many times you chose to wait.
+
+## How to track your spending without linking your bank account
+
+https://tookieapps.com/guides/track-spending-without-linking-your-bank/
+
+You can track your spending without giving any app your bank login: use your bank’s own spending tab, download your transactions to a spreadsheet, or use an expense tracker where you add purchases yourself. Manual entry takes a few seconds per purchase and, for many people, that moment is what makes them notice where their money goes.
+
+### Three ways, from least effort to most control
+
+- Your bank’s own app. Many banks already group spending by category. Turn on an alert for every purchase and use one card for everyday spending.
+- A spreadsheet. Download your transactions as a CSV once a week, paste them into Google Sheets or Excel, add a category column and total it. About 10 minutes a week, and nothing connects to your bank.
+- A manual expense tracker. You add each purchase on your phone, by hand or with a photo of the receipt. It works with cash, any bank and any currency.
+
+### Apps that work without a bank connection
+
+Prices as listed on each company’s site, checked on November 30, 2026. Check their sites before you subscribe.
+App | Free plan | Paid plan | Good for | 
+Goodbudget | 20 envelopes, 1 account, 2 devices | US$10/month or US$80/year (source) | Envelope budgeting, couples | 
+EveryDollar | Manual zero-based budget, no time limit | US$17.99/month or US$79.99/year, adds bank sync (source) | Ramsey’s zero-based method | 
+YNAB | 34-day trial | US$14.99/month or US$109/year (source); bank sync is optional | A strict "every dollar has a job" method | 
+Tookie | Unlimited expenses and income, 5 receipt scans a month, budgets, 1 savings goal | Tookie+: US$5.99/month or US$39.99/year, 3-day free trial | Spending less and stopping impulse buys, on iPhone |
+
+### How to make manual tracking stick
+
+- Log it before you put your phone away. The cashier moment is the easiest time; waiting until evening is how gaps start.
+- Snap the receipt if typing feels slow. In Tookie, AI reads the store, amount, date and category from the photo, and you check them before saving. The photo isn’t stored.
+- Keep few categories. Food, transport, home, fun and "other" are enough to start.
+- Review once a week. Five minutes on Sunday to look at the week catches what you forgot.
+
+### Is linking your bank unsafe?
+
+Most big budgeting apps connect through aggregators such as Plaid, which don’t share your password with the app. It isn’t reckless, but it does mean a company can read every transaction. If you would rather decide what goes in, a manual tracker keeps that choice with you. Tookie doesn’t connect to your bank, cards or digital wallets, doesn’t sell your data and doesn’t show ads.
+
+### Which budget apps don’t require a bank account?
+
+Goodbudget and the free version of EveryDollar are manual by design, YNAB lets you add accounts by hand, and Tookie never connects to your bank: you add expenses by hand or with a photo of the receipt.
+
+### Does Rocket Money work without linking a bank?
+
+No. Rocket Money is built on reading your transactions, so you need to link at least one account. If you don’t want to, use a manual tracker instead.
+
+### Is manual expense tracking worth it?
+
+For many people, yes: typing or snapping each purchase takes a few seconds and makes you notice the spending as it happens, which an automatic feed doesn’t.
+
+## How many hours of work does it cost? Work it out before you buy
+
+https://tookieapps.com/guides/hours-of-work-calculator/
+
+Divide the price by what you take home per hour of work: hours of work = price ÷ take-home pay per hour. A US$300 pair of headphones, for someone who keeps US$20 an hour after tax, costs 15 hours of work, or almost two working days.
+
+### The formula
+
+Hours of work = price ÷ your take-home pay per hour.
+- Paid by the hour: use your hourly pay after taxes.
+- Paid a salary: take-home pay for the month ÷ hours you work in a month. With 5 days a week of 8 hours, that’s about 173 hours a month (40 × 52 ÷ 12).
+Use take-home pay, not your gross salary: it’s the money you actually spend.
+
+### Worked examples
+
+Purchase | Price | At US$15/hour | At US$20/hour | At US$30/hour | 
+Takeout dinner | US$45 | 3 hours | 2.3 hours | 1.5 hours | 
+Sneakers | US$120 | 8 hours | 6 hours | 4 hours | 
+Headphones | US$300 | 20 hours | 15 hours | 10 hours | 
+New phone | US$1,000 | 66.7 hours | 50 hours | 33.3 hours | 
+Hourly amounts are take-home pay. The examples are illustrative.
+
+### What the same money could become
+
+The other cost of a purchase is what that money could have grown into. With a 10% yearly return, a common long-run assumption for a broad stock index (not a promise), US$300 left invested would be worth about US$778 after 10 years and about US$2,018 after 20 (300 × 1.110 and 300 × 1.120).
+Researchers call skipping this thought "opportunity cost neglect": when we shop, we rarely think about what else the money could do (Frederick et al., 2009).
+These figures are estimates for information only, not financial advice.
+
+### Seeing it automatically before you buy
+
+You can do the maths on your phone’s calculator each time, or use a tool that does it for you. Tookie’s "Should I buy it?" (free on iPhone) takes the price and shows how many hours of work it costs, based on the salary you enter, what that money could be worth invested and how much of your goal it would cover. Then you choose: buy it, "I won’t buy it" (the money goes to Money saved or a goal) or "I’ll think about it tomorrow".
+There is also a quick calculator on Tookie’s home page.
+
+### How do I calculate how many hours I need to work to buy something?
+
+Divide the price by your take-home pay per hour. If you earn a salary, divide your monthly take-home pay by the hours you work in a month (about 173 for a 40-hour week) to get your hourly figure first.
+
+### Should I use my gross or net pay?
+
+Net (take-home) pay. Taxes are money you never get to spend, so gross pay makes purchases look cheaper than they are.
+
+## How to save for a trip when you always end up spending everything
+
+https://tookieapps.com/guides/save-for-a-trip/
+
+Save on payday, not at the end of the month: decide what the trip costs, divide it by the paychecks you have left, and move that amount out as soon as you’re paid. Whatever is left at the end of the month rarely survives; money that is already set aside usually does.
+
+### Five steps
+
+- Put a price on the trip. Flights, stay, food and a buffer. "Japan in October, US$3,000" works; "a trip someday" doesn’t.
+- Work out the amount per paycheck. US$3,000 over 10 months is US$300 a month, or US$150 per paycheck if you’re paid twice a month.
+- Move it on payday. Into a separate savings account, ideally at another bank so it’s not one tap away.
+- Find where it comes from. Track a month of spending and pick the category where you overspend most. That’s usually where the trip money is.
+- See your progress. A goal you can see filling up is easier to protect than a balance you never look at.
+
+### When something tempts you
+
+Before an unplanned purchase, compare it with the trip: "these US$120 sneakers are 4% of Japan". It turns a vague "I shouldn’t" into a clear trade-off. If you decide not to buy, put that money straight into the trip fund, so the choice shows up as progress.
+
+### Doing it with Tookie
+
+In Tookie (iPhone), a savings goal has a name and an amount and moves forward with your contributions or with what’s left over each month. "Should I buy it?" shows how much of your goal a purchase would cover, and "I won’t buy it" can send that money to the goal. The free plan includes one goal; Tookie+ has unlimited goals.
+
+### How much should I save each month for a trip?
+
+Divide the total cost of the trip by the number of months until you go. US$3,000 in 10 months is US$300 a month. If that’s too much, push the date back or start with a cheaper version of the trip.
+
+## Budget apps compared: which one fits you (2026)
+
+https://tookieapps.com/guides/budget-apps-compared/
+
+If you want your bank synced and a full picture of your money, look at Monarch, Copilot Money or YNAB, at about US$95 to US$109 a year. If you’d rather not link your bank, Goodbudget and the free EveryDollar are manual, and Tookie is a manual iPhone tracker built around spending less and stopping impulse buys.
+
+### Side by side
+
+Prices as listed on each company’s site, checked on November 30, 2026. Promotions change often; check before you subscribe. We make Tookie, so read our row with that in mind.
+App | Price | Free plan | Links your bank | Best for | 
+YNAB | US$14.99/month or US$109/year (source) | 34-day trial | Optional | A hands-on "every dollar has a job" method | 
+Monarch | US$14.99/month or US$99.99/year for Core (source) | Trial | Yes | Couples and a full view of accounts and investments | 
+Copilot Money | About US$95 to US$119/year depending on the offer (source) | 1-month trial | Yes | Apple users who want automatic categories | 
+Rocket Money | Free; Premium is a monthly price you choose within a range (source) | Yes | Required | Finding and cancelling subscriptions | 
+EveryDollar | Free; Premium US$17.99/month or US$79.99/year (source) | Yes, manual | Premium only | Ramsey’s zero-based budget | 
+Goodbudget | Free; Premium US$10/month or US$80/year (source) | Yes, 20 envelopes | Premium only | Envelope budgeting, couples | 
+Tookie | Free; Tookie+ US$5.99/month or US$39.99/year, 3-day free trial | Yes: unlimited expenses, 5 scans a month, budgets, 1 goal | Never | Spending less and stopping impulse buys, on iPhone |
+
+### How to pick
+
+- You want everything automatic: Monarch or Copilot Money. Copilot has no Android app; Monarch works on iPhone, Android and the web.
+- You want a strict method and don’t mind effort: YNAB.
+- You want it free and manual: Goodbudget or the free EveryDollar.
+- You want to find forgotten subscriptions: Rocket Money, which needs your bank linked.
+- You want to spend less on impulse, on iPhone, without linking your bank: Tookie.
+
+### Where Tookie is different, and where it isn’t
+
+Most budget apps show you what you already spent. Tookie adds tools for the moment before you buy: "Should I buy it?" (hours of work and what the money could become) and, with Tookie+, Shopping block, a pause in front of the shopping apps you choose. Its features are inspired by published behavioral science studies, and Nara, the app’s character, keeps you company with streaks and achievements.
+Where the others are better: Tookie doesn’t import bank transactions, doesn’t track investments the way Monarch or Copilot do, and is only on iPhone. If any of those matter to you, pick one of the others.
+
+### What is the cheapest budget app?
+
+Goodbudget and EveryDollar have free plans that work without a bank. Among paid plans in this list, Tookie+ is the cheapest at US$39.99 a year; YNAB, Monarch and Copilot are around US$95 to US$119 a year.
+
+### Is YNAB or Monarch better for spending less?
+
+YNAB makes you plan before you spend, which helps if you’ll do the work. Monarch shows a clearer full picture of your money. If your problem is impulse buys, a tool that adds a pause before buying may help more than either.
