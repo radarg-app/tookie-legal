@@ -19,7 +19,7 @@ Free to start · 3-day Tookie+ free trial · 16 languages
 
 ## Tookie at a glance
 
-Tookie is a personal finance app for iPhone that helps you track your spending and save money. On the free plan you log up to 15 expenses and income entries a week, by hand or with a photo of the receipt, which AI reads for you, and set up your first savings goal. With Tookie+, the paid plan, you add budgets by category, “Should I buy it?” (how many hours of work a purchase costs you), Shopping block, fixed costs and installments that log themselves, and your net worth. Its features are inspired by behavioral science studies, and Nara, the app’s helper, keeps you company along the way.
+Tookie is a personal finance app for iPhone that helps you track your spending and save money. On the free plan you log all your expenses and income, by hand or with a photo of the receipt, which AI reads for you, and you also get budgets, “Should I buy it?” (how many hours of work a purchase costs you), your net worth and your first savings goal. With Tookie+, the paid plan, you add unlimited scans, a budget for every category, unlimited fixed costs and goals, Shopping block and iPhone widgets. Its features are inspired by behavioral science studies, and Nara, the app’s helper, keeps you company along the way.
 
 - What it is: A personal finance app to track your expenses and income, set budgets, save for your goals and see your net worth.
 - Who it’s for: People who want to know where their money goes, buy less on impulse and save for something specific, without spreadsheets.
@@ -41,21 +41,21 @@ Tookie is a personal finance app for iPhone that helps you track your spending a
 Know where your money goes, buy less on impulse and reach what you want.
 
 - Know where your money goes: Every expense lands in its category, and when you save it you see how much you’ve spent there this month. The Summary tells you how much you have left.
-- Buy less on impulse: With Tookie+, see how many hours of work a purchase costs before you make it and put the stores that tempt you on pause. If you’re not sure, sleep on it, on the free plan too.
-- Reach your goals: Put an amount on what you want, a trip or an emergency fund, and see how much you still need. With Tookie+, what you decide not to spend can go straight to a goal.
+- Buy less on impulse: Before you buy, see how many hours of work it costs, or sleep on it. With Tookie+, put the stores that tempt you on pause.
+- Reach your goals: Put an amount on what you want, a trip or an emergency fund, and see how much you still need. What you decide not to spend can go straight to a goal.
 - A habit that lasts, guilt-free: Your streak gets one rest day a week, the weekly review is a single question per purchase, and the month’s wrap-up leaves you just one thing to try.
 
 ## Everything Tookie does
 
 The app’s features, one by one, and which are free and which come with Tookie+.
 
-### Log an expense in seconds (Free and Tookie+)
+### Log an expense in seconds (Free)
 
 Tap +, type the amount on the app’s keypad and pick a category. Income works the same way, and every transaction can be in any of 38 currencies.
 
 - When you save, you see how much you’ve spent in that category this month.
 - Expenses shows every transaction, day by day: swipe a row to edit or delete it.
-- Free plan: 15 expenses and income entries a week, renewed every Monday. With Tookie+, unlimited.
+- Unlimited on every plan, including installment purchases and future dates.
 
 ### Scan receipts with AI (Free and Tookie+)
 
@@ -65,12 +65,12 @@ Snap the receipt, or pick a screenshot of an online purchase from your gallery: 
 - The photo is only used to read the receipt and isn’t stored by Tookie.
 - Free plan: 5 scans a month. With Tookie+, unlimited.
 
-### Before you buy, see what it really costs (Free and Tookie+)
+### Before you buy, see what it really costs (Free)
 
-“Should I buy it?” is a Tookie+ tool: enter the price and see how many hours of work it costs, what that money could be worth invested and how much of your goal it would cover.
+Enter the price and see how many hours of work it costs, what that money could be worth invested and how much of your goal it would cover.
 
 - “I won’t buy it” adds what you didn’t spend to Money saved or to a goal.
-- “I’ll think about it tomorrow”, on the free plan too, asks you the next day if you still want it.
+- “I’ll think about it tomorrow” asks you the next day if you still want it.
 - Hours are based on the salary you enter in Profile → Salary.
 
 ### Put the stores that tempt you on pause (Tookie+)
@@ -81,11 +81,12 @@ With Shopping block, a Tookie+ feature, you choose the shopping apps you’d rat
 - To change your mind you go back to Tookie: the block screen can’t unlock the store.
 - It uses Apple’s Screen Time, and Tookie never sees which apps you have.
 
-### Budgets that warn you ahead of time (Tookie+)
+### Budgets that warn you ahead of time (Free and Tookie+)
 
-With Tookie+ you decide how much you want to spend in each category, in money or in number of purchases, and Tookie warns you before you go over.
+Decide how much you want to spend this month and in each category, and Tookie warns you before you go over.
 
-- If a month gets tight, raise it just for that month or move money from another category.
+- Free plan: a limit for the whole month and up to 3 by category. With Tookie+, every category, also in number of purchases.
+- With Tookie+, if a month gets tight, raise it just for that month or move money from another category.
 - After 60 days of use, it compares each month with your usual, even if you went over.
 
 ### Savings goals and net worth (Free and Tookie+)
@@ -93,7 +94,7 @@ With Tookie+ you decide how much you want to spend in each category, in money or
 Give what you want a name and an amount, and see how much you still need. Each goal moves forward with your contributions or with what’s left over each month.
 
 - Goals on the free plan: 1. With Tookie+, as many as you want.
-- With Tookie+, the Net worth tab adds up your savings, investments and debts: what you own minus what you owe.
+- The Net worth tab adds up your savings, investments and debts: what you own minus what you owe. With Tookie+, your own categories and US accounts.
 - Each debt shows how much you’ve paid off.
 
 ### Weekly review and monthly wrap-up (Free)
@@ -109,7 +110,7 @@ Every day you open Tookie adds to your streak, with one rest day a week. With ac
 
 - The flame changes color: blue from 5 days and purple from 15.
 - 47 achievements and 59 accessories, 16 of which you can wear without earning anything.
-- Streaks are for everyone, and your first expense earns Nara a hoodie as a gift. Achievements and the rest of the accessories come with Tookie+.
+- Streaks and achievements are for everyone, and your first expense earns Nara a hoodie as a gift. Every achievement unlocks an accessory she wears one at a time; with Tookie+, mix them and use the 16 free ones.
 
 ### How many hours of work does it cost?
 
@@ -123,9 +124,9 @@ An estimate for information only, assuming a 10% annual return. It isn’t finan
 - 16 languages: English, Spanish, Portuguese, French, German, Italian, Chinese, Japanese, Korean and more.
 - 38 currencies: Each expense in its own currency; totals in your main currency at today’s exchange rate.
 - Hide balances: Tap the eye and every amount is covered, for when you’re in public.
-- Fixed costs and installments (Tookie+): Rent or a subscription logs itself every month, and an installment purchase adds one installment a month until it’s paid off.
-- Compound interest and exchange rates (Tookie+): See how your money grows over the years and convert an amount to another currency.
-- Your expected paycheck (Tookie+): Enter how much you earn and on which day, and Tookie notes it as expected income for you to confirm.
+- Fixed costs and installments (Free and Tookie+): Rent or a subscription logs itself every month (3 on the free plan, unlimited with Tookie+), and an installment purchase adds one installment a month until it’s paid off.
+- Compound interest and exchange rates: See how your money grows over the years and convert an amount to another currency.
+- Your expected paycheck: Enter how much you earn and on which day, and Tookie notes it as expected income for you to confirm.
 - Reminders from Nara: What matters, without flooding you: choose them by topic in Profile → Notifications.
 - Weather on your Summary: If you like, the Summary sky shows the weather where you are, using your approximate location.
 - Tookie tour: Nara walks you through the app one button at a time. Watch it again anytime from Profile.
@@ -146,7 +147,7 @@ These are academic references: the authors and their universities do not endorse
 
 Nara is Tookie’s helper. Her face changes with how your month is going, she celebrates your achievements and keeps you company throughout the app, without ever scolding you.
 
-The app has 59 accessories to dress her your way, one per spot. Your first expense earns her a hoodie as a gift; the rest comes with Tookie+.
+The app has 59 accessories to dress her your way. Your first expense earns her a hoodie, and each achievement another one, worn one at a time; with Tookie+, mix them, one per spot.
 
 ## Start in three steps
 
@@ -162,14 +163,14 @@ Start for free. When you want more, Tookie+ adds every tool, with a 3-day free t
 
 The essentials to know where your money goes.
 
-- Log expenses and income: 15 a week, with history and filters
+- Unlimited expenses and income, with installments, history and filters
 - AI receipt scanning: 5 a month
+- Budgets: a limit for the month and 3 by category
+- “Should I buy it?”, compound interest, exchange rates and Money saved
+- Net worth: what you own minus what you owe
+- Savings goals: 1, and fixed costs: 3
 - Custom categories: 3 for expenses and 3 for income
-- Savings goals: 1
-- “I’ll think about it tomorrow”: set a purchase aside and Tookie asks you about it the next day
-- Weekly review and monthly wrap-up
-- Streak with one rest day a week
-- A hoodie for Nara, a gift for your first expense
+- Weekly review, monthly wrap-up, streak and achievements
 - 38 currencies and 16 languages
 
 ### Tookie+
@@ -181,15 +182,13 @@ Every tool to save more and think before you buy.
 
 3-day free trial for new subscribers
 
-- Unlimited expenses, income and receipt scans
-- Unlimited categories and goals
-- Budgets by category, with a heads-up before you go over
-- “Should I buy it?”, compound interest, exchange rates and Money saved
+- Unlimited receipt scans
+- A budget for every category, also in number of purchases
+- Unlimited goals, categories and fixed costs
 - Shopping block
-- Fixed costs, installments and your salary, logged for you
-- Net worth: what you own minus what you owe
+- Your full net worth: your own categories and US accounts
 - iPhone widgets
-- Achievements, medals and accessories for Nara
+- Mix and match Nara’s accessories, plus 16 more
 
 If it’s your first time with Tookie+, both plans start with a 3-day free trial: cancel at least 24 hours before it ends and you won’t be charged. Cancel anytime from your Apple account; cancellation takes effect at the end of the period you already paid for.
 
@@ -199,11 +198,11 @@ Prices in US dollars. Your store shows the price in your currency, which may var
 
 ### Is Tookie free?
 
-Yes, Tookie is free to start. On the free plan you log up to 15 expenses and income entries a week, use your history and filters, scan 5 receipts a month and set up your first savings goal. Tookie+ is the paid plan, with the rest of the tools.
+Yes, Tookie is free to start. On the free plan you log all your expenses and income, use budgets, “Should I buy it?” and your net worth, scan 5 receipts a month and set up your first savings goal. Tookie+ is the paid plan, with the rest of the tools.
 
 ### What does Tookie+ include and how much is it?
 
-Tookie+ costs US$39.99 a year or US$5.99 a month. If it’s your first time with Tookie+, both plans start with a 3-day free trial. It adds unlimited expenses, income and scans, budgets, “Should I buy it?”, Shopping block, fixed costs and installments, your net worth, unlimited goals and categories, iPhone widgets, and achievements and accessories for Nara. Your store shows the price in your currency.
+Tookie+ costs US$39.99 a year or US$5.99 a month. If it’s your first time with Tookie+, both plans start with a 3-day free trial. It adds unlimited scans, a budget for every category, unlimited goals, categories and fixed costs, Shopping block, your own net worth categories and US accounts, iPhone widgets, and mixing Nara’s accessories. Your store shows the price in your currency.
 
 ### How do I cancel Tookie+?
 
@@ -243,7 +242,7 @@ It’s a Tookie+ feature that puts the shopping apps you choose on pause. If you
 
 ### Who is Nara?
 
-Nara is Tookie’s helper. She keeps you company throughout the app, her face changes with how your month is going, she celebrates your achievements and she walks you through it in the Tookie tour. Your first expense earns her a hoodie, on any plan. With Tookie+ you can dress her up all the way: 16 accessories are ready to wear and the rest you earn with achievements.
+Nara is Tookie’s helper. She keeps you company throughout the app, her face changes with how your month is going, she celebrates your achievements and she walks you through it in the Tookie tour. On any plan, your first expense earns her a hoodie and each achievement another accessory, worn one at a time. With Tookie+ you mix them, one per spot, and get 16 more ready to wear.
 
 ### How is Tookie different from other expense trackers?
 
@@ -269,7 +268,7 @@ Gratis para empezar · 3 días de prueba de Tookie+ · 16 idiomas
 
 ## Tookie en pocas palabras
 
-Tookie es una app de finanzas personales para iPhone que te ayuda a controlar tus gastos y a ahorrar. Con el plan gratis cargás hasta 15 gastos e ingresos por semana, a mano o con una foto del ticket, que lee una IA, y armás tu primera meta de ahorro. Con Tookie+, el plan pago, sumás presupuestos por categoría, «¿Lo compro?» (cuántas horas de trabajo te cuesta una compra), el Bloqueo de compras, gastos fijos y cuotas que se cargan solos, y tu patrimonio. Sus funciones se inspiran en estudios de ciencia del comportamiento y te acompaña Nara, la ayudante de la app.
+Tookie es una app de finanzas personales para iPhone que te ayuda a controlar tus gastos y a ahorrar. Con el plan gratis cargás todos tus gastos e ingresos, a mano o con una foto del ticket, que lee una IA, y además tenés presupuestos, «¿Lo compro?» (cuántas horas de trabajo te cuesta una compra), tu patrimonio y tu primera meta de ahorro. Con Tookie+, el plan pago, sumás escaneos sin límite, un tope para cada categoría, gastos fijos y metas sin límite, el Bloqueo de compras y widgets en el iPhone. Sus funciones se inspiran en estudios de ciencia del comportamiento y te acompaña Nara, la ayudante de la app.
 
 - Qué es: Una app de finanzas personales para llevar tus gastos e ingresos, armar presupuestos, ahorrar para tus metas y ver tu patrimonio.
 - Para quién: Para quien quiere saber a dónde va su dinero, comprar menos por impulso y ahorrar para algo concreto, sin planillas.
@@ -291,21 +290,21 @@ Tookie es una app de finanzas personales para iPhone que te ayuda a controlar tu
 Saber a dónde va tu dinero, comprar menos por impulso y llegar a lo que querés.
 
 - Sabé a dónde va tu dinero: Cada gasto queda en su categoría y, al guardarlo, ves cuánto llevás ahí este mes. El Resumen te dice cuánto te queda.
-- Comprá menos por impulso: Con Tookie+, antes de comprar mirá cuántas horas de trabajo te cuesta y poné en pausa las tiendas que te tientan. Si dudás, dejalo para mañana, también en el plan gratis.
-- Llegá a tus metas: Ponele un monto a lo que querés lograr, un viaje o un fondo de emergencia, y mirá cuánto te falta. Con Tookie+, lo que decidís no gastar puede ir directo a una meta.
+- Comprá menos por impulso: Antes de comprar, mirá cuántas horas de trabajo te cuesta, o dejalo para mañana. Con Tookie+, poné en pausa las tiendas que te tientan.
+- Llegá a tus metas: Ponele un monto a lo que querés lograr, un viaje o un fondo de emergencia, y mirá cuánto te falta. Lo que decidís no gastar puede ir directo a una meta.
 - Un hábito que dura, sin culpa: La racha tiene un día de descanso por semana, la revisión semanal es una sola pregunta por compra y el cierre del mes te deja una sola cosa para probar.
 
 ## Todo lo que hace Tookie
 
 Las funciones de la app, una por una, y cuál es gratis y cuál es de Tookie+.
 
-### Cargá un gasto en segundos (Gratis y Tookie+)
+### Cargá un gasto en segundos (Gratis)
 
 Tocá +, escribí el monto con el teclado de la app y elegí la categoría. Un ingreso se carga igual, y cada movimiento puede ir en cualquiera de las 38 monedas.
 
 - Al guardar, ves cuánto llevás en esa categoría este mes.
 - En Gastos está cada movimiento, día por día: deslizá una fila para editarla o borrarla.
-- Plan gratis: 15 gastos e ingresos por semana, que se renuevan cada lunes. Con Tookie+, sin límite.
+- Sin límite en todos los planes, también en cuotas y con fecha futura.
 
 ### Escaneá tickets con IA (Gratis y Tookie+)
 
@@ -315,12 +314,12 @@ Sacale una foto al ticket o elegí de la galería una captura de una compra onli
 - La foto se usa solo para leer el ticket y Tookie no la guarda.
 - Plan gratis: 5 escaneos por mes. Con Tookie+, sin límite.
 
-### Antes de comprar, mirá cuánto te cuesta (Gratis y Tookie+)
+### Antes de comprar, mirá cuánto te cuesta (Gratis)
 
-«¿Lo compro?» es una herramienta de Tookie+: escribís el precio y ves cuántas horas de trabajo te cuesta, cuánto valdría ese dinero invertido y qué parte de tu meta cubriría.
+Escribís el precio y ves cuántas horas de trabajo te cuesta, cuánto valdría ese dinero invertido y qué parte de tu meta cubriría.
 
 - «No lo compro» suma lo que no gastaste a Dinero ahorrado o a una meta.
-- «Lo pienso mañana», también en el plan gratis, te pregunta al día siguiente si todavía lo querés.
+- «Lo pienso mañana» te pregunta al día siguiente si todavía lo querés.
 - Las horas salen del sueldo que cargás en Perfil → Sueldo.
 
 ### Poné en pausa las tiendas que te tientan (Tookie+)
@@ -331,11 +330,12 @@ Con el Bloqueo de compras, una función de Tookie+, elegís las apps de compras 
 - Para cambiar tu decisión volvés a Tookie: desde la pantalla de bloqueo no se desbloquea la tienda.
 - Usa Tiempo en pantalla de Apple y Tookie no ve qué apps tenés.
 
-### Presupuestos que te avisan antes (Tookie+)
+### Presupuestos que te avisan antes (Gratis y Tookie+)
 
-Con Tookie+ decidís cuánto querés gastar en cada categoría, en dinero o en cantidad de compras, y Tookie te avisa antes de que te pases.
+Decidís cuánto querés gastar en el mes y en cada categoría, y Tookie te avisa antes de que te pases.
 
-- Si un mes se complica, lo subís solo ese mes o movés de otra categoría.
+- Plan gratis: un tope para todo el mes y hasta 3 por categoría. Con Tookie+, todas las categorías, también en cantidad de compras.
+- Con Tookie+, si un mes se complica, lo subís solo ese mes o movés de otra categoría.
 - Después de 60 días de uso, compara cada mes con lo habitual, aunque te hayas pasado.
 
 ### Metas de ahorro y patrimonio (Gratis y Tookie+)
@@ -343,7 +343,7 @@ Con Tookie+ decidís cuánto querés gastar en cada categoría, en dinero o en c
 Ponele nombre y monto a lo que querés lograr y mirá cuánto te falta. Cada meta avanza con tus aportes o con lo que te sobra del mes.
 
 - Metas en el plan gratis: 1. Con Tookie+, todas las que quieras.
-- Con Tookie+, en Patrimonio sumás ahorros, inversiones y deudas, y ves tu patrimonio neto.
+- En Patrimonio sumás ahorros, inversiones y deudas, y ves tu patrimonio neto. Con Tookie+, tus propias categorías y las cuentas de EE. UU.
 - Cada deuda muestra cuánto llevás pagado.
 
 ### Revisión semanal y cierre de mes (Gratis)
@@ -359,7 +359,7 @@ Cada día que abrís Tookie suma a tu racha, con un día de descanso por semana.
 
 - La llama cambia de color: azul desde los 5 días y violeta desde los 15.
 - 47 logros y 59 accesorios, de los que 16 se usan sin ganar ningún logro.
-- La racha es para todos, y con tu primer gasto Nara gana un buzo de regalo. Los logros y el resto de los accesorios, de Tookie+.
+- La racha y los logros son para todos, y con tu primer gasto Nara gana un buzo de regalo. Cada logro le da un accesorio que usa de a uno; con Tookie+ los combinás y sumás los 16 libres.
 
 ### ¿Cuántas horas de trabajo cuesta?
 
@@ -373,9 +373,9 @@ Es una estimación con un 10 % anual de rendimiento, con fines informativos: no 
 - 16 idiomas: Español, inglés, portugués, francés, alemán, italiano, chino, japonés, coreano y más.
 - 38 monedas: Cada gasto en su moneda; los totales, en tu moneda principal al tipo de cambio del día.
 - Ocultar saldos: Tocá el ojito y se tapan todos los montos, por si estás en público.
-- Gastos fijos y cuotas (Tookie+): El alquiler o una suscripción se cargan solos cada mes, y una compra en cuotas suma una cuota por mes hasta terminar.
-- Interés compuesto y tipo de cambio (Tookie+): Mirá cuánto crece tu dinero con los años y pasá un monto a otra moneda.
-- Tu sueldo, previsto (Tookie+): Cargá cuánto cobrás y qué día, y Tookie lo deja anotado como ingreso previsto para que lo confirmes.
+- Gastos fijos y cuotas (Gratis y Tookie+): El alquiler o una suscripción se cargan solos cada mes (3 en el plan gratis, sin límite con Tookie+), y una compra en cuotas suma una cuota por mes hasta terminar.
+- Interés compuesto y tipo de cambio: Mirá cuánto crece tu dinero con los años y pasá un monto a otra moneda.
+- Tu sueldo, previsto: Cargá cuánto cobrás y qué día, y Tookie lo deja anotado como ingreso previsto para que lo confirmes.
 - Avisos con Nara: Lo importante, sin llenarte de avisos: los elegís por tema en Perfil → Notificaciones.
 - El clima en tu Resumen: Si querés, el cielo del Resumen muestra el clima de tu zona, con tu ubicación aproximada.
 - Paseo por Tookie: Nara te muestra la app botón por botón. Lo volvés a ver cuando quieras desde Perfil.
@@ -396,7 +396,7 @@ Son referencias académicas: los autores y sus universidades no avalan, patrocin
 
 Nara es la ayudante de Tookie. Cambia de cara según cómo viene tu mes, festeja tus logros y te acompaña en toda la app, sin retarte nunca.
 
-En la app hay 59 accesorios para vestirla a tu gusto, uno por zona. Con tu primer gasto gana un buzo de regalo; el resto es parte de Tookie+.
+En la app hay 59 accesorios para vestirla a tu gusto. Con tu primer gasto gana un buzo, y con cada logro otro más, que usa de a uno; con Tookie+ los combinás, uno por zona.
 
 ## Empezás en tres pasos
 
@@ -412,14 +412,14 @@ Empezá gratis. Cuando quieras más, Tookie+ suma todas las herramientas, con 3 
 
 Lo esencial para saber a dónde va tu dinero.
 
-- Carga de gastos e ingresos: 15 por semana, con historial y filtros
+- Gastos e ingresos sin límite, con cuotas, historial y filtros
 - Escaneo de tickets con IA: 5 por mes
+- Presupuestos: un tope para el mes y 3 por categoría
+- «¿Lo compro?», interés compuesto, tipo de cambio y Dinero ahorrado
+- Patrimonio: lo que tenés menos lo que debés
+- Metas de ahorro: 1, y gastos fijos: 3
 - Categorías propias: 3 de gastos y 3 de ingresos
-- Metas de ahorro: 1
-- «Lo pienso mañana»: dejás una compra para pensarla y al día siguiente Tookie te pregunta
-- Revisión semanal y cierre de mes
-- Racha con un día de descanso por semana
-- Un buzo para Nara, de regalo con tu primer gasto
+- Revisión semanal, cierre de mes, racha y logros
 - 38 monedas y 16 idiomas
 
 ### Tookie+
@@ -431,15 +431,13 @@ Todas las herramientas para ahorrar y pensar antes de comprar.
 
 3 días de prueba gratis para quien se suscribe por primera vez
 
-- Gastos, ingresos y escaneos de tickets sin límite
-- Categorías y metas sin límite
-- Presupuestos por categoría, con aviso antes de pasarte
-- «¿Lo compro?», interés compuesto, tipo de cambio y Dinero ahorrado
+- Escaneo de tickets sin límite
+- Un tope para cada categoría, también en cantidad de compras
+- Metas, categorías y gastos fijos sin límite
 - Bloqueo de compras
-- Gastos fijos, cuotas y tu sueldo, que se cargan solos
-- Patrimonio: lo que tenés menos lo que debés
+- Patrimonio completo: tus propias categorías y las cuentas de EE. UU.
 - Widgets en el iPhone
-- Logros, medallas y accesorios para Nara
+- Accesorios de Nara combinados, y 16 más
 
 Si es tu primera vez con Tookie+, los dos planes empiezan con 3 días de prueba gratis: si cancelás al menos 24 horas antes de que termine, no se cobra nada. Cancelás cuando quieras desde tu cuenta de Apple, y rige al final del período ya pagado.
 
@@ -449,11 +447,11 @@ Precios en dólares estadounidenses. En tu tienda vas a ver el precio en tu mone
 
 ### ¿Tookie es gratis?
 
-Sí, Tookie es gratis para empezar. Con el plan gratis cargás hasta 15 gastos e ingresos por semana, usás el historial y los filtros, escaneás 5 tickets por mes y armás tu primera meta de ahorro. Tookie+ es el plan pago, con el resto de las herramientas.
+Sí, Tookie es gratis para empezar. Con el plan gratis cargás todos tus gastos e ingresos, usás presupuestos, «¿Lo compro?» y tu patrimonio, escaneás 5 tickets por mes y armás tu primera meta de ahorro. Tookie+ es el plan pago, con el resto de las herramientas.
 
 ### ¿Qué incluye Tookie+ y cuánto cuesta?
 
-Tookie+ cuesta US$ 39,99 por año o US$ 5,99 por mes. Si es tu primera vez con Tookie+, los dos planes empiezan con 3 días de prueba gratis. Suma gastos, ingresos y escaneos sin límite, presupuestos, «¿Lo compro?», el Bloqueo de compras, gastos fijos y cuotas, tu patrimonio, metas y categorías sin límite, widgets en el iPhone, y logros y accesorios para Nara. En tu tienda vas a ver el precio en tu moneda.
+Tookie+ cuesta US$ 39,99 por año o US$ 5,99 por mes. Si es tu primera vez con Tookie+, los dos planes empiezan con 3 días de prueba gratis. Suma escaneos sin límite, un tope para cada categoría, metas, categorías y gastos fijos sin límite, el Bloqueo de compras, tus propias categorías de patrimonio y las cuentas de EE. UU., widgets en el iPhone y accesorios de Nara combinados. En tu tienda vas a ver el precio en tu moneda.
 
 ### ¿Cómo cancelo Tookie+?
 
@@ -493,7 +491,7 @@ Es una función de Tookie+ que pone en pausa las apps de compras que elegís. Si
 
 ### ¿Quién es Nara?
 
-Nara es la ayudante de Tookie. Te acompaña en toda la app, cambia de cara según cómo viene tu mes, festeja tus logros y te muestra cómo se usa en el Paseo por Tookie. Con tu primer gasto gana un buzo de regalo, con cualquier plan. Con Tookie+ la vestís entera: 16 accesorios se usan de entrada y el resto se gana con los logros.
+Nara es la ayudante de Tookie. Te acompaña en toda la app, cambia de cara según cómo viene tu mes, festeja tus logros y te muestra cómo se usa en el Paseo por Tookie. Con cualquier plan, con tu primer gasto gana un buzo y con cada logro otro accesorio, que usa de a uno. Con Tookie+ los combinás, uno por zona, y sumás 16 más que se usan de entrada.
 
 ### ¿En qué se diferencia Tookie de otras apps de gastos?
 
@@ -533,7 +531,7 @@ You need an account to use Tookie. In the App Store version, your account is cre
 
 ## 4. Free plan, Tookie+ and payments
 
-- Free plan. You can use Tookie without paying, with some limits (for example, a number of expenses and income entries per week, a number of receipt scans per month and a single savings goal).
+- Free plan. You can use Tookie without paying, with some limits (for example, a number of receipt scans per month, of budgets by category, of fixed costs and of savings goals). Some features, such as Shopping block and widgets, are only available with Tookie+.
 - Tookie+. Removes those limits and adds features. It is offered as a monthly subscription, an annual subscription or a one-time “lifetime” purchase.
 - Free trial. If it is your first time subscribing (under the App Store rules), the monthly and annual plans may include a 3-day free trial. Unless you cancel at least 24 hours before the trial ends, the plan you chose is charged automatically.
 - Promotional offers. From time to time we may offer Tookie+ at a discount (for example, the annual plan at a lower price). These offers are charged when you confirm the purchase, with no free trial, and renew at the price stated in the offer. Before you confirm, the purchase screen shows you the price and how often it renews.
@@ -611,7 +609,7 @@ Para usar Tookie necesitás una cuenta. En la versión de la App Store, la cuent
 
 ## 4. Plan gratis, Tookie+ y pagos
 
-- Plan gratis. Podés usar Tookie sin pagar, con algunos límites (por ejemplo, una cantidad de gastos e ingresos por semana, una cantidad de escaneos de tickets por mes y una sola meta de ahorro).
+- Plan gratis. Podés usar Tookie sin pagar, con algunos límites (por ejemplo, una cantidad de escaneos de tickets por mes, de presupuestos por categoría, de gastos fijos y de metas de ahorro). Algunas funciones, como el Bloqueo de compras y los widgets, son solo de Tookie+.
 - Tookie+. Quita esos límites y suma funciones. Se ofrece como suscripción mensual, suscripción anual o compra única “de por vida”.
 - Prueba gratis. Si es la primera vez que te suscribís (según las reglas de la App Store), los planes mensual y anual pueden incluir una prueba gratis de 3 días. Si no cancelás al menos 24 horas antes de que termine la prueba, se cobra automáticamente el plan elegido.
 - Ofertas promocionales. De vez en cuando podemos ofrecerte Tookie+ con descuento (por ejemplo, el plan anual a un precio menor). Estas ofertas se cobran al confirmar la compra, sin prueba gratis, y se renuevan al precio indicado en la oferta. Antes de confirmar, la pantalla de compra te muestra el precio y cada cuánto se renueva.
