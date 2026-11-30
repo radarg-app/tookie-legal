@@ -155,10 +155,9 @@ your allowance and what was read from the receipt), without the image.<br>
 scan twice if it is retried and keeping track of your receipt achievements.<br>
 <strong>Legal basis:</strong> performance of the service.</li>
 <li><strong>Uses of AI to type and ask:</strong> a record of each time you use “Type it and I’ll log it”
-or “Ask Nara” (when it happened, whether it counted toward the month’s allowance and what the AI put
-together or answered), without what you typed or your question.<br>
-<strong>What it is used for:</strong> counting the month’s uses on the free plan and not counting the
-same request twice if it is retried.<br>
+or “Ask Nara” (when it happened and what the AI put together or answered), without what you typed or your question.<br>
+<strong>What it is used for:</strong> not processing the same request twice if it is retried. These
+features are part of Tookie+.<br>
 <strong>Legal basis:</strong> performance of the service.</li>
 <li><strong>Tookie together (optional):</strong> who you are paired with, the invitation code while it is
 valid, which goals you share and your shared budgets (name, limit and currency), and which of your
@@ -197,7 +196,8 @@ account, your messages are deleted with it.<br>
 <p>Only if you use this feature. The photo is sent encrypted to our server (a Supabase
 function), which passes it to <strong>OpenAI</strong> to read the merchant, the amount, the currency, the
 date, a description, the category, the payment method and whether the purchase is in installments.
-Along with the photo we send the list of categories and the names of your payment methods, to suggest
+Along with the photo we send the names of your categories and payment methods (including the ones you
+created), to suggest
 the right one. We do not add your name or email, but the photo is sent in full: if the receipt shows
 your details (for example, your name, your national ID or tax number, or the last digits of your card),
 OpenAI can see them. <strong>The image is not stored</strong>, neither in your account nor on our
@@ -210,11 +210,12 @@ permission to send the photo to OpenAI. Without that permission the camera and p
 for scanning, and you can always enter the expense by hand. You can withdraw your permission at any time
 in <em>Profile → Read receipts with AI</em>; if you do, the app asks again before your next scan.</p>
 <p><strong>Typing and asking with AI.</strong> Only if you use these features. With “Type it and I’ll log
-it”, the text you type or dictate with the keyboard (the app does not record audio) and the list of your
-categories go through our server to OpenAI, which puts together the expense or income; you review it in
-the form before saving. With “Ask Nara”, your question, what you already said in that same chat and a
-summary of your numbers built on your phone are sent: totals by month and by category for the last
-year, this month’s budgets, the names of your goals with their target and progress, and the names and
+it”, the text you type or dictate with the keyboard (the app does not record audio) and the names of your
+categories and payment methods go through our server to OpenAI, which puts together the expense or income; you review it in
+the form before saving. With “Ask Nara”, your question, what you already said in that same chat, the names of your
+categories and payment methods (so Nara can set up an expense for you if you ask) and a summary of
+your numbers built on your phone are sent: totals by month, by category and by payment method for the
+last year, this month’s budgets, the names of your goals with their target and progress, and the names and
 amounts of your recurring expenses. Your individual expenses, your notes, your name and your email are
 not sent. Neither what you type nor your questions are stored in your account or on our servers, and the
 chat is not saved: only the usage record described in section 2 remains. OpenAI handles it the same way
@@ -374,8 +375,8 @@ expenses, your income, your name or your email.</li>
 <li><strong>OpenAI</strong> (AI that reads receipts, puts together entries and answers questions).<br>
 <strong>Purpose:</strong> reading the data in a receipt photo, putting together an entry from what you
 type and answering your questions to Nara.<br>
-<strong>What it receives:</strong> the full receipt image (with any details visible in it), the list of
-categories and the names of your payment methods, only when you scan; what you type to add an entry;
+<strong>What it receives:</strong> the full receipt image (with any details visible in it) and the names of
+your categories and payment methods, only when you scan; what you type to add an entry;
 and your questions to Nara with the summary of numbers described in section 3. Always only when you use
 that feature and if you gave us permission. OpenAI handles that data under its own terms for API
 customers (section 3).</li>
@@ -548,10 +549,9 @@ cupo y lo que se leyó del ticket), sin la imagen.<br>
 el mismo escaneo si se reintenta y llevar tus logros de tickets.<br>
 <strong>Base:</strong> ejecución del servicio.</li>
 <li><strong>Usos de la IA para escribir y preguntar:</strong> un registro de cada vez que usás
-«Escribilo y lo cargo yo» o «Preguntale a Nara» (cuándo fue, si contó para el cupo del mes y lo que la IA
-armó o respondió), sin lo que escribiste ni tu pregunta.<br>
-<strong>Para qué se usa:</strong> contar los usos del mes en el plan gratis y no contar dos veces el
-mismo pedido si se reintenta.<br>
+«Escribilo y lo cargo yo» o «Preguntale a Nara» (cuándo fue y lo que la IA armó o respondió), sin lo que escribiste ni tu pregunta.<br>
+<strong>Para qué se usa:</strong> no procesar dos veces el mismo pedido si se reintenta. Estas funciones
+son de Tookie+.<br>
 <strong>Base:</strong> ejecución del servicio.</li>
 <li><strong>Tookie en pareja (opcional):</strong> con quién formás la pareja, el código de invitación
 mientras está vigente, qué metas compartís y los presupuestos comunes (nombre, límite y moneda), y qué
@@ -588,8 +588,9 @@ borran con ella.<br>
 <h3 id="es-escaneo-titulo">3. Escaneo de tickets y otras funciones con IA</h3>
 <p>Solo si usás esta función. La foto viaja cifrada a nuestro servidor (una función de
 Supabase), que se la pasa a <strong>OpenAI</strong> para leer el comercio, el monto, la moneda, la fecha,
-una descripción, la categoría, el medio de pago y si la compra es en cuotas. Junto con la foto van la
-lista de categorías y los nombres de tus medios de pago, para sugerir cuál corresponde. No agregamos tu
+una descripción, la categoría, el medio de pago y si la compra es en cuotas. Junto con la foto van los
+nombres de tus categorías y de tus medios de pago (también los que creaste), para sugerir cuáles
+corresponden. No agregamos tu
 nombre ni tu correo, pero la foto va completa: si el ticket muestra datos tuyos (por ejemplo, tu nombre,
 tu DNI o CUIT, o los últimos números de tu tarjeta), OpenAI los puede ver. <strong>La imagen no se
 guarda</strong>, ni en tu cuenta ni en nuestros servidores: queda el gasto que confirmás y el registro
@@ -603,10 +604,12 @@ para mandar la foto a OpenAI. Sin ese permiso no se abre la cámara ni la galer�
 podés cargar el gasto a mano. Podés retirar el permiso cuando quieras en <em>Perfil → Leer tickets con
 IA</em>; si lo retirás, la app te lo vuelve a pedir antes del próximo escaneo.</p>
 <p><strong>Escribir y preguntar con IA.</strong> Solo si usás estas funciones. Con «Escribilo y lo cargo
-yo», el texto que escribís o dictás con el teclado (la app no graba audio) y la lista de tus categorías
-van por nuestro servidor a OpenAI, que arma el gasto o el ingreso; antes de guardarlo lo revisás en el
-formulario. Con «Preguntale a Nara», van tu pregunta, lo que ya hablaron en esa misma charla y un
-resumen de tus números armado en tu teléfono: totales por mes y por categoría del último año, tus
+yo», el texto que escribís o dictás con el teclado (la app no graba audio) y los nombres de tus
+categorías y de tus medios de pago van por nuestro servidor a OpenAI, que arma el gasto o el ingreso; antes de guardarlo lo revisás en el
+formulario. Con «Preguntale a Nara», van tu pregunta, lo que ya hablaron en esa misma charla, los nombres de
+tus categorías y de tus medios de pago (para que pueda dejarte armado un gasto si se lo pedís) y un
+resumen de tus números armado en tu teléfono: totales por mes, por categoría y por medio de pago del
+último año, tus
 presupuestos del mes, los nombres de tus metas con su objetivo y su avance, y los nombres y montos de tus
 gastos fijos. No van tus gastos uno por uno, tus notas, tu nombre ni tu correo. Ni lo que escribís ni tus
 preguntas se guardan en tu cuenta ni en nuestros servidores, y la charla no se guarda: queda solo el
@@ -766,8 +769,8 @@ ingresos, tu nombre ni tu correo.</li>
 <li><strong>OpenAI</strong> (IA que lee los tickets, arma movimientos y responde preguntas).<br>
 <strong>Para qué:</strong> leer los datos de la foto de un ticket, armar un movimiento con lo que
 escribís y responder tus preguntas a Nara.<br>
-<strong>Qué recibe:</strong> la imagen completa del ticket (con cualquier dato que se vea en ella), la
-lista de categorías y los nombres de tus medios de pago, solo cuando escaneás; lo que escribís para
+<strong>Qué recibe:</strong> la imagen completa del ticket (con cualquier dato que se vea en ella) y los
+nombres de tus categorías y de tus medios de pago, solo cuando escaneás; lo que escribís para
 cargar un movimiento; y tus preguntas a Nara con el resumen de números de la sección 3. Siempre solo
 cuando usás esa función y si nos diste el permiso. OpenAI trata esos datos según sus propias condiciones
 para empresas que usan su API (sección 3).</li>
