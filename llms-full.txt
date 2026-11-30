@@ -41,7 +41,7 @@ Tookie is a personal finance app for iPhone that helps you track your spending a
 Know where your money goes, buy less on impulse and reach what you want.
 
 - Know where your money goes: Every expense lands in its category, and when you save it you see how much you’ve spent there this month. The Summary tells you how much you have left.
-- Buy less on impulse: With Tookie+, see how many hours of work a purchase costs before you make it. If you’re not sure, sleep on it or put the stores that tempt you on pause.
+- Buy less on impulse: With Tookie+, see how many hours of work a purchase costs before you make it and put the stores that tempt you on pause. If you’re not sure, sleep on it, on the free plan too.
 - Reach your goals: Put an amount on what you want, a trip or an emergency fund, and see how much you still need. With Tookie+, what you decide not to spend can go straight to a goal.
 - A habit that lasts, guilt-free: Your streak gets one rest day a week, the weekly review is a single question per purchase, and the month’s wrap-up leaves you just one thing to try.
 
@@ -65,12 +65,12 @@ Snap the receipt, or pick a screenshot of an online purchase from your gallery: 
 - The photo is only used to read the receipt and isn’t stored by Tookie.
 - Free plan: 5 scans a month. With Tookie+, unlimited.
 
-### Before you buy, see what it really costs (Tookie+)
+### Before you buy, see what it really costs (Free and Tookie+)
 
 “Should I buy it?” is a Tookie+ tool: enter the price and see how many hours of work it costs, what that money could be worth invested and how much of your goal it would cover.
 
 - “I won’t buy it” adds what you didn’t spend to Money saved or to a goal.
-- “I’ll think about it tomorrow” asks you the next day if you still want it.
+- “I’ll think about it tomorrow”, on the free plan too, asks you the next day if you still want it.
 - Hours are based on the salary you enter in Profile → Salary.
 
 ### Put the stores that tempt you on pause (Tookie+)
@@ -166,6 +166,7 @@ The essentials to know where your money goes.
 - AI receipt scanning: 5 a month
 - Custom categories: 3 for expenses and 3 for income
 - Savings goals: 1
+- “I’ll think about it tomorrow”: set a purchase aside and Tookie asks you about it the next day
 - Weekly review and monthly wrap-up
 - Streak with one rest day a week
 - A hoodie for Nara, a gift for your first expense
@@ -218,7 +219,7 @@ You snap the receipt, or pick a screenshot of an online purchase from your galle
 
 ### What happens to the receipt photo?
 
-The photo is only used to read the receipt and is not stored, either in your account or on Tookie’s servers. It travels encrypted to Tookie’s server, which passes it to OpenAI to read it: if the receipt shows your personal details, such as your name, OpenAI can see them. What’s kept is the expense you confirm and a record of the scan with what was read, without the photo. The details are in the Privacy policy (https://tookieapps.com/privacidad.html#en).
+The photo is only used to read the receipt and is not stored, either in your account or on Tookie’s servers. It travels encrypted to Tookie’s server, which passes it to OpenAI to read it: if the receipt shows your personal details, such as your name, OpenAI can see them. Before your first scan, the app asks for your permission to send it, and you can withdraw it in Profile. What’s kept is the expense you confirm and a record of the scan with what was read, without the photo. The details are in the Privacy policy (https://tookieapps.com/privacidad.html#en).
 
 ### What happens to my data?
 
@@ -290,7 +291,7 @@ Tookie es una app de finanzas personales para iPhone que te ayuda a controlar tu
 Saber a dónde va tu dinero, comprar menos por impulso y llegar a lo que querés.
 
 - Sabé a dónde va tu dinero: Cada gasto queda en su categoría y, al guardarlo, ves cuánto llevás ahí este mes. El Resumen te dice cuánto te queda.
-- Comprá menos por impulso: Con Tookie+, antes de comprar mirá cuántas horas de trabajo te cuesta. Si dudás, dejalo para mañana o poné en pausa las tiendas que te tientan.
+- Comprá menos por impulso: Con Tookie+, antes de comprar mirá cuántas horas de trabajo te cuesta y poné en pausa las tiendas que te tientan. Si dudás, dejalo para mañana, también en el plan gratis.
 - Llegá a tus metas: Ponele un monto a lo que querés lograr, un viaje o un fondo de emergencia, y mirá cuánto te falta. Con Tookie+, lo que decidís no gastar puede ir directo a una meta.
 - Un hábito que dura, sin culpa: La racha tiene un día de descanso por semana, la revisión semanal es una sola pregunta por compra y el cierre del mes te deja una sola cosa para probar.
 
@@ -314,12 +315,12 @@ Sacale una foto al ticket o elegí de la galería una captura de una compra onli
 - La foto se usa solo para leer el ticket y Tookie no la guarda.
 - Plan gratis: 5 escaneos por mes. Con Tookie+, sin límite.
 
-### Antes de comprar, mirá cuánto te cuesta (Tookie+)
+### Antes de comprar, mirá cuánto te cuesta (Gratis y Tookie+)
 
 «¿Lo compro?» es una herramienta de Tookie+: escribís el precio y ves cuántas horas de trabajo te cuesta, cuánto valdría ese dinero invertido y qué parte de tu meta cubriría.
 
 - «No lo compro» suma lo que no gastaste a Dinero ahorrado o a una meta.
-- «Lo pienso mañana» te pregunta al día siguiente si todavía lo querés.
+- «Lo pienso mañana», también en el plan gratis, te pregunta al día siguiente si todavía lo querés.
 - Las horas salen del sueldo que cargás en Perfil → Sueldo.
 
 ### Poné en pausa las tiendas que te tientan (Tookie+)
@@ -415,6 +416,7 @@ Lo esencial para saber a dónde va tu dinero.
 - Escaneo de tickets con IA: 5 por mes
 - Categorías propias: 3 de gastos y 3 de ingresos
 - Metas de ahorro: 1
+- «Lo pienso mañana»: dejás una compra para pensarla y al día siguiente Tookie te pregunta
 - Revisión semanal y cierre de mes
 - Racha con un día de descanso por semana
 - Un buzo para Nara, de regalo con tu primer gasto
@@ -467,7 +469,7 @@ Le sacás una foto al ticket, o elegís de la galería una captura de una compra
 
 ### ¿Qué pasa con la foto del ticket?
 
-La foto se usa solo para leer el ticket y no se guarda, ni en tu cuenta ni en los servidores de Tookie. Viaja cifrada al servidor de Tookie, que se la pasa a OpenAI para leerla: si el ticket muestra datos tuyos, como tu nombre, OpenAI los puede ver. Quedan el gasto que confirmás y un registro del escaneo con lo que se leyó, sin la foto. El detalle está en la Política de privacidad (https://tookieapps.com/privacidad.html#es).
+La foto se usa solo para leer el ticket y no se guarda, ni en tu cuenta ni en los servidores de Tookie. Viaja cifrada al servidor de Tookie, que se la pasa a OpenAI para leerla: si el ticket muestra datos tuyos, como tu nombre, OpenAI los puede ver. Antes del primer escaneo, la app te pide permiso para mandársela, y lo podés retirar en Perfil. Quedan el gasto que confirmás y un registro del escaneo con lo que se leyó, sin la foto. El detalle está en la Política de privacidad (https://tookieapps.com/privacidad.html#es).
 
 ### ¿Qué pasa con mis datos?
 
@@ -509,7 +511,7 @@ Tookie va a estar muy pronto en el App Store, para iPhone. Nara ya se está prep
 
 URL: https://tookieapps.com/terminos.html#en
 
-Last updated: November 18, 2026
+Last updated: November 30, 2026
 
 By downloading or using Tookie (“the app”) you agree to these terms. If you do not agree, do not use the app. The app is developed and operated by Santino Castrataro (“we”, “us”).
 
@@ -531,10 +533,11 @@ You need an account to use Tookie. In the App Store version, your account is cre
 
 ## 4. Free plan, Tookie+ and payments
 
-- Free plan. You can use Tookie without paying, with some limits (for example, a number of receipt scans per month and a single savings goal).
+- Free plan. You can use Tookie without paying, with some limits (for example, a number of expenses and income entries per week, a number of receipt scans per month and a single savings goal).
 - Tookie+. Removes those limits and adds features. It is offered as a monthly subscription, an annual subscription or a one-time “lifetime” purchase.
-- Free trial. If it is your first time subscribing (under the App Store rules), the monthly and annual plans may include a 3-day free trial (with a promo code, the annual plan may come with a longer one). Unless you cancel at least 24 hours before the trial ends, the plan you chose is charged automatically.
-- Promotional offers. From time to time we may offer Tookie+ at a discount (for example, the annual plan at a lower price). Some offers are charged when you confirm the purchase; others, such as the one from a promo code, start with a free period (for example, one month) and then the offer price is charged. In both cases they renew at the price stated in the offer. Before you confirm, the purchase screen tells you which one applies to you.
+- Free trial. If it is your first time subscribing (under the App Store rules), the monthly and annual plans may include a 3-day free trial. Unless you cancel at least 24 hours before the trial ends, the plan you chose is charged automatically.
+- Promotional offers. From time to time we may offer Tookie+ at a discount (for example, the annual plan at a lower price). These offers are charged when you confirm the purchase, with no free trial, and renew at the price stated in the offer. Before you confirm, the purchase screen shows you the price and how often it renews.
+- Invitation code. If you use someone else’s code, you get a discounted introductory price: for the first period of the monthly or annual subscription you choose, or on the “lifetime” purchase. That price is charged when you confirm the purchase; after the first period, the subscription renews at the price the purchase screen shows you before you confirm. You can also enter the code on some discounted offers: if the code gets you a lower price, the screen shows it to you; if not, the offer keeps its price. Under the App Store rules, a subscription’s introductory price is given only once: if you have already used a free trial or an introductory price for Tookie+, the discount may only be available for the “lifetime” purchase. You cannot use your own code.
 - Invite friends. If someone else uses your code to subscribe, you may receive rewards. What they are and the conditions that apply are explained in Profile → Invite friends.
 - Before you pay. The purchase screen shows you the price, how often it renews and whether it includes a free trial.
 - Payment. Payment is made through your App Store account: when you confirm the purchase or, if you start with a free trial, when the trial ends. Apple processes the payment, and RevenueCat, our subscription provider, validates the purchase to activate Tookie+. We never see your card details.
@@ -586,7 +589,7 @@ support@tookieapps.com
 
 Dirección: https://tookieapps.com/terminos.html#es
 
-Última actualización: 18 de noviembre de 2026
+Última actualización: 30 de noviembre de 2026
 
 Al descargar o usar Tookie (“la app”) aceptás estos términos. Si no estás de acuerdo, no uses la app. La app la desarrolla y opera Santino Castrataro (“nosotros”).
 
@@ -608,10 +611,11 @@ Para usar Tookie necesitás una cuenta. En la versión de la App Store, la cuent
 
 ## 4. Plan gratis, Tookie+ y pagos
 
-- Plan gratis. Podés usar Tookie sin pagar, con algunos límites (por ejemplo, una cantidad de escaneos de tickets por mes y una sola meta de ahorro).
+- Plan gratis. Podés usar Tookie sin pagar, con algunos límites (por ejemplo, una cantidad de gastos e ingresos por semana, una cantidad de escaneos de tickets por mes y una sola meta de ahorro).
 - Tookie+. Quita esos límites y suma funciones. Se ofrece como suscripción mensual, suscripción anual o compra única “de por vida”.
-- Prueba gratis. Si es la primera vez que te suscribís (según las reglas de la App Store), los planes mensual y anual pueden incluir una prueba gratis de 3 días (con un código promocional, el plan anual puede traer una más larga). Si no cancelás al menos 24 horas antes de que termine la prueba, se cobra automáticamente el plan elegido.
-- Ofertas promocionales. De vez en cuando podemos ofrecerte Tookie+ con descuento (por ejemplo, el plan anual a un precio menor). Algunas ofertas se cobran al confirmar la compra; otras, como la de un código promocional, empiezan con un tiempo gratis (por ejemplo, un mes) y después se cobra el precio de la oferta. En los dos casos se renuevan al precio indicado en la oferta. Antes de confirmar, la pantalla de compra te dice cuál es tu caso.
+- Prueba gratis. Si es la primera vez que te suscribís (según las reglas de la App Store), los planes mensual y anual pueden incluir una prueba gratis de 3 días. Si no cancelás al menos 24 horas antes de que termine la prueba, se cobra automáticamente el plan elegido.
+- Ofertas promocionales. De vez en cuando podemos ofrecerte Tookie+ con descuento (por ejemplo, el plan anual a un precio menor). Estas ofertas se cobran al confirmar la compra, sin prueba gratis, y se renuevan al precio indicado en la oferta. Antes de confirmar, la pantalla de compra te muestra el precio y cada cuánto se renueva.
+- Código de invitación. Si usás el código de otra persona, tenés un precio de introducción con descuento: en el primer período de la suscripción mensual o anual que elijas, o en la compra “de por vida”. Ese precio se cobra al confirmar la compra; después del primer período, la suscripción se renueva al precio que te muestra la pantalla de compra antes de confirmar. También podés poner el código en algunas ofertas con descuento: si con el código te corresponde un precio menor, la pantalla te lo muestra; si no, la oferta sigue con su precio. Según las reglas de la App Store, el precio de introducción de una suscripción se da una sola vez: si ya usaste una prueba gratis o un precio de introducción de Tookie+, el descuento puede quedar disponible solo para la compra “de por vida”. No podés usar tu propio código.
 - Invitar amigos. Si otra persona usa tu código para suscribirse, podés recibir recompensas. Cuáles son y en qué condiciones se dan se explica en Perfil → Invitar amigos.
 - Antes de pagar. La pantalla de compra te muestra el precio, cada cuánto se renueva y si incluye prueba gratis.
 - Pago. Se hace con tu cuenta de la App Store: al confirmar la compra o, si empezás con una prueba gratis, cuando la prueba termina. Apple procesa el pago y RevenueCat, nuestro proveedor de suscripciones, valida la compra para activar Tookie+. Nosotros no vemos los datos de tu tarjeta.
@@ -663,7 +667,7 @@ support@tookieapps.com
 
 URL: https://tookieapps.com/privacidad.html#en
 
-Last updated: November 27, 2026
+Last updated: November 30, 2026
 
 This policy explains what data the Tookie app (“the app”) handles, what it is used for and who it is shared with. The app is developed and operated by Santino Castrataro (“we”, “us”). It also explains what happens when you visit this website (section 14). If you have any questions, write to us at support@tookieapps.com.
 
@@ -672,7 +676,7 @@ This policy explains what data the Tookie app (“the app”) handles, what it i
 - Tookie helps you keep track of your personal expenses, income and net worth.
 - We store your account and what you enter so the app works and your data is there when you sign in again, including from another phone.
 - We do not sell your data. We do not show ads. We do not track you across other apps or websites.
-- A receipt photo is used only to read it and is not stored in your account or on our servers.
+- A receipt photo is used only to read it: we send it to OpenAI, which reads it, and Tookie does not store it in your account or on our servers. Before your first scan, the app asks for your permission.
 - You can delete your account and your data from within the app, at any time.
 
 ## 2. What data we store in your account and why
@@ -698,10 +702,17 @@ Legal basis: performance of the service.
 - Purchases and subscription: your plan, the status of your free trial and the purchase and renewal history RevenueCat reports to us; if you use an invitation code, the redemption of that code. If someone uses your code, we store that redemption linked to your account to give you the rewards; in the app you only see how many people used it and what status they are in, not who they are.
 What it is used for: activating and validating your access to Tookie+, letting you know if a payment fails, applying the benefit of a code and giving you the rewards for inviting.
 Legal basis: performance of the subscription contract.
+- Version of the app you use: whether you use your account in the App Store version, a test version (TestFlight) or the development version, and the first and last time you opened it in each one.
+What it is used for: letting our internal metrics tell test accounts apart from real people’s accounts (section 8).
+Legal basis: legitimate interest.
 
 ## 3. Receipt scanning
 
 Only if you use this feature. The photo is sent encrypted to our server (a Supabase function), which passes it to OpenAI to read the merchant, the amount, the currency, the date, a description, the category, the payment method and whether the purchase is in installments. Along with the photo we send the list of categories and the names of your payment methods, to suggest the right one. We do not add your name or email, but the photo is sent in full: if the receipt shows your details (for example, your name, your national ID or tax number, or the last digits of your card), OpenAI can see them. The image is not stored, neither in your account nor on our servers: what remains is the expense you confirm and the scan record described above.
+
+OpenAI receives the image to read it and handles it under its terms for businesses that use its API. Under OpenAI’s API policy (this is OpenAI’s policy, not a guarantee from us), OpenAI may keep what it receives for a limited time to monitor for abuse and does not use it to train its models.
+
+Your permission. Before your first scan, the app explains all this and asks for your permission to send the photo to OpenAI. Without that permission the camera and photo library do not open for scanning, and you can always enter the expense by hand. You can withdraw your permission at any time in Profile → Read receipts with AI; if you do, the app asks again before your next scan.
 
 ## 4. What stays only on your phone
 
@@ -710,6 +721,8 @@ Only if you use this feature. The photo is sent encrypted to our server (a Supab
 - Your answers in the welcome flow. They are kept on your phone while you go through it and are deleted when you finish it. Only your name (if you give it), the currencies that match the country you chose (and, if you choose the United States, turning on the US account categories) and your first goal (if you set one up) are saved to your account.
 - Shopping block: the list of apps you choose to block and the times you tap “I’ll wait”. How it works is explained in section 6.
 - “I’ll think about it tomorrow”: the purchases you set aside to think about.
+- Your permission to read receipts with AI: whether you gave it and when (section 3).
+- Card purchases from Shortcuts (optional): if you set up an automation in the iPhone’s Shortcuts app that runs when you pay with Apple Pay (Wallet), that automation opens Tookie with the amount and merchant of the payment. The app reads them on your phone and fills in a new expense with the amount, the currency and the merchant as a note. Nothing is sent until you tap “Save”; from then on it is an expense like any other (section 2). Tookie has no access to Wallet, your cards or your other payments: it only receives what that automation passes to it, and you can delete the automation in Shortcuts at any time.
 - Widgets: with Tookie+ on iPhone, a summary of your numbers for the widgets.
 - Offline copy: a copy of part of your data, so the app opens quickly and works without internet.
 
@@ -746,9 +759,15 @@ On iPhone, the streak reminder may also appear as a card on the lock screen (a �
 
 You can turn off each topic in Profile → Notifications, or all of them in your phone’s settings.
 
-## 8. Anonymous analytics of the welcome flow
+## 8. Anonymous analytics, internal metrics and error reports
 
 While you go through the welcome flow, the app anonymously records: a random session identifier (not linked to your account), which screens you saw, whether you skipped a part, how the flow ended (whether you purchased, entered the app or already had an account), the steps of a purchase on the pricing screen (whether you started it, cancelled it, got an error or restored an earlier purchase), whether you gave your name or set up your first goal (only “yes” or “no”), the platform, the language, the version of the welcome flow and whether it is a test build or the store version. It does not include what you type or answer (not your name, your goal or its amount). We use it to understand where people drop off during sign-up and to improve those screens (legitimate interest).
+
+Tookie+ offers. On the free plan, the app also anonymously records, with that same random identifier, what happens with the Tookie+ offers: whether the offer button appeared and whether you tapped it, which version of the offer screen you saw (including the one that appears when you tap a Tookie+ feature), whether you started a purchase and whether it was completed, cancelled or failed, whether you went to see all the plans, closed the offer or restored a purchase, the platform, the language and whether it is a test build or the store version. It does not include your account, your name or what you enter. We use it to learn which offer is clearest (legitimate interest).
+
+Your account’s app version. This one is linked to your account: each time you open the app while signed in, it notes whether it is the App Store version, a test version (TestFlight) or the development version (section 2). It is used only so our internal metrics do not mix test accounts with real people’s accounts, and it is deleted with your account.
+
+Error reports. If the app hits an error or closes unexpectedly, it sends a report to Sentry (by Functional Software, Inc.) with the error, the app version and your phone’s model and operating system version. It does not include your name, your email, your account identifier or your IP address, or anything you enter in the app. We use it only to find and fix failures (legitimate interest). Also, on a sample of app launches (about 1 in 10), it sends performance data: how long the app takes to open, to switch screens and to answer requests to our server, without their content. A report may include the screens you opened just before the error. Sentry keeps these reports for a limited time, under its own terms.
 
 Apart from this and what is described in this policy, the app does not use any other analytics or advertising tools. The app does not collect your contacts, your browsing activity or advertising identifiers.
 
@@ -764,14 +783,17 @@ Purpose: Sign in with Apple, charging App Store purchases and delivering notific
 What it receives: what is needed to sign in, for each purchase and for each notification. We never see your card details.
 - RevenueCat (subscription management).
 Purpose: validating App Store purchases and activating Tookie+.
-What it receives: your Tookie account identifier, information about your purchases and when you see the pricing screen.
+What it receives: your Tookie account identifier, information about your purchases and when you see the pricing screen or an offer screen.
 If you ask for a refund: when you ask Apple to refund a Tookie+ purchase, Apple asks us how it was used and RevenueCat answers on our behalf with usage data such as how long you have had your account, how much you used the app, how much you have bought and been refunded before, and whether the purchase included a free trial. It is used only so Apple can decide on the refund. It does not include your expenses, your income, your name or your email.
 - OpenAI (AI that reads receipts).
 Purpose: reading the data in a receipt photo.
-What it receives: the full receipt image (with any details visible in it), the list of categories and the names of your payment methods, only when you scan. OpenAI handles that data under its own terms for API customers.
-- Expo (notification service).
-Purpose: delivering the notifications our server sends.
-What it receives: your phone’s notification token and the text of the notification.
+What it receives: the full receipt image (with any details visible in it), the list of categories and the names of your payment methods, only when you scan and if you gave us permission. OpenAI handles that data under its own terms for API customers (section 3).
+- Expo (650 Industries; notification and app update service).
+Purpose: delivering the notifications our server sends and letting the app download updates to its own content.
+What it receives: your phone’s notification token and the text of the notification. When the app checks for or downloads an update from Expo’s servers, Expo sees that request (the IP address and the app version), like any download.
+- Sentry (Functional Software, Inc.; error reports).
+Purpose: letting us know when the app fails or runs slowly, so we can fix it.
+What it receives: the error, performance data, the app version and your phone’s model and operating system version, without your name, your email, your account identifier or your IP address (section 8). Sentry keeps it for a limited time, under its own terms.
 - Open-Meteo (weather, only if you turn it on).
 Purpose: returning the weather in your area.
 What it receives: an approximate location (rounded to about 10 km), without your name or account.
@@ -779,7 +801,7 @@ What it receives: an approximate location (rounded to about 10 km), without your
 Purpose: converting amounts between currencies.
 What it receives: none of your data: the app only downloads the exchange rate table.
 
-As with any internet connection, these services may see the IP address your phone connects from. We do not share data with anyone for advertising or marketing purposes.
+As with any internet connection, these services may see the IP address your phone connects from (in Sentry’s case, it is not stored in the report). We do not share data with anyone for advertising or marketing purposes.
 
 ## 10. Where data is stored and how it is protected
 
@@ -787,7 +809,7 @@ Your account data is stored on Supabase’s infrastructure. Everything travels e
 
 ## 11. How long data is kept
 
-We keep your data while your account is active. When you delete your account, your account and everything linked to it in our database are deleted. The only things that remain are the anonymous welcome-flow analytics (which were never linked to your account), the technical record of each purchase notice RevenueCat sends us, which includes the identifier of the deleted account and the details of that purchase, and, if someone else subscribed with your invitation code, that code in the record of their redemption, no longer linked to your account. Apple and RevenueCat keep their own history of your purchases under their own policies.
+We keep your data while your account is active. When you delete your account, your account and everything linked to it in our database are deleted. The only things that remain are the anonymous analytics of the welcome flow and of the Tookie+ offers (which were never linked to your account), the error reports Sentry keeps for a limited time (also not linked to your account), the technical record of each purchase notice RevenueCat sends us, which includes the identifier of the deleted account and the details of that purchase, and, if someone else subscribed with your invitation code, that code in the record of their redemption, no longer linked to your account. Apple and RevenueCat keep their own history of your purchases under their own policies.
 
 ## 12. Your rights and how to delete your account
 
@@ -824,7 +846,7 @@ support@tookieapps.com
 
 Dirección: https://tookieapps.com/privacidad.html#es
 
-Última actualización: 27 de noviembre de 2026
+Última actualización: 30 de noviembre de 2026
 
 Esta política explica qué datos maneja la aplicación Tookie (“la app”), para qué los usa y con quién se comparten. La app la desarrolla y opera Santino Castrataro (“nosotros”). También explica qué pasa cuando visitás este sitio web (sección 14). Si tenés dudas, escribinos a support@tookieapps.com.
 
@@ -833,7 +855,7 @@ Esta política explica qué datos maneja la aplicación Tookie (“la app”), p
 - Tookie sirve para llevar el control personal de tus gastos, ingresos y patrimonio.
 - Guardamos tu cuenta y lo que cargás para que la app funcione y tus datos estén cuando volvés a entrar, también desde otro teléfono.
 - No vendemos tus datos. No mostramos publicidad. No te rastreamos en otras apps ni sitios.
-- La foto de un ticket se usa solo para leerlo y no se guarda en tu cuenta ni en nuestros servidores.
+- La foto de un ticket se usa solo para leerlo: se la mandamos a OpenAI, que la lee, y Tookie no la guarda en tu cuenta ni en nuestros servidores. Antes del primer escaneo, la app te pide permiso.
 - Podés borrar tu cuenta y tus datos desde la propia app, cuando quieras.
 
 ## 2. Qué datos guardamos en tu cuenta y para qué
@@ -859,10 +881,17 @@ Base: ejecución del servicio.
 - Compras y suscripción: el plan que tenés, el estado de la prueba gratis y el historial de compras y renovaciones que nos informa RevenueCat; si usás un código de invitación, el canje de ese código. Si alguien usa tu código, guardamos ese canje vinculado a tu cuenta para darte las recompensas; en la app ves solo cuántas personas lo usaron y en qué estado están, no quiénes son.
 Para qué se usa: activar y validar tu acceso a Tookie+, avisarte si falla un cobro, aplicar el beneficio de un código y darte las recompensas por invitar.
 Base: ejecución del contrato de suscripción.
+- Versión de la app que usás: si usás tu cuenta en la versión de la App Store, en una versión de prueba (TestFlight) o en la de desarrollo, y la primera y la última vez que la abriste en cada una.
+Para qué se usa: que nuestras métricas internas separen las cuentas de prueba de las de la gente real (sección 8).
+Base: interés legítimo.
 
 ## 3. Escaneo de tickets
 
 Solo si usás esta función. La foto viaja cifrada a nuestro servidor (una función de Supabase), que se la pasa a OpenAI para leer el comercio, el monto, la moneda, la fecha, una descripción, la categoría, el medio de pago y si la compra es en cuotas. Junto con la foto van la lista de categorías y los nombres de tus medios de pago, para sugerir cuál corresponde. No agregamos tu nombre ni tu correo, pero la foto va completa: si el ticket muestra datos tuyos (por ejemplo, tu nombre, tu DNI o CUIT, o los últimos números de tu tarjeta), OpenAI los puede ver. La imagen no se guarda, ni en tu cuenta ni en nuestros servidores: queda el gasto que confirmás y el registro del escaneo que se describe arriba.
+
+OpenAI recibe la imagen para leerla y la trata según sus condiciones para empresas que usan su API. Según la política de OpenAI para su API (es una política de OpenAI, no una garantía nuestra), OpenAI puede conservar por un tiempo limitado lo que recibe para detectar abusos y no lo usa para entrenar sus modelos.
+
+Tu permiso. Antes de tu primer escaneo, la app te explica todo esto y te pide permiso para mandar la foto a OpenAI. Sin ese permiso no se abre la cámara ni la galería para escanear, y siempre podés cargar el gasto a mano. Podés retirar el permiso cuando quieras en Perfil → Leer tickets con IA; si lo retirás, la app te lo vuelve a pedir antes del próximo escaneo.
 
 ## 4. Lo que queda solo en tu teléfono
 
@@ -871,6 +900,8 @@ Solo si usás esta función. La foto viaja cifrada a nuestro servidor (una funci
 - Respuestas de la pasarela de bienvenida. Se guardan en el teléfono mientras la recorrés y se borran al terminarla. A tu cuenta solo pasan tu nombre (si lo das), las monedas que corresponden al país que elegiste (y, si elegís Estados Unidos, que se activen las categorías de cuentas de EE.UU.) y tu primera meta (si la armás).
 - Bloqueo de compras: la lista de apps que elegís bloquear y las veces que tocás «Elijo esperar». Cómo funciona se explica en la sección 6.
 - «Lo pienso mañana»: las compras que dejás para pensar.
+- Tu permiso para leer tickets con IA: si lo diste y cuándo (sección 3).
+- Compras con tarjeta desde Atajos (opcional): si armás en la app Atajos del iPhone una automatización que se activa al pagar con Apple Pay (Wallet), esa automatización abre Tookie con el importe y el comercio del pago. La app los lee en el teléfono y completa un gasto nuevo con el monto, la moneda y el comercio como nota. No se manda nada hasta que tocás «Guardar»; desde ahí es un gasto como cualquier otro (sección 2). Tookie no tiene acceso a Wallet, a tus tarjetas ni a tus otros pagos: solo recibe lo que esa automatización le pasa, y la podés borrar desde Atajos cuando quieras.
 - Widgets: con Tookie+ en el iPhone, un resumen de tus números para los widgets.
 - Copia para usar sin conexión: una copia de parte de tus datos, para que la app abra rápido y funcione sin internet.
 
@@ -907,9 +938,15 @@ En el iPhone, el aviso de la racha también puede aparecer como una tarjeta en l
 
 Podés apagar cada tema en Perfil → Notificaciones, o todas desde los ajustes del teléfono.
 
-## 8. Analítica anónima de la pasarela de bienvenida
+## 8. Analítica anónima, métricas internas y reportes de errores
 
 Mientras recorrés la pasarela de bienvenida, la app registra de forma anónima: un identificador de sesión aleatorio (que no se vincula con tu cuenta), qué pantallas viste, si saltaste alguna parte, cómo terminó el recorrido (si compraste, si entraste a la app o si ya tenías cuenta), los pasos de una compra en la pantalla de precios (si la empezaste, si la cancelaste, si hubo un error o si restauraste una compra anterior), si diste tu nombre o armaste tu primera meta (solo “sí” o “no”), la plataforma, el idioma, la versión de la pasarela y si es una versión de prueba o la de la tienda. No incluye lo que escribís ni lo que respondés (ni tu nombre, ni tu meta, ni su monto). Lo usamos para entender en qué punto la gente abandona el alta y mejorar esas pantallas (interés legítimo).
+
+Ofertas de Tookie+. Con el plan gratis, la app también registra de forma anónima, con ese mismo identificador aleatorio, qué pasa con las ofertas de Tookie+: si apareció el botón de la oferta y si lo tocaste, qué versión de la pantalla de la oferta viste (también la que aparece al tocar una función de Tookie+), si empezaste una compra y si se completó, se canceló o dio error, si fuiste a ver todos los planes, si cerraste la oferta o restauraste una compra, la plataforma, el idioma y si es una versión de prueba o la de la tienda. No incluye tu cuenta, tu nombre ni lo que cargás. Lo usamos para saber qué oferta se entiende mejor (interés legítimo).
+
+Versión de la app de tu cuenta. Esto sí está vinculado a tu cuenta: cada vez que abrís la app con tu sesión iniciada, se anota si es la versión de la App Store, una de prueba (TestFlight) o la de desarrollo (sección 2). Sirve solo para que nuestras métricas internas no mezclen las cuentas de prueba con las de la gente real, y se borra con tu cuenta.
+
+Reportes de errores. Si la app tiene un error o se cierra de forma inesperada, manda un reporte a Sentry (de Functional Software, Inc.) con el error, la versión de la app y el modelo y la versión del sistema de tu teléfono. No incluye tu nombre, tu correo, el identificador de tu cuenta ni tu dirección IP, ni lo que cargás en la app. Lo usamos solo para encontrar y arreglar fallas (interés legítimo). Además, en una muestra de las veces que abrís la app (más o menos 1 de cada 10), manda datos de rendimiento: cuánto tarda en abrir y en cambiar de pantalla y en responder los pedidos a nuestro servidor, sin su contenido. Cada reporte puede incluir las pantallas que abriste justo antes del error. Sentry conserva esos reportes por un tiempo limitado, según sus condiciones.
 
 Fuera de esto y de lo que se describe en esta política, la app no usa otras herramientas de analítica ni de publicidad. La app no recopila tus contactos, tu actividad de navegación ni identificadores publicitarios.
 
@@ -925,14 +962,17 @@ Para qué: iniciar sesión con Apple, cobrar las compras de la App Store y entre
 Qué recibe: lo necesario para iniciar sesión, para cada compra y para cada aviso. Nosotros no vemos los datos de tu tarjeta.
 - RevenueCat (gestión de suscripciones).
 Para qué: validar las compras de la App Store y activar Tookie+.
-Qué recibe: el identificador de tu cuenta de Tookie, la información de tus compras y cuándo ves la pantalla de precios.
+Qué recibe: el identificador de tu cuenta de Tookie, la información de tus compras y cuándo ves la pantalla de precios o una pantalla de oferta.
 Si pedís un reembolso: cuando le pedís a Apple que te devuelva una compra de Tookie+, Apple nos pregunta cómo se usó y RevenueCat le responde en nuestro nombre con datos de uso como hace cuánto tenés la cuenta, cuánto usaste la app, cuánto compraste y te reembolsaron antes, y si la compra tuvo prueba gratis. Sirve solo para que Apple decida el reembolso. No incluye tus gastos, tus ingresos, tu nombre ni tu correo.
 - OpenAI (IA que lee los tickets).
 Para qué: leer los datos de la foto de un ticket.
-Qué recibe: la imagen completa del ticket (con cualquier dato que se vea en ella), la lista de categorías y los nombres de tus medios de pago, solo cuando escaneás. OpenAI trata esos datos según sus propias condiciones para empresas que usan su API.
-- Expo (servicio de notificaciones).
-Para qué: entregar los avisos que manda nuestro servidor.
-Qué recibe: el token de notificaciones de tu teléfono y el texto del aviso.
+Qué recibe: la imagen completa del ticket (con cualquier dato que se vea en ella), la lista de categorías y los nombres de tus medios de pago, solo cuando escaneás y si nos diste permiso. OpenAI trata esos datos según sus propias condiciones para empresas que usan su API (sección 3).
+- Expo (650 Industries; servicio de notificaciones y de actualizaciones de la app).
+Para qué: entregar los avisos que manda nuestro servidor y que la app pueda bajar actualizaciones de su propio contenido.
+Qué recibe: el token de notificaciones de tu teléfono y el texto del aviso. Cuando la app busca o baja una actualización desde los servidores de Expo, Expo ve ese pedido (la dirección IP y la versión de la app), como en cualquier descarga.
+- Sentry (Functional Software, Inc.; reportes de errores).
+Para qué: avisarnos cuando la app falla o anda lenta, para poder arreglarlo.
+Qué recibe: el error, datos de rendimiento, la versión de la app y el modelo y la versión del sistema de tu teléfono, sin tu nombre, tu correo, el identificador de tu cuenta ni tu dirección IP (sección 8). Sentry lo conserva por un tiempo limitado, según sus condiciones.
 - Open-Meteo (clima, solo si lo activás).
 Para qué: devolver el clima de tu zona.
 Qué recibe: una ubicación aproximada (redondeada a unos 10 km), sin tu nombre ni tu cuenta.
@@ -940,7 +980,7 @@ Qué recibe: una ubicación aproximada (redondeada a unos 10 km), sin tu nombre 
 Para qué: convertir montos entre monedas.
 Qué recibe: ningún dato tuyo: la app solo descarga la tabla de cotizaciones.
 
-Como pasa con cualquier conexión a internet, estos servicios pueden ver la dirección IP desde la que se conecta tu teléfono. No compartimos datos con nadie para fines publicitarios o de marketing.
+Como pasa con cualquier conexión a internet, estos servicios pueden ver la dirección IP desde la que se conecta tu teléfono (en el caso de Sentry, no se guarda en el reporte). No compartimos datos con nadie para fines publicitarios o de marketing.
 
 ## 10. Dónde se guardan y cómo se protegen
 
@@ -948,7 +988,7 @@ Los datos de tu cuenta se guardan en la infraestructura de Supabase. Todo viaja 
 
 ## 11. Cuánto tiempo se conservan
 
-Conservamos tus datos mientras tu cuenta esté activa. Cuando eliminás tu cuenta, se borran tu cuenta y todo lo que está asociado a ella en nuestra base de datos. Quedan solo la analítica anónima de la pasarela (que nunca estuvo vinculada a tu cuenta), el registro técnico de cada aviso de compra que nos manda RevenueCat, que incluye el identificador de la cuenta borrada y los datos de esa compra, y, si otra persona se suscribió con tu código de invitación, ese código en el registro de su canje, ya sin vínculo con tu cuenta. Apple y RevenueCat conservan su propio historial de tus compras según sus políticas.
+Conservamos tus datos mientras tu cuenta esté activa. Cuando eliminás tu cuenta, se borran tu cuenta y todo lo que está asociado a ella en nuestra base de datos. Quedan solo la analítica anónima de la pasarela y de las ofertas de Tookie+ (que nunca estuvo vinculada a tu cuenta), los reportes de errores que guarda Sentry por un tiempo limitado (tampoco están vinculados a tu cuenta), el registro técnico de cada aviso de compra que nos manda RevenueCat, que incluye el identificador de la cuenta borrada y los datos de esa compra, y, si otra persona se suscribió con tu código de invitación, ese código en el registro de su canje, ya sin vínculo con tu cuenta. Apple y RevenueCat conservan su propio historial de tus compras según sus políticas.
 
 ## 12. Tus derechos y cómo borrar tu cuenta
 
