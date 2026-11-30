@@ -705,6 +705,9 @@ Legal basis: performance of the subscription contract.
 - Version of the app you use: whether you use your account in the App Store version, a test version (TestFlight) or the development version, and the first and last time you opened it in each one.
 What it is used for: letting our internal metrics tell test accounts apart from real people’s accounts (section 8).
 Legal basis: legitimate interest.
+- «Contact us» messages: if you write to us from Profile → «Contact us», the topic, your message, the email you leave for our reply, the app and phone system versions, the app language and your account identifier. We store it in our database and it reaches us by email through Resend (section 9). It does not include your amounts or your expenses.
+What it is used for: reading your message and replying to you. If you delete your account, your messages are deleted with it.
+Legal basis: performance of the service.
 
 ## 3. Receipt scanning
 
@@ -794,6 +797,9 @@ What it receives: your phone’s notification token and the text of the notifica
 - Sentry (Functional Software, Inc.; error reports).
 Purpose: letting us know when the app fails or runs slowly, so we can fix it.
 What it receives: the error, performance data, the app version and your phone’s model and operating system version, without your name, your email, your account identifier or your IP address (section 8). Sentry keeps it for a limited time, under its own terms.
+- Resend (Resend, Inc.; email delivery, only if you write to us from «Contact us»).
+Purpose: getting your message to us by email.
+What it receives: what you wrote in the form, the email you left for our reply, your account identifier and the app and system versions. Resend keeps it for a limited time, under its own terms.
 - Open-Meteo (weather, only if you turn it on).
 Purpose: returning the weather in your area.
 What it receives: an approximate location (rounded to about 10 km), without your name or account.
@@ -884,6 +890,9 @@ Base: ejecución del contrato de suscripción.
 - Versión de la app que usás: si usás tu cuenta en la versión de la App Store, en una versión de prueba (TestFlight) o en la de desarrollo, y la primera y la última vez que la abriste en cada una.
 Para qué se usa: que nuestras métricas internas separen las cuentas de prueba de las de la gente real (sección 8).
 Base: interés legítimo.
+- Consultas de «Escribinos»: si nos escribís desde Perfil → «Escribinos», el motivo, tu mensaje, el correo que dejás para que te contestemos, la versión de la app y del sistema de tu teléfono, el idioma de la app y el identificador de tu cuenta. Lo guardamos en nuestra base de datos y nos llega por correo a través de Resend (sección 9). No incluye tus montos ni tus gastos.
+Para qué se usa: leer tu consulta y contestarte. Si eliminás tu cuenta, tus consultas se borran con ella.
+Base: ejecución del servicio.
 
 ## 3. Escaneo de tickets
 
@@ -973,6 +982,9 @@ Qué recibe: el token de notificaciones de tu teléfono y el texto del aviso. Cu
 - Sentry (Functional Software, Inc.; reportes de errores).
 Para qué: avisarnos cuando la app falla o anda lenta, para poder arreglarlo.
 Qué recibe: el error, datos de rendimiento, la versión de la app y el modelo y la versión del sistema de tu teléfono, sin tu nombre, tu correo, el identificador de tu cuenta ni tu dirección IP (sección 8). Sentry lo conserva por un tiempo limitado, según sus condiciones.
+- Resend (Resend, Inc.; envío de correos, solo si nos escribís desde «Escribinos»).
+Para qué: hacernos llegar tu consulta por correo.
+Qué recibe: lo que escribiste en el formulario, el correo que dejaste para la respuesta, el identificador de tu cuenta y las versiones de la app y del sistema. Resend lo conserva por un tiempo limitado, según sus condiciones.
 - Open-Meteo (clima, solo si lo activás).
 Para qué: devolver el clima de tu zona.
 Qué recibe: una ubicación aproximada (redondeada a unos 10 km), sin tu nombre ni tu cuenta.
