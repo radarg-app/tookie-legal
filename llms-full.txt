@@ -675,6 +675,7 @@ This policy explains what data the Tookie app (“the app”) handles, what it i
 - We store your account and what you enter so the app works and your data is there when you sign in again, including from another phone.
 - We do not sell your data. We do not show ads. We do not track you across other apps or websites.
 - A receipt photo is used only to read it: we send it to OpenAI, which reads it, and Tookie does not store it in your account or on our servers. Before your first scan, the app asks for your permission.
+- If you use “Type it and I’ll log it” or “Ask Nara”, what you type (and, to answer questions, a summary of your numbers) also goes to OpenAI so it can answer you, with a separate permission. We do not store what you type or your questions.
 - You can delete your account and your data from within the app, at any time.
 
 ## 2. What data we store in your account and why
@@ -697,6 +698,12 @@ Legal basis: performance of the service.
 - Receipt scans: a record of each scan (when it happened, whether it counted toward your allowance and what was read from the receipt), without the image.
 What it is used for: counting the month’s scans on the free plan, not counting the same scan twice if it is retried and keeping track of your receipt achievements.
 Legal basis: performance of the service.
+- Uses of AI to type and ask: a record of each time you use “Type it and I’ll log it” or “Ask Nara” (when it happened, whether it counted toward the month’s allowance and what the AI put together or answered), without what you typed or your question.
+What it is used for: counting the month’s uses on the free plan and not counting the same request twice if it is retried.
+Legal basis: performance of the service.
+- Tookie together (optional): who you are paired with, the invitation code while it is valid, which goals you share and your shared budgets (name, limit and currency), and which of your expenses you marked under a shared budget. The other person sees your first name, the goals you share with their contributions and how much you spent in total in each shared budget; they never see your expenses one by one, your other goals or the rest of your account. If you leave, they stop seeing your data and nothing is deleted from your account.
+What it is used for: letting you save for something together and keep a budget together.
+Legal basis: performance of the service.
 - Purchases and subscription: your plan, the status of your free trial and the purchase and renewal history RevenueCat reports to us; if you use an invitation code, the redemption of that code. If someone uses your code, we store that redemption linked to your account to give you the rewards; in the app you only see how many people used it and what status they are in, not who they are.
 What it is used for: activating and validating your access to Tookie+, letting you know if a payment fails, applying the benefit of a code and giving you the rewards for inviting.
 Legal basis: performance of the subscription contract.
@@ -707,13 +714,17 @@ Legal basis: legitimate interest.
 What it is used for: reading your message and replying to you. If you delete your account, your messages are deleted with it.
 Legal basis: performance of the service.
 
-## 3. Receipt scanning
+## 3. Receipt scanning and other AI features
 
 Only if you use this feature. The photo is sent encrypted to our server (a Supabase function), which passes it to OpenAI to read the merchant, the amount, the currency, the date, a description, the category, the payment method and whether the purchase is in installments. Along with the photo we send the list of categories and the names of your payment methods, to suggest the right one. We do not add your name or email, but the photo is sent in full: if the receipt shows your details (for example, your name, your national ID or tax number, or the last digits of your card), OpenAI can see them. The image is not stored, neither in your account nor on our servers: what remains is the expense you confirm and the scan record described above.
 
 OpenAI receives the image to read it and handles it under its terms for businesses that use its API. Under OpenAI’s API policy (this is OpenAI’s policy, not a guarantee from us), OpenAI may keep what it receives for a limited time to monitor for abuse and does not use it to train its models.
 
 Your permission. Before your first scan, the app explains all this and asks for your permission to send the photo to OpenAI. Without that permission the camera and photo library do not open for scanning, and you can always enter the expense by hand. You can withdraw your permission at any time in Profile → Read receipts with AI; if you do, the app asks again before your next scan.
+
+Typing and asking with AI. Only if you use these features. With “Type it and I’ll log it”, the text you type or dictate with the keyboard (the app does not record audio) and the list of your categories go through our server to OpenAI, which puts together the expense or income; you review it in the form before saving. With “Ask Nara”, your question, what you already said in that same chat and a summary of your numbers built on your phone are sent: totals by month and by category for the last year, this month’s budgets, the names of your goals with their target and progress, and the names and amounts of your recurring expenses. Your individual expenses, your notes, your name and your email are not sent. Neither what you type nor your questions are stored in your account or on our servers, and the chat is not saved: only the usage record described in section 2 remains. OpenAI handles it the same way as receipt photos (see above).
+
+These features have their own permission: the app asks for it before the first time and you can withdraw it in Profile → Type and ask with AI. Without it, you can always enter things by hand.
 
 ## 4. What stays only on your phone
 
@@ -722,7 +733,8 @@ Your permission. Before your first scan, the app explains all this and asks for 
 - Your answers in the welcome flow. They are kept on your phone while you go through it and are deleted when you finish it. Only your name (if you give it), the currencies that match the country you chose (and, if you choose the United States, turning on the US account categories) and your first goal (if you set one up) are saved to your account.
 - Shopping block: the list of apps you choose to block and the times you tap “I’ll wait”. How it works is explained in section 6.
 - “I’ll think about it tomorrow”: the purchases you set aside to think about.
-- Your permission to read receipts with AI: whether you gave it and when (section 3).
+- Your permissions to read receipts and to type and ask with AI: whether you gave them and when (section 3).
+- Challenges with Nara: your current challenge, when it started and how many you completed.
 - Card purchases from Shortcuts (optional): if you set up an automation in the iPhone’s Shortcuts app that runs when you pay with Apple Pay (Wallet), that automation opens Tookie with the amount and merchant of the payment. The app reads them on your phone and fills in a new expense with the amount, the currency and the merchant as a note. Nothing is sent until you tap “Save”; from then on it is an expense like any other (section 2). Tookie has no access to Wallet, your cards or your other payments: it only receives what that automation passes to it, and you can delete the automation in Shortcuts at any time.
 - Widgets: with Tookie+ on iPhone, a summary of your numbers for the widgets.
 - Offline copy: a copy of part of your data, so the app opens quickly and works without internet.
@@ -786,9 +798,9 @@ What it receives: what is needed to sign in, for each purchase and for each noti
 Purpose: validating App Store purchases and activating Tookie+.
 What it receives: your Tookie account identifier, information about your purchases and when you see the pricing screen or an offer screen.
 If you ask for a refund: when you ask Apple to refund a Tookie+ purchase, Apple asks us how it was used and RevenueCat answers on our behalf with usage data such as how long you have had your account, how much you used the app, how much you have bought and been refunded before, and whether the purchase included a free trial. It is used only so Apple can decide on the refund. It does not include your expenses, your income, your name or your email.
-- OpenAI (AI that reads receipts).
-Purpose: reading the data in a receipt photo.
-What it receives: the full receipt image (with any details visible in it), the list of categories and the names of your payment methods, only when you scan and if you gave us permission. OpenAI handles that data under its own terms for API customers (section 3).
+- OpenAI (AI that reads receipts, puts together entries and answers questions).
+Purpose: reading the data in a receipt photo, putting together an entry from what you type and answering your questions to Nara.
+What it receives: the full receipt image (with any details visible in it), the list of categories and the names of your payment methods, only when you scan; what you type to add an entry; and your questions to Nara with the summary of numbers described in section 3. Always only when you use that feature and if you gave us permission. OpenAI handles that data under its own terms for API customers (section 3).
 - Expo (650 Industries; notification and app update service).
 Purpose: delivering the notifications our server sends and letting the app download updates to its own content.
 What it receives: your phone’s notification token and the text of the notification. When the app checks for or downloads an update from Expo’s servers, Expo sees that request (the IP address and the app version), like any download.
@@ -860,6 +872,7 @@ Esta política explica qué datos maneja la aplicación Tookie (“la app”), p
 - Guardamos tu cuenta y lo que cargás para que la app funcione y tus datos estén cuando volvés a entrar, también desde otro teléfono.
 - No vendemos tus datos. No mostramos publicidad. No te rastreamos en otras apps ni sitios.
 - La foto de un ticket se usa solo para leerlo: se la mandamos a OpenAI, que la lee, y Tookie no la guarda en tu cuenta ni en nuestros servidores. Antes del primer escaneo, la app te pide permiso.
+- Si usás «Escribilo y lo cargo yo» o «Preguntale a Nara», lo que escribís (y, para preguntar, un resumen de tus números) también va a OpenAI para responderte, con un permiso aparte. No guardamos ni lo que escribís ni tus preguntas.
 - Podés borrar tu cuenta y tus datos desde la propia app, cuando quieras.
 
 ## 2. Qué datos guardamos en tu cuenta y para qué
@@ -882,6 +895,12 @@ Base: ejecución del servicio.
 - Escaneos de tickets: un registro de cada escaneo (cuándo fue, si se descontó del cupo y lo que se leyó del ticket), sin la imagen.
 Para qué se usa: contar los escaneos del mes en el plan gratis, no descontar dos veces el mismo escaneo si se reintenta y llevar tus logros de tickets.
 Base: ejecución del servicio.
+- Usos de la IA para escribir y preguntar: un registro de cada vez que usás «Escribilo y lo cargo yo» o «Preguntale a Nara» (cuándo fue, si contó para el cupo del mes y lo que la IA armó o respondió), sin lo que escribiste ni tu pregunta.
+Para qué se usa: contar los usos del mes en el plan gratis y no contar dos veces el mismo pedido si se reintenta.
+Base: ejecución del servicio.
+- Tookie en pareja (opcional): con quién formás la pareja, el código de invitación mientras está vigente, qué metas compartís y los presupuestos comunes (nombre, límite y moneda), y qué gastos tuyos marcaste en un presupuesto común. La otra persona ve tu nombre de pila, las metas que compartís con sus aportes y cuánto gastaste en total en cada presupuesto común; nunca ve tus gastos uno por uno, tus otras metas ni el resto de tu cuenta. Si salís de la pareja, deja de ver lo tuyo y no se borra nada de tu cuenta.
+Para qué se usa: que puedan ahorrar para algo en común y llevar un presupuesto juntos.
+Base: ejecución del servicio.
 - Compras y suscripción: el plan que tenés, el estado de la prueba gratis y el historial de compras y renovaciones que nos informa RevenueCat; si usás un código de invitación, el canje de ese código. Si alguien usa tu código, guardamos ese canje vinculado a tu cuenta para darte las recompensas; en la app ves solo cuántas personas lo usaron y en qué estado están, no quiénes son.
 Para qué se usa: activar y validar tu acceso a Tookie+, avisarte si falla un cobro, aplicar el beneficio de un código y darte las recompensas por invitar.
 Base: ejecución del contrato de suscripción.
@@ -892,13 +911,17 @@ Base: interés legítimo.
 Para qué se usa: leer tu consulta y contestarte. Si eliminás tu cuenta, tus consultas se borran con ella.
 Base: ejecución del servicio.
 
-## 3. Escaneo de tickets
+## 3. Escaneo de tickets y otras funciones con IA
 
 Solo si usás esta función. La foto viaja cifrada a nuestro servidor (una función de Supabase), que se la pasa a OpenAI para leer el comercio, el monto, la moneda, la fecha, una descripción, la categoría, el medio de pago y si la compra es en cuotas. Junto con la foto van la lista de categorías y los nombres de tus medios de pago, para sugerir cuál corresponde. No agregamos tu nombre ni tu correo, pero la foto va completa: si el ticket muestra datos tuyos (por ejemplo, tu nombre, tu DNI o CUIT, o los últimos números de tu tarjeta), OpenAI los puede ver. La imagen no se guarda, ni en tu cuenta ni en nuestros servidores: queda el gasto que confirmás y el registro del escaneo que se describe arriba.
 
 OpenAI recibe la imagen para leerla y la trata según sus condiciones para empresas que usan su API. Según la política de OpenAI para su API (es una política de OpenAI, no una garantía nuestra), OpenAI puede conservar por un tiempo limitado lo que recibe para detectar abusos y no lo usa para entrenar sus modelos.
 
 Tu permiso. Antes de tu primer escaneo, la app te explica todo esto y te pide permiso para mandar la foto a OpenAI. Sin ese permiso no se abre la cámara ni la galería para escanear, y siempre podés cargar el gasto a mano. Podés retirar el permiso cuando quieras en Perfil → Leer tickets con IA; si lo retirás, la app te lo vuelve a pedir antes del próximo escaneo.
+
+Escribir y preguntar con IA. Solo si usás estas funciones. Con «Escribilo y lo cargo yo», el texto que escribís o dictás con el teclado (la app no graba audio) y la lista de tus categorías van por nuestro servidor a OpenAI, que arma el gasto o el ingreso; antes de guardarlo lo revisás en el formulario. Con «Preguntale a Nara», van tu pregunta, lo que ya hablaron en esa misma charla y un resumen de tus números armado en tu teléfono: totales por mes y por categoría del último año, tus presupuestos del mes, los nombres de tus metas con su objetivo y su avance, y los nombres y montos de tus gastos fijos. No van tus gastos uno por uno, tus notas, tu nombre ni tu correo. Ni lo que escribís ni tus preguntas se guardan en tu cuenta ni en nuestros servidores, y la charla no se guarda: queda solo el registro del uso descrito en la sección 2. OpenAI lo trata igual que las fotos de tickets (ver arriba).
+
+Estas funciones tienen su propio permiso: la app te lo pide antes de la primera vez y lo podés retirar en Perfil → Escribir y preguntar con IA. Sin ese permiso, siempre podés cargar a mano.
 
 ## 4. Lo que queda solo en tu teléfono
 
@@ -907,7 +930,8 @@ Tu permiso. Antes de tu primer escaneo, la app te explica todo esto y te pide pe
 - Respuestas de la pasarela de bienvenida. Se guardan en el teléfono mientras la recorrés y se borran al terminarla. A tu cuenta solo pasan tu nombre (si lo das), las monedas que corresponden al país que elegiste (y, si elegís Estados Unidos, que se activen las categorías de cuentas de EE.UU.) y tu primera meta (si la armás).
 - Bloqueo de compras: la lista de apps que elegís bloquear y las veces que tocás «Elijo esperar». Cómo funciona se explica en la sección 6.
 - «Lo pienso mañana»: las compras que dejás para pensar.
-- Tu permiso para leer tickets con IA: si lo diste y cuándo (sección 3).
+- Tus permisos para leer tickets y para escribir y preguntar con IA: si los diste y cuándo (sección 3).
+- Retos con Nara: el reto que tenés en curso, cuándo empezó y cuántos lograste.
 - Compras con tarjeta desde Atajos (opcional): si armás en la app Atajos del iPhone una automatización que se activa al pagar con Apple Pay (Wallet), esa automatización abre Tookie con el importe y el comercio del pago. La app los lee en el teléfono y completa un gasto nuevo con el monto, la moneda y el comercio como nota. No se manda nada hasta que tocás «Guardar»; desde ahí es un gasto como cualquier otro (sección 2). Tookie no tiene acceso a Wallet, a tus tarjetas ni a tus otros pagos: solo recibe lo que esa automatización le pasa, y la podés borrar desde Atajos cuando quieras.
 - Widgets: con Tookie+ en el iPhone, un resumen de tus números para los widgets.
 - Copia para usar sin conexión: una copia de parte de tus datos, para que la app abra rápido y funcione sin internet.
@@ -971,9 +995,9 @@ Qué recibe: lo necesario para iniciar sesión, para cada compra y para cada avi
 Para qué: validar las compras de la App Store y activar Tookie+.
 Qué recibe: el identificador de tu cuenta de Tookie, la información de tus compras y cuándo ves la pantalla de precios o una pantalla de oferta.
 Si pedís un reembolso: cuando le pedís a Apple que te devuelva una compra de Tookie+, Apple nos pregunta cómo se usó y RevenueCat le responde en nuestro nombre con datos de uso como hace cuánto tenés la cuenta, cuánto usaste la app, cuánto compraste y te reembolsaron antes, y si la compra tuvo prueba gratis. Sirve solo para que Apple decida el reembolso. No incluye tus gastos, tus ingresos, tu nombre ni tu correo.
-- OpenAI (IA que lee los tickets).
-Para qué: leer los datos de la foto de un ticket.
-Qué recibe: la imagen completa del ticket (con cualquier dato que se vea en ella), la lista de categorías y los nombres de tus medios de pago, solo cuando escaneás y si nos diste permiso. OpenAI trata esos datos según sus propias condiciones para empresas que usan su API (sección 3).
+- OpenAI (IA que lee los tickets, arma movimientos y responde preguntas).
+Para qué: leer los datos de la foto de un ticket, armar un movimiento con lo que escribís y responder tus preguntas a Nara.
+Qué recibe: la imagen completa del ticket (con cualquier dato que se vea en ella), la lista de categorías y los nombres de tus medios de pago, solo cuando escaneás; lo que escribís para cargar un movimiento; y tus preguntas a Nara con el resumen de números de la sección 3. Siempre solo cuando usás esa función y si nos diste el permiso. OpenAI trata esos datos según sus propias condiciones para empresas que usan su API (sección 3).
 - Expo (650 Industries; servicio de notificaciones y de actualizaciones de la app).
 Para qué: entregar los avisos que manda nuestro servidor y que la app pueda bajar actualizaciones de su propio contenido.
 Qué recibe: el token de notificaciones de tu teléfono y el texto del aviso. Cuando la app busca o baja una actualización desde los servidores de Expo, Expo ve ese pedido (la dirección IP y la versión de la app), como en cualquier descarga.
