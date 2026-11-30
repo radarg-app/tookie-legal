@@ -25,25 +25,85 @@
   <url>
     <loc>https://tookieapps.com/guides/</loc>
     <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tookieapps.com/guides/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tookieapps.com/es/guias/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tookieapps.com/guides/"/>
   </url>
   <url>
     <loc>https://tookieapps.com/guides/how-to-stop-impulse-buying/</loc>
     <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tookieapps.com/guides/how-to-stop-impulse-buying/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tookieapps.com/es/guias/como-dejar-de-comprar-por-impulso/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tookieapps.com/guides/how-to-stop-impulse-buying/"/>
   </url>
   <url>
     <loc>https://tookieapps.com/guides/track-spending-without-linking-your-bank/</loc>
     <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tookieapps.com/guides/track-spending-without-linking-your-bank/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tookieapps.com/es/guias/controlar-gastos-sin-conectar-el-banco/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tookieapps.com/guides/track-spending-without-linking-your-bank/"/>
   </url>
   <url>
     <loc>https://tookieapps.com/guides/hours-of-work-calculator/</loc>
     <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tookieapps.com/guides/hours-of-work-calculator/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tookieapps.com/es/guias/cuantas-horas-de-trabajo-cuesta/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tookieapps.com/guides/hours-of-work-calculator/"/>
   </url>
   <url>
     <loc>https://tookieapps.com/guides/save-for-a-trip/</loc>
     <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tookieapps.com/guides/save-for-a-trip/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tookieapps.com/es/guias/ahorrar-para-un-viaje/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tookieapps.com/guides/save-for-a-trip/"/>
   </url>
   <url>
     <loc>https://tookieapps.com/guides/budget-apps-compared/</loc>
     <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tookieapps.com/guides/budget-apps-compared/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tookieapps.com/es/guias/comparacion-apps-de-presupuesto/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tookieapps.com/guides/budget-apps-compared/"/>
+  </url>
+  <url>
+    <loc>https://tookieapps.com/es/guias/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tookieapps.com/guides/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tookieapps.com/es/guias/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tookieapps.com/guides/"/>
+  </url>
+  <url>
+    <loc>https://tookieapps.com/es/guias/como-dejar-de-comprar-por-impulso/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tookieapps.com/guides/how-to-stop-impulse-buying/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tookieapps.com/es/guias/como-dejar-de-comprar-por-impulso/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tookieapps.com/guides/how-to-stop-impulse-buying/"/>
+  </url>
+  <url>
+    <loc>https://tookieapps.com/es/guias/controlar-gastos-sin-conectar-el-banco/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tookieapps.com/guides/track-spending-without-linking-your-bank/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tookieapps.com/es/guias/controlar-gastos-sin-conectar-el-banco/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tookieapps.com/guides/track-spending-without-linking-your-bank/"/>
+  </url>
+  <url>
+    <loc>https://tookieapps.com/es/guias/cuantas-horas-de-trabajo-cuesta/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tookieapps.com/guides/hours-of-work-calculator/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tookieapps.com/es/guias/cuantas-horas-de-trabajo-cuesta/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tookieapps.com/guides/hours-of-work-calculator/"/>
+  </url>
+  <url>
+    <loc>https://tookieapps.com/es/guias/ahorrar-para-un-viaje/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tookieapps.com/guides/save-for-a-trip/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tookieapps.com/es/guias/ahorrar-para-un-viaje/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tookieapps.com/guides/save-for-a-trip/"/>
+  </url>
+  <url>
+    <loc>https://tookieapps.com/es/guias/comparacion-apps-de-presupuesto/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tookieapps.com/guides/budget-apps-compared/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tookieapps.com/es/guias/comparacion-apps-de-presupuesto/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tookieapps.com/guides/budget-apps-compared/"/>
   </url>
 </urlset>

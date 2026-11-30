@@ -1240,3 +1240,209 @@ Goodbudget and EveryDollar have free plans that work without a bank. Among paid 
 ### Is YNAB or Monarch better for spending less?
 
 YNAB makes you plan before you spend, which helps if you’ll do the work. Monarch shows a clearer full picture of your money. If your problem is impulse buys, a tool that adds a pause before buying may help more than either.
+
+# Guías en español
+
+## Cómo dejar de comprar por impulso (en el celular, de noche, en Mercado Libre o Amazon)
+
+https://tookieapps.com/es/guias/como-dejar-de-comprar-por-impulso/
+
+Para dejar de comprar por impulso, hacé que comprar sea más lento: sacá las tarjetas guardadas, esperá al menos 24 horas antes de pagar y poné una pausa delante de las apps de compras que te tientan. La fuerza de voluntad sola casi nunca alcanza; un poco de fricción justo en el momento de comprar, sí.
+
+### Por qué compramos por impulso
+
+La mayoría de las compras por impulso pasan cuando comprar es un toque y estás aburrido, cansado o estresado. La noche es el momento clásico: el autocontrol está bajo y la tienda está en el bolsillo.
+La solución no es esforzarse más. Es poner una pausa corta entre querer algo y pagarlo, para que las ganas tengan tiempo de pasar.
+
+### 7 pasos que funcionan
+
+- Sacá las tarjetas guardadas de Mercado Libre, Amazon, Shein, Temu y del navegador, y apagá la compra en un toque. Tener que escribir la tarjeta te da un momento para cambiar de idea.
+- Usá una regla de espera. Dejá lo que querés en el carrito o en una nota y esperá 24 horas (una semana si es algo caro). Si mañana lo seguís queriendo, compralo.
+- Apagá las notificaciones de las tiendas y desuscribite de los mails de ofertas. Muchas compras de noche empiezan con un "solo por hoy".
+- Poné una pausa delante de las apps de compras. Un estudio de 2023 en PNAS encontró que una pausa corta antes de abrir una app hizo que la gente la abriera menos (Grüning, Riedel y Lorenz-Spreen). Lo podés hacer gratis con Tiempo en pantalla (más abajo) o con una app.
+- Pasá el precio a horas de trabajo. "US$ 120" es abstracto; "6 horas de mi sábado", no. Mirá cómo calcular las horas de trabajo.
+- Mirá cuánto llevás gastado. Solemos olvidar cuánto ya gastamos. Ver "este mes llevás US$ 240 en ropa" justo después de comprar hace que la próxima compra sea menos automática.
+- Dale un destino al dinero. Una meta con nombre (un viaje, un fondo de emergencia) hace que no comprar se sienta como avanzar y no como perder.
+
+### Lo gratis en iPhone: Tiempo en pantalla
+
+El iPhone puede limitar las apps de compras sin instalar nada:
+- Abrí Ajustes → Tiempo en pantalla → Límites de apps → Agregar límite (en iOS 27 cambió de nombre: Apple lo explica en su guía).
+- Elegí Mercado Libre, Amazon, Shein, Temu y las tiendas que te tientan, con un límite de 1 minuto por día.
+- Poné un código de Tiempo en pantalla, mejor si lo elige otra persona. Sin código, el límite se puede ignorar.
+Funciona, pero es fácil de apagar y no te dice cuánto ahorraste por esperar. Los menús cambian entre versiones de iOS: Apple los explica en su guía de Tiempo en pantalla.
+
+### Apps que ponen una pausa antes de comprar
+
+Si Tiempo en pantalla te resulta muy fácil de saltear, una app puede poner la pausa por vos. Funcionan de maneras distintas:
+- Una pausa al abrir una app de compras. Apps generales como one sec y Opal lo hacen con cualquier app que elijas. Tookie lo hace dentro de una app de gastos: con el Bloqueo de compras (de Tookie+) elegís las tiendas y, si abrís una, aparece una pantalla de Tookie con un solo botón, «Elijo esperar». Desde esa pantalla no se desbloquea: la decisión se cambia en Tookie. Usa Tiempo en pantalla de Apple, y Tookie nunca ve qué apps tenés.
+- Una lista de espera para lo que querés. Apps como CartPause guardan algo entre 24 y 72 horas antes de que decidas. «¿Lo compro?» de Tookie (gratis) tiene «Lo pienso mañana», que al día siguiente te pregunta si lo seguís queriendo.
+- Un presupuesto que muestra lo que resignás. Apps como YNAB hacen que cada compra sea elegir entre categorías.
+Elegí según dónde te pasan las compras por impulso: en el celular, una app de pausa; cuando ves algo y lo querés ya, una lista de espera; si no sabés a dónde se va el dinero, una app de gastos que te muestre cuánto llevás.
+
+### Cómo ayuda Tookie (sin exagerar)
+
+Tookie es una app de gastos para iPhone pensada para que gastes menos, no solo para anotar. Con el plan gratis cargás todos tus gastos, ves cuánto llevás en cada categoría y usás «¿Lo compro?» para ver cuántas horas de trabajo te cuesta algo y cuánto de tu meta cubriría. El Bloqueo de compras, que pone en pausa las tiendas que elegís, es de Tookie+ (US$ 5,99 por mes o US$ 39,99 por año, con 3 días de prueba gratis para quien se suscribe por primera vez).
+Para quién no es: si querés que los movimientos del banco entren solos, Tookie no es para vos. No se conecta a tu banco: los gastos los cargás a mano o con una foto del ticket.
+
+### ¿Qué es la regla de las 24 horas para las compras por impulso?
+
+Antes de comprar algo que no tenías planeado, dejalo en el carrito o en una nota y esperá 24 horas. Si al día siguiente lo seguís queriendo, compralo. La mayoría de las ganas de comprar se pasan en un día.
+
+### ¿Puedo bloquear Mercado Libre o Amazon en el iPhone?
+
+Sí. En Ajustes → Tiempo en pantalla → Límites de apps, poné un límite de 1 minuto para la app y un código de Tiempo en pantalla, así el límite no se puede ignorar. Los nombres de los menús cambian entre versiones de iOS: fijate en la guía de Apple para la tuya.
+
+### ¿Hay alguna app que ponga en pausa las apps de compras?
+
+Sí. one sec y Opal ponen una pausa antes de cualquier app que elijas. El Bloqueo de compras de Tookie (Tookie+) lo hace dentro de una app de gastos, con un solo botón, «Elijo esperar», y la cuenta de cuántas veces elegiste esperar.
+
+## Cómo controlar tus gastos sin conectar tu cuenta del banco
+
+https://tookieapps.com/es/guias/controlar-gastos-sin-conectar-el-banco/
+
+Podés controlar tus gastos sin darle a ninguna app la clave de tu banco: usá la sección de gastos de la app de tu banco, bajá tus movimientos a una planilla o usá una app de gastos donde cargás vos cada compra. Cargar a mano lleva unos segundos por compra y, para mucha gente, ese momento es justo el que hace notar a dónde va el dinero.
+
+### Tres formas, de menos esfuerzo a más control
+
+- La app de tu banco. Muchos bancos ya agrupan los gastos por categoría. Prendé un aviso por cada compra y usá una sola tarjeta para el día a día.
+- Una planilla. Una vez por semana bajá tus movimientos (CSV o Excel), pegalos en Google Sheets o Excel, sumá una columna de categoría y totalizá. Unos 10 minutos por semana, y nada se conecta a tu banco.
+- Una app de gastos manual. Cargás cada compra en el celular, a mano o con una foto del ticket. Sirve con efectivo, con cualquier banco y en cualquier moneda.
+
+### Apps que funcionan sin conectar el banco
+
+Precios como figuran en el sitio de cada empresa, revisados el 30 de noviembre de 2026, en dólares. Revisalos antes de suscribirte.
+App | Plan gratis | Plan pago | Sirve para | 
+Goodbudget | 20 sobres, 1 cuenta, 2 dispositivos | US$ 10 por mes o US$ 80 por año (fuente) | Presupuesto por sobres, parejas | 
+EveryDollar | Presupuesto manual, sin límite de tiempo | US$ 17,99 por mes o US$ 79,99 por año; suma conexión con el banco (fuente) | El método de Ramsey. La app del celular es solo para EE.UU. | 
+YNAB | 34 días de prueba | US$ 14,99 por mes o US$ 109 por año (fuente); conectar el banco es opcional | Un método estricto: "cada dólar tiene un trabajo" | 
+Tookie | Gastos e ingresos sin límite, 5 escaneos de tickets por mes, presupuestos, 1 meta de ahorro | Tookie+: US$ 5,99 por mes o US$ 39,99 por año, 3 días de prueba gratis | Gastar menos y frenar las compras por impulso, en iPhone, en 16 idiomas y 38 monedas |
+
+### Cómo hacer que cargar a mano te dure
+
+- Cargalo antes de guardar el celular. El momento de pagar es el más fácil; dejarlo para la noche es como empiezan los huecos.
+- Sacale una foto al ticket si escribir te parece lento. En Tookie, una IA lee el comercio, el monto, la fecha y la categoría de la foto, y vos los revisás antes de guardar. La foto no se guarda.
+- Usá pocas categorías. Comida, transporte, casa, salidas y "otros" alcanzan para empezar.
+- Revisá una vez por semana. Cinco minutos el domingo para mirar la semana te muestran lo que te olvidaste.
+
+### ¿Es inseguro conectar el banco?
+
+La mayoría de las apps grandes de presupuesto se conectan a través de intermediarios como Plaid, que no le pasan tu clave a la app. No es una locura, pero quiere decir que una empresa puede leer cada movimiento. Además, esas conexiones están pensadas sobre todo para bancos de EE.UU.: antes de pagar, fijate si funcionan con el tuyo. Si preferís decidir vos qué se carga, una app manual te deja esa decisión. Tookie no se conecta a tu banco, tus tarjetas ni billeteras virtuales, no vende tus datos y no muestra publicidad.
+
+### ¿Qué apps de presupuesto no necesitan cuenta del banco?
+
+Goodbudget y la versión gratis de EveryDollar son manuales, YNAB te deja cargar cuentas a mano, y Tookie nunca se conecta a tu banco: cargás los gastos a mano o con una foto del ticket.
+
+### ¿Rocket Money funciona sin conectar el banco?
+
+No. Rocket Money funciona leyendo tus movimientos, así que tenés que conectar al menos una cuenta. Si no querés, usá una app manual.
+
+### ¿Vale la pena anotar los gastos a mano?
+
+Para mucha gente, sí: escribir o fotografiar cada compra lleva unos segundos y hace que notes el gasto en el momento, algo que un listado automático no logra.
+
+## ¿Cuántas horas de trabajo cuesta? Calculalo antes de comprar
+
+https://tookieapps.com/es/guias/cuantas-horas-de-trabajo-cuesta/
+
+Dividí el precio por lo que cobrás en mano por hora de trabajo: horas de trabajo = precio ÷ lo que cobrás por hora. Unos auriculares de US$ 300, para alguien que cobra US$ 20 por hora después de impuestos, cuestan 15 horas de trabajo, casi dos días enteros.
+
+### La fórmula
+
+Horas de trabajo = precio ÷ lo que cobrás en mano por hora.
+- Si cobrás por hora: usá lo que cobrás por hora después de impuestos.
+- Si cobrás un sueldo: sueldo en mano del mes ÷ horas que trabajás en el mes. Con 5 días por semana de 8 horas, son unas 173 horas por mes (40 × 52 ÷ 12).
+Usá el sueldo en mano, no el bruto: es el dinero que de verdad gastás. La cuenta sirve igual en pesos, reales o la moneda que uses.
+
+### Ejemplos
+
+Compra | Precio | A US$ 15 por hora | A US$ 20 por hora | A US$ 30 por hora | 
+Cena por delivery | US$ 45 | 3 horas | 2,3 horas | 1,5 horas | 
+Zapatillas | US$ 120 | 8 horas | 6 horas | 4 horas | 
+Auriculares | US$ 300 | 20 horas | 15 horas | 10 horas | 
+Celular nuevo | US$ 1.000 | 66,7 horas | 50 horas | 33,3 horas | 
+Los montos por hora son en mano. Los ejemplos son ilustrativos.
+
+### En qué se podría convertir ese dinero
+
+El otro costo de una compra es en qué se podría haber convertido ese dinero. Con un rendimiento del 10 % anual, un supuesto habitual a largo plazo para un índice amplio de acciones (no es una promesa), US$ 300 invertidos valdrían unos US$ 778 en 10 años y unos US$ 2.018 en 20 (300 × 1,110 y 300 × 1,120).
+Los investigadores llaman a no pensar en esto "desatención al costo de oportunidad": cuando compramos, casi nunca pensamos qué otra cosa podría hacer ese dinero (Frederick y otros, 2009).
+Son estimaciones solo para informarte, no un consejo financiero.
+
+### Verlo solo, antes de comprar
+
+Podés hacer la cuenta con la calculadora del celular cada vez, o usar algo que la haga por vos. «¿Lo compro?» de Tookie (gratis en iPhone) toma el precio y te muestra cuántas horas de trabajo cuesta, según el sueldo que cargás, cuánto valdría ese dinero invertido y cuánto de tu meta cubriría. Después elegís: comprarlo, «No lo compro» (el dinero va a Dinero ahorrado o a una meta) o «Lo pienso mañana».
+También hay una calculadora rápida en el inicio de Tookie.
+
+### ¿Cómo calculo cuántas horas tengo que trabajar para comprar algo?
+
+Dividí el precio por lo que cobrás en mano por hora. Si cobrás un sueldo, primero dividí el sueldo en mano del mes por las horas que trabajás en el mes (unas 173 con 40 horas por semana).
+
+### ¿Uso el sueldo bruto o el neto?
+
+El neto, lo que cobrás en mano. Los impuestos son dinero que nunca llegás a gastar, así que el bruto hace que las compras parezcan más baratas de lo que son.
+
+## Cómo ahorrar para un viaje cuando siempre terminás gastando todo
+
+https://tookieapps.com/es/guias/ahorrar-para-un-viaje/
+
+Ahorrá el día que cobrás, no a fin de mes: calculá cuánto cuesta el viaje, dividilo por los cobros que te quedan y separá ese monto apenas te pagan. Lo que sobra a fin de mes casi nunca sobrevive; el dinero que ya separaste, en general, sí.
+
+### Cinco pasos
+
+- Ponele precio al viaje. Pasajes, alojamiento, comida y un margen. "Brasil en octubre, US$ 3.000" sirve; "un viaje algún día", no.
+- Calculá el monto por cobro. US$ 3.000 en 10 meses son US$ 300 por mes, o US$ 150 por quincena si cobrás dos veces por mes.
+- Separalo el día que cobrás. En una cuenta de ahorro aparte, mejor en otro banco, para que no esté a un toque.
+- Encontrá de dónde sale. Anotá un mes de gastos y elegí la categoría donde más te pasás. Ahí suele estar el dinero del viaje.
+- Mirá tu avance. Una meta que ves llenarse es más fácil de cuidar que un saldo que nunca mirás.
+
+### Cuando algo te tienta
+
+Antes de una compra que no tenías planeada, comparala con el viaje: "estas zapatillas de US$ 120 son el 4 % de Brasil". Convierte un vago "no debería" en una elección clara. Si decidís no comprarlo, pasá ese dinero directo al viaje, así la decisión se ve como avance.
+
+### Hacerlo con Tookie
+
+En Tookie (iPhone), una meta de ahorro tiene nombre y monto, y avanza con tus aportes o con lo que te sobra cada mes. «¿Lo compro?» te muestra cuánto de tu meta cubriría una compra, y «No lo compro» puede mandar ese dinero a la meta. El plan gratis incluye una meta; con Tookie+, todas las que quieras.
+
+### ¿Cuánto tengo que ahorrar por mes para un viaje?
+
+Dividí lo que cuesta el viaje por los meses que faltan. US$ 3.000 en 10 meses son US$ 300 por mes. Si es mucho, mové la fecha o empezá con una versión más barata del viaje.
+
+## Apps de presupuesto comparadas: cuál te conviene (2026)
+
+https://tookieapps.com/es/guias/comparacion-apps-de-presupuesto/
+
+Si querés el banco conectado y una vista completa de tu dinero, mirá Monarch, Copilot Money o YNAB, a unos US$ 95 a US$ 109 por año, y fijate antes si funcionan con tu banco. Si preferís no conectar el banco, Goodbudget y EveryDollar gratis son manuales, y Tookie es una app de gastos manual para iPhone pensada para gastar menos y frenar las compras por impulso.
+
+### Una al lado de la otra
+
+Precios como figuran en el sitio de cada empresa, revisados el 30 de noviembre de 2026, en dólares. Las promociones cambian seguido: revisalos antes de suscribirte. Tookie lo hacemos nosotros: leé nuestra fila sabiéndolo.
+App | Precio | Plan gratis | Conecta tu banco | Ideal para | 
+YNAB | US$ 14,99 por mes o US$ 109 por año (fuente) | 34 días de prueba | Opcional | Un método práctico: "cada dólar tiene un trabajo" | 
+Monarch | US$ 14,99 por mes o US$ 99,99 por año el plan Core (fuente) | Prueba | Sí | Parejas y una vista completa de cuentas e inversiones | 
+Copilot Money | Entre US$ 95 y US$ 119 por año según la oferta (fuente) | 1 mes de prueba | Sí | Usuarios de Apple que quieren categorías automáticas | 
+Rocket Money | Gratis; Premium es un precio mensual que elegís dentro de un rango (fuente) | Sí | Obligatorio | Encontrar y cancelar suscripciones | 
+EveryDollar | Gratis; Premium US$ 17,99 por mes o US$ 79,99 por año (fuente) | Sí, manual | Solo Premium | El presupuesto base cero de Ramsey (app del celular solo en EE.UU.) | 
+Goodbudget | Gratis; Premium US$ 10 por mes o US$ 80 por año (fuente) | Sí, 20 sobres | Solo Premium | Presupuesto por sobres, parejas | 
+Tookie | Gratis; Tookie+ US$ 5,99 por mes o US$ 39,99 por año, 3 días de prueba gratis | Sí: gastos sin límite, 5 escaneos por mes, presupuestos, 1 meta | Nunca | Gastar menos y frenar las compras por impulso, en iPhone, en 16 idiomas |
+
+### Cómo elegir
+
+- Querés todo automático: Monarch o Copilot Money, si conectan con tu banco. Copilot no tiene app para Android; Monarch funciona en iPhone, Android y la web.
+- Querés un método estricto y no te molesta el esfuerzo: YNAB.
+- Lo querés gratis y manual: Goodbudget o EveryDollar gratis.
+- Querés encontrar suscripciones olvidadas: Rocket Money, que necesita tu banco conectado.
+- Querés gastar menos por impulso, en iPhone, sin conectar el banco y en español: Tookie.
+
+### En qué Tookie es distinto, y en qué no
+
+La mayoría de las apps de presupuesto te muestran lo que ya gastaste. Tookie suma herramientas para el momento antes de comprar: «¿Lo compro?» (horas de trabajo y en qué se podría convertir el dinero) y, con Tookie+, el Bloqueo de compras, una pausa delante de las apps de compras que elijas. Sus funciones se inspiran en estudios publicados de ciencia del comportamiento, y Nara, la ayudante de la app, te acompaña con racha y logros.
+Donde las otras son mejores: Tookie no importa los movimientos del banco, no sigue inversiones como Monarch o Copilot y está solo en iPhone. Si algo de eso te importa, elegí una de las otras.
+
+### ¿Cuál es la app de presupuesto más barata?
+
+Goodbudget y EveryDollar tienen planes gratis que funcionan sin banco. Entre los planes pagos de esta lista, Tookie+ es el más barato, a US$ 39,99 por año; YNAB, Monarch y Copilot rondan los US$ 95 a US$ 119 por año.
+
+### ¿YNAB o Monarch para gastar menos?
+
+YNAB te hace planear antes de gastar, lo que ayuda si vas a hacer el trabajo. Monarch muestra mejor el panorama completo de tu dinero. Si tu problema son las compras por impulso, una herramienta que ponga una pausa antes de comprar puede ayudarte más que cualquiera de las dos.
