@@ -1165,7 +1165,7 @@ These figures are estimates for information only, not financial advice.
 
 ### Seeing it automatically before you buy
 
-You can do the maths on your phone’s calculator each time, or use a tool that does it for you. Tookie’s "Should I buy it?" (free on iPhone) takes the price and shows how many hours of work it costs, based on the salary you enter, what that money could be worth invested and how much of your goal it would cover. Then you choose: buy it, "I won’t buy it" (the money goes to Money saved or a goal) or "I’ll think about it tomorrow".
+You can do the math on your phone’s calculator each time, or use a tool that does it for you. Tookie’s "Should I buy it?" (free on iPhone) takes the price and shows how many hours of work it costs, based on the salary you enter, what that money could be worth invested and how much of your goal it would cover. Then you choose: buy it, "I won’t buy it" (the money goes to Money saved or a goal) or "I’ll think about it tomorrow".
 There is also a quick calculator on Tookie’s home page.
 
 ### How do I calculate how many hours I need to work to buy something?
@@ -1240,6 +1240,169 @@ Goodbudget and EveryDollar have free plans that work without a bank. Among paid 
 ### Is YNAB or Monarch better for spending less?
 
 YNAB makes you plan before you spend, which helps if you’ll do the work. Monarch shows a clearer full picture of your money. If your problem is impulse buys, a tool that adds a pause before buying may help more than either.
+
+## How to track expenses in multiple currencies when you live abroad
+
+https://tookieapps.com/guides/multi-currency-expense-tracker/
+
+Log each expense in the currency you actually paid in, and let the app convert totals to one main currency at the current exchange rate. That way your records stay exact, and you still see one number for the month.
+
+### Why one currency isn’t enough
+
+If you get paid in dollars, pay rent in euros and spend cash in pesos on a trip, converting everything by hand at the moment you buy goes wrong fast: you round, you forget the rate, and a month later nothing adds up.
+What works is to keep two things apart: what you paid (the amount and currency on the receipt) and what it means for your budget (that amount converted to your main currency).
+
+### What to look for in an app
+
+- Any currency on any expense, not one currency per account or per budget.
+- A main currency for totals, converted at a recent exchange rate.
+- Quick switching: your usual currencies at the top, so you don’t scroll a long list every time.
+- A way in that doesn’t depend on a bank from one country: manual entry or a receipt photo works with cash, local cards and digital wallets anywhere.
+
+### Options, and how they handle currencies
+
+- YNAB recommends a separate budget for each currency, so a two-currency life means two budgets (YNAB’s guide).
+- Toshl Finance was built for multiple currencies: each expense can have its own, with a main currency for totals and graphs (Toshl’s blog).
+- A spreadsheet works if you add a currency column and a rate column, and update the rates yourself.
+- Tookie (iPhone) lets every expense and income be in any of 38 currencies and converts totals to your main currency at today’s exchange rate. Your favorite currencies sit at the top, and you can search by currency or by country in any of the app’s 16 languages.
+
+### The 38 currencies in Tookie
+
+ARS, USD, EUR, BRL, UYU, CLP, GBP, MXN, COP, PEN, PYG, BOB, VES, GTQ, HNL, NIO, CRC, PAB, CUP, DOP, CHF, NOK, SEK, DKK, PLN, CZK, HUF, RON, BGN, ISK, UAH, RSD, TRY, RUB, CAD, CNY, JPY and KRW.
+That covers Latin America, Europe, Canada, the US and East Asia. If you need a currency that isn’t on the list, Tookie isn’t the right fit yet.
+
+### Should I convert foreign expenses when I log them?
+
+No. Log the amount and currency you actually paid, and let the app convert totals. You keep an exact record and can still see everything in your main currency.
+
+### Can YNAB handle multiple currencies?
+
+YNAB recommends a separate budget for each currency, so you can’t mix currencies in one plan without workarounds.
+
+## Cute budget apps with a character that make saving fun
+
+https://tookieapps.com/guides/cute-budget-app-with-a-character/
+
+Some budget apps add a character or a game so tracking money feels less like a chore: Fortune City turns each expense into a building in a little city, and Tookie has Nara, a helper whose face follows how your month is going. Pick one that still does the money part well; the character only helps if you keep logging.
+
+### Why a character can help
+
+The hard part of budgeting isn’t the math, it’s coming back every day. A character, a streak or a small reward gives you a reason to open the app, and every time you open it you see where your money is going.
+The catch: a game can become the point. If the app makes you pay to keep playing, or rewards logging over spending less, it won’t change much.
+
+### Apps with a character or a game
+
+- Fortune City (iPhone): each expense you log adds a building to your city, and the type of building matches the category. It doesn’t link to your bank, and it’s free with in-app purchases (App Store).
+- Tookie (iPhone): Nara, the app’s helper, keeps you company. Her face changes with how your month is going, she celebrates your achievements and she never scolds you. Your streak gets a rest day each week, your first expense earns her a hoodie, and 47 achievements unlock accessories she wears (59 in total). On the free plan she wears one at a time; with Tookie+ you mix them.
+
+### What to check before you choose
+
+- Does it help you spend less, or only record? Look for budgets, goals and something that makes you think before buying.
+- Is logging fast? If adding an expense takes more than a few seconds, the character won’t save it.
+- What’s free? Check whether the game or the character needs paid items to keep going.
+- Does it scold you? Guilt makes people stop opening the app. Encouragement works better.
+
+### What Tookie adds beyond Nara
+
+Behind the character, Tookie is an expense tracker designed to help you spend less: "Should I buy it?" shows how many hours of work something costs, budgets warn you before you go over, and with Tookie+ you can put the shopping apps that tempt you on pause. It doesn’t connect to your bank.
+
+### Is there a budget app that feels like a game?
+
+Yes. Fortune City builds a city as you log expenses, and Tookie has Nara, a character with streaks, achievements and accessories to earn.
+
+## YNAB alternatives, depending on why you’re leaving
+
+https://tookieapps.com/guides/ynab-alternatives/
+
+The best YNAB alternative depends on why you’re leaving: for the same method for free, Actual Budget; for something free and simpler, Goodbudget or the free EveryDollar; for everything automatic, Monarch or Copilot Money. If what you really want is to buy less on impulse, Tookie is built for that, on iPhone.
+
+### Pick by your reason
+
+YNAB costs US$14.99 a month or US$109 a year (source, checked November 30, 2026), and its method asks for regular work. Most people leave for one of these reasons:
+- "I like the method but not the price": Actual Budget uses the same envelope approach, is free and open source, and keeps your data on your devices. To sync between devices you need a server; a managed option costs about US$1.50 a month (Actual’s docs). Its iPhone app is in beta.
+- "It’s too much work": Goodbudget (free plan with 20 envelopes) or the free EveryDollar, both manual.
+- "I want everything automatic": Monarch (US$99.99 a year for Core) or Copilot Money (about US$95 to US$119 a year), both with bank sync.
+- "I use several currencies": YNAB recommends a separate budget per currency. See tracking expenses in multiple currencies.
+- "I just want to stop overspending": Tookie, an iPhone tracker with tools for the moment before you buy. Free to start; Tookie+ is US$39.99 a year.
+
+### Compare them side by side
+
+Prices, free plans and bank connection for each app, with sources, are in budget apps compared.
+
+### Switching without losing your history
+
+- Export your YNAB data before your subscription ends.
+- Start the new app on the 1st of a month, so each month lives in one place.
+- Keep the same categories for the first month; change them once the habit sticks.
+
+### Is there a free alternative to YNAB?
+
+Yes. Actual Budget is free and open source with a similar envelope method (syncing needs a server). Goodbudget and EveryDollar have free manual plans, and Tookie is free to start.
+
+### What is the cheapest YNAB alternative with a paid plan?
+
+Among the apps in our comparison, Tookie+ is the cheapest paid plan at US$39.99 a year; Goodbudget and EveryDollar Premium are about US$80 a year.
+
+## Rocket Money alternatives that don’t need your bank
+
+https://tookieapps.com/guides/rocket-money-alternatives-without-bank/
+
+Rocket Money needs at least one bank account linked, because it works by reading your transactions. Without bank access you track subscriptions and spending yourself: a subscription list you make once, plus a manual expense tracker such as Goodbudget, the free EveryDollar or Tookie.
+
+### What you give up without bank access
+
+Rocket Money’s best tricks, finding forgotten subscriptions and cancelling them for you, depend on reading your transactions (Rocket Money). No manual app does that. What you can do is spend 15 minutes once to list your subscriptions, and then keep them in front of you.
+
+### Find your subscriptions in 15 minutes
+
+- On iPhone, open Settings → your name → Subscriptions: everything billed through Apple is there.
+- Search your email for "receipt", "renewal" and "subscription" for the last 3 months.
+- Skim one month of card statements for repeated charges.
+- Write each one down with its price and renewal date, and cancel the ones you don’t use.
+
+### Apps that work without your bank
+
+- Goodbudget and the free EveryDollar: manual budgets. See tracking spending without linking your bank for prices.
+- Actual Budget: free and open source; bank sync is optional.
+- Tookie (iPhone): you add expenses by hand or with a receipt photo. Rent and subscriptions can be fixed costs that log themselves every month (3 on the free plan, unlimited with Tookie+), so they always show up in your month. It doesn’t cancel subscriptions for you.
+
+### Can I use Rocket Money without linking a bank?
+
+No. Rocket Money needs at least one linked account. If you don’t want that, use a manual tracker and list your subscriptions yourself.
+
+## How to scan receipts with your phone to keep track of expenses
+
+https://tookieapps.com/guides/scan-receipts-with-your-phone/
+
+To keep a copy of a receipt, use the free scanner in the iPhone Notes app. To track spending, use an expense app that reads the store, amount and date from the photo and saves them as an expense, so you only check and tap save.
+
+### Keep a copy: the free scanner in Notes
+
+In Notes, open a note, tap the Attachments button and choose Scan Documents. The iPhone captures the receipt when it detects the edges and saves it as a PDF in the note (Apple’s guide).
+It’s great for warranties and returns, but it doesn’t add anything up: a folder of PDFs won’t tell you what you spent this month.
+
+### Track it: an app that reads the receipt
+
+An expense app with receipt scanning turns the photo into an expense. Work-focused apps such as Expensify and Zoho Expense are built for expense reports and reimbursements. For personal spending, you want one that drops the expense into your budget.
+In Tookie (iPhone), you snap the receipt or pick a screenshot of an online purchase. AI reads the store, the amount, the date and the category, and each detail shows whether it was found (a check) or not (a cross) before you save. The free plan includes 5 scans a month; Tookie+ has no limit.
+
+### What happens to the photo
+
+Check this in any app before you scan. In Tookie, the photo is only used to read the receipt and isn’t stored. It travels encrypted to Tookie’s server, which passes it to OpenAI to read it, so if the receipt shows your name, OpenAI can see it. The app asks for your permission before the first scan, and you can withdraw it in Profile.
+
+### Tips for a good scan
+
+- Scan right away. Most receipts are printed on thermal paper that fades.
+- Use light and a plain, dark background so the edges are easy to find.
+- Check the total. Scanners sometimes pick the subtotal or the tip line.
+
+### Can my iPhone scan receipts without an app?
+
+Yes. The Notes app has a document scanner (Attachments → Scan Documents) that saves the receipt as a PDF. It keeps a copy but doesn’t track your spending.
+
+### Does Tookie keep my receipt photos?
+
+No. The photo is only used to read the receipt and isn’t stored; what’s kept is the expense you confirm.
 
 # Guías en español
 
@@ -1446,3 +1609,166 @@ Goodbudget y EveryDollar tienen planes gratis que funcionan sin banco. Entre los
 ### ¿YNAB o Monarch para gastar menos?
 
 YNAB te hace planear antes de gastar, lo que ayuda si vas a hacer el trabajo. Monarch muestra mejor el panorama completo de tu dinero. Si tu problema son las compras por impulso, una herramienta que ponga una pausa antes de comprar puede ayudarte más que cualquiera de las dos.
+
+## Cómo llevar tus gastos en varias monedas si vivís en otro país
+
+https://tookieapps.com/es/guias/gastos-en-varias-monedas/
+
+Anotá cada gasto en la moneda en que lo pagaste de verdad, y dejá que la app pase los totales a una moneda principal con la cotización del día. Así tus registros quedan exactos y igual ves un solo número para el mes.
+
+### Por qué una sola moneda no alcanza
+
+Si cobrás en dólares, pagás el alquiler en euros y gastás efectivo en pesos en un viaje, convertir todo a mano en el momento de comprar sale mal enseguida: redondeás, te olvidás la cotización y un mes después nada cierra.
+Lo que funciona es separar dos cosas: lo que pagaste (el monto y la moneda del ticket) y lo que significa para tu presupuesto (ese monto pasado a tu moneda principal).
+
+### Qué buscar en una app
+
+- Cualquier moneda en cualquier gasto, no una moneda por cuenta o por presupuesto.
+- Una moneda principal para los totales, con una cotización reciente.
+- Cambiar rápido: tus monedas de siempre arriba, para no recorrer una lista larga cada vez.
+- Una forma de cargar que no dependa de un banco de un solo país: cargar a mano o con la foto del ticket sirve con efectivo, tarjetas locales y billeteras virtuales en cualquier lugar.
+
+### Opciones, y cómo manejan las monedas
+
+- YNAB recomienda un presupuesto separado por cada moneda: si vivís con dos monedas, son dos presupuestos (guía de YNAB, en inglés).
+- Toshl Finance se hizo para varias monedas: cada gasto puede tener la suya, con una moneda principal para totales y gráficos (blog de Toshl, en inglés).
+- Una planilla sirve si sumás una columna de moneda y otra de cotización, y actualizás las cotizaciones vos.
+- Tookie (iPhone) deja que cada gasto e ingreso esté en cualquiera de 38 monedas y pasa los totales a tu moneda principal con la cotización del día. Tus monedas favoritas van arriba, y podés buscar por moneda o por país en cualquiera de los 16 idiomas de la app.
+
+### Las 38 monedas de Tookie
+
+ARS, USD, EUR, BRL, UYU, CLP, GBP, MXN, COP, PEN, PYG, BOB, VES, GTQ, HNL, NIO, CRC, PAB, CUP, DOP, CHF, NOK, SEK, DKK, PLN, CZK, HUF, RON, BGN, ISK, UAH, RSD, TRY, RUB, CAD, CNY, JPY y KRW.
+Cubre Latinoamérica, Europa, Canadá, EE.UU. y el este de Asia. Si necesitás una moneda que no está en la lista, Tookie todavía no es para vos.
+
+### ¿Conviene convertir los gastos en otra moneda al anotarlos?
+
+No. Anotá el monto y la moneda que pagaste de verdad, y dejá que la app convierta los totales. Te queda un registro exacto y igual ves todo en tu moneda principal.
+
+### ¿YNAB maneja varias monedas?
+
+YNAB recomienda un presupuesto separado por cada moneda, así que no podés mezclar monedas en un mismo plan sin trucos.
+
+## Apps de ahorro con un personaje que hacen más divertido ahorrar
+
+https://tookieapps.com/es/guias/app-de-ahorro-con-un-personaje/
+
+Algunas apps de presupuesto suman un personaje o un juego para que anotar el dinero no se sienta una carga: Fortune City convierte cada gasto en un edificio de una ciudad, y Tookie tiene a Nara, una ayudante cuya cara acompaña cómo va tu mes. Elegí una que también haga bien la parte del dinero; el personaje solo ayuda si seguís anotando.
+
+### Por qué un personaje puede ayudar
+
+Lo difícil de llevar un presupuesto no son las cuentas, es volver todos los días. Un personaje, una racha o un pequeño premio te dan un motivo para abrir la app, y cada vez que la abrís ves a dónde va tu dinero.
+El riesgo: que el juego se vuelva lo importante. Si la app te hace pagar para seguir jugando, o premia anotar más que gastar menos, no cambia mucho.
+
+### Apps con un personaje o un juego
+
+- Fortune City (iPhone): cada gasto que anotás suma un edificio a tu ciudad, y el tipo de edificio depende de la categoría. No se conecta a tu banco y es gratis con compras dentro de la app (App Store).
+- Tookie (iPhone): Nara, la ayudante de la app, te acompaña. Su cara cambia según cómo va tu mes, festeja tus logros y nunca te reta. La racha tiene un día de descanso por semana, tu primer gasto le regala un buzo y 47 logros desbloquean accesorios para que se ponga (59 en total). Con el plan gratis usa uno por vez; con Tookie+ los combinás.
+
+### Qué mirar antes de elegir
+
+- ¿Te ayuda a gastar menos o solo a anotar? Buscá presupuestos, metas y algo que te haga pensar antes de comprar.
+- ¿Cargar es rápido? Si anotar un gasto lleva más que unos segundos, el personaje no lo va a salvar.
+- ¿Qué es gratis? Fijate si el juego o el personaje piden cosas pagas para seguir.
+- ¿Te reta? La culpa hace que la gente deje de abrir la app. El aliento funciona mejor.
+
+### Qué suma Tookie además de Nara
+
+Detrás del personaje, Tookie es una app de gastos pensada para que gastes menos: «¿Lo compro?» te muestra cuántas horas de trabajo cuesta algo, los presupuestos te avisan antes de pasarte y, con Tookie+, podés poner en pausa las apps de compras que te tientan. No se conecta a tu banco.
+
+### ¿Hay alguna app de presupuesto que parezca un juego?
+
+Sí. Fortune City arma una ciudad a medida que anotás gastos, y Tookie tiene a Nara, un personaje con racha, logros y accesorios para ganar.
+
+## Alternativas a YNAB, según por qué lo dejás
+
+https://tookieapps.com/es/guias/alternativas-a-ynab/
+
+La mejor alternativa a YNAB depende de por qué lo dejás: para el mismo método gratis, Actual Budget; para algo gratis y más simple, Goodbudget o EveryDollar gratis; para que todo sea automático, Monarch o Copilot Money. Si lo que querés de verdad es comprar menos por impulso, Tookie está hecho para eso, en iPhone.
+
+### Elegí según tu motivo
+
+YNAB cuesta US$ 14,99 por mes o US$ 109 por año (fuente, revisado el 30 de noviembre de 2026), y su método pide trabajo constante. Casi todos lo dejan por uno de estos motivos:
+- "Me gusta el método pero no el precio": Actual Budget usa el mismo enfoque de sobres, es gratis y de código abierto, y guarda tus datos en tus dispositivos. Para sincronizar entre dispositivos necesitás un servidor; una opción administrada cuesta unos US$ 1,50 por mes (documentación de Actual, en inglés). Su app para iPhone está en beta.
+- "Es demasiado trabajo": Goodbudget (plan gratis con 20 sobres) o EveryDollar gratis, los dos manuales.
+- "Quiero que todo sea automático": Monarch (US$ 99,99 por año el plan Core) o Copilot Money (entre US$ 95 y US$ 119 por año), los dos conectados al banco. Fijate antes si funcionan con el tuyo.
+- "Uso varias monedas": YNAB recomienda un presupuesto por moneda. Mirá cómo llevar gastos en varias monedas.
+- "Solo quiero dejar de gastar de más": Tookie, una app de gastos para iPhone con herramientas para el momento antes de comprar. Gratis para empezar; Tookie+ cuesta US$ 39,99 por año.
+
+### Compará una al lado de la otra
+
+Precios, planes gratis y conexión con el banco de cada app, con sus fuentes, en apps de presupuesto comparadas.
+
+### Cambiarte sin perder tu historial
+
+- Exportá tus datos de YNAB antes de que termine tu suscripción.
+- Empezá con la app nueva el 1 de un mes, así cada mes queda en un solo lugar.
+- Mantené las mismas categorías el primer mes; cambialas cuando el hábito ya esté.
+
+### ¿Hay una alternativa gratis a YNAB?
+
+Sí. Actual Budget es gratis y de código abierto, con un método de sobres parecido (sincronizar necesita un servidor). Goodbudget y EveryDollar tienen planes gratis manuales, y Tookie es gratis para empezar.
+
+### ¿Cuál es la alternativa a YNAB más barata con plan pago?
+
+Entre las apps de nuestra comparación, Tookie+ es el plan pago más barato, a US$ 39,99 por año; Goodbudget y EveryDollar Premium rondan los US$ 80 por año.
+
+## Alternativas a Rocket Money que no necesitan tu banco
+
+https://tookieapps.com/es/guias/alternativas-a-rocket-money-sin-banco/
+
+Rocket Money necesita al menos una cuenta del banco conectada, porque funciona leyendo tus movimientos. Sin acceso al banco, las suscripciones y los gastos los llevás vos: una lista de suscripciones que armás una vez, más una app de gastos manual como Goodbudget, EveryDollar gratis o Tookie.
+
+### Qué perdés sin acceso al banco
+
+Lo mejor de Rocket Money, encontrar suscripciones olvidadas y cancelarlas por vos, depende de leer tus movimientos (Rocket Money, en inglés). Ninguna app manual hace eso. Lo que sí podés hacer es dedicarle 15 minutos una vez a listar tus suscripciones y tenerlas siempre a la vista.
+
+### Encontrá tus suscripciones en 15 minutos
+
+- En el iPhone, abrí Ajustes → tu nombre → Suscripciones: ahí está todo lo que cobra Apple.
+- Buscá en tu correo "recibo", "renovación" y "suscripción" de los últimos 3 meses.
+- Mirá un mes de resúmenes de tarjeta buscando cobros que se repiten.
+- Anotá cada una con su precio y fecha de renovación, y cancelá las que no usás.
+
+### Apps que funcionan sin tu banco
+
+- Goodbudget y EveryDollar gratis: presupuestos manuales. Los precios están en controlar gastos sin conectar el banco.
+- Actual Budget: gratis y de código abierto; conectar el banco es opcional.
+- Tookie (iPhone): cargás los gastos a mano o con la foto del ticket. El alquiler y las suscripciones pueden ser gastos fijos que se cargan solos cada mes (3 con el plan gratis, sin límite con Tookie+), así siempre aparecen en tu mes. No cancela suscripciones por vos.
+
+### ¿Puedo usar Rocket Money sin conectar el banco?
+
+No. Rocket Money necesita al menos una cuenta conectada. Si no querés, usá una app de gastos manual y armá vos la lista de suscripciones.
+
+## Cómo escanear tickets con el celular para controlar tus gastos
+
+https://tookieapps.com/es/guias/escanear-tickets-con-el-celular/
+
+Para guardar una copia de un ticket, usá el escáner gratis de la app Notas del iPhone. Para controlar tus gastos, usá una app que lea el comercio, el monto y la fecha de la foto y los guarde como un gasto, así solo revisás y tocás guardar.
+
+### Guardar una copia: el escáner gratis de Notas
+
+En Notas, abrí una nota, tocá el botón de adjuntos y elegí Escanear documentos. El iPhone saca la foto cuando detecta los bordes y guarda el ticket como PDF en la nota (guía de Apple, en inglés).
+Sirve para garantías y devoluciones, pero no suma nada: una carpeta de PDF no te dice cuánto gastaste este mes.
+
+### Controlarlo: una app que lea el ticket
+
+Una app de gastos que escanea tickets convierte la foto en un gasto. Apps pensadas para el trabajo, como Expensify y Zoho Expense, están hechas para rendiciones y reintegros. Para tus gastos personales, te conviene una que sume el gasto a tu presupuesto.
+En Tookie (iPhone), le sacás una foto al ticket o elegís una captura de una compra online. Una IA lee el comercio, el monto, la fecha y la categoría, y cada dato muestra si lo encontró (un tilde) o no (una cruz) antes de guardar. El plan gratis incluye 5 escaneos por mes; Tookie+, sin límite.
+
+### Qué pasa con la foto
+
+Fijate esto en cualquier app antes de escanear. En Tookie, la foto se usa solo para leer el ticket y no se guarda. Viaja cifrada al servidor de Tookie, que se la pasa a OpenAI para leerla: si el ticket muestra tu nombre, OpenAI lo puede ver. La app te pide permiso antes del primer escaneo, y lo podés retirar en Perfil.
+
+### Consejos para un buen escaneo
+
+- Escanealo enseguida. La mayoría de los tickets son de papel térmico, que se borra.
+- Buena luz y un fondo liso y oscuro, así los bordes se ven bien.
+- Revisá el total. A veces el escáner toma el subtotal o la propina.
+
+### ¿El iPhone puede escanear tickets sin instalar nada?
+
+Sí. La app Notas tiene un escáner de documentos (adjuntos → Escanear documentos) que guarda el ticket como PDF. Te deja una copia, pero no lleva tus gastos.
+
+### ¿Tookie guarda las fotos de mis tickets?
+
+No. La foto se usa solo para leer el ticket y no se guarda; lo que queda es el gasto que confirmás.

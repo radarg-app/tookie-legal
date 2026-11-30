@@ -65,6 +65,41 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://tookieapps.com/guides/budget-apps-compared/"/>
   </url>
   <url>
+    <loc>https://tookieapps.com/guides/multi-currency-expense-tracker/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tookieapps.com/guides/multi-currency-expense-tracker/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tookieapps.com/es/guias/gastos-en-varias-monedas/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tookieapps.com/guides/multi-currency-expense-tracker/"/>
+  </url>
+  <url>
+    <loc>https://tookieapps.com/guides/cute-budget-app-with-a-character/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tookieapps.com/guides/cute-budget-app-with-a-character/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tookieapps.com/es/guias/app-de-ahorro-con-un-personaje/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tookieapps.com/guides/cute-budget-app-with-a-character/"/>
+  </url>
+  <url>
+    <loc>https://tookieapps.com/guides/ynab-alternatives/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tookieapps.com/guides/ynab-alternatives/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tookieapps.com/es/guias/alternativas-a-ynab/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tookieapps.com/guides/ynab-alternatives/"/>
+  </url>
+  <url>
+    <loc>https://tookieapps.com/guides/rocket-money-alternatives-without-bank/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tookieapps.com/guides/rocket-money-alternatives-without-bank/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tookieapps.com/es/guias/alternativas-a-rocket-money-sin-banco/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tookieapps.com/guides/rocket-money-alternatives-without-bank/"/>
+  </url>
+  <url>
+    <loc>https://tookieapps.com/guides/scan-receipts-with-your-phone/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tookieapps.com/guides/scan-receipts-with-your-phone/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tookieapps.com/es/guias/escanear-tickets-con-el-celular/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tookieapps.com/guides/scan-receipts-with-your-phone/"/>
+  </url>
+  <url>
     <loc>https://tookieapps.com/es/guias/</loc>
     <lastmod>2026-11-30</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://tookieapps.com/guides/"/>
@@ -105,5 +140,40 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tookieapps.com/guides/budget-apps-compared/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://tookieapps.com/es/guias/comparacion-apps-de-presupuesto/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://tookieapps.com/guides/budget-apps-compared/"/>
+  </url>
+  <url>
+    <loc>https://tookieapps.com/es/guias/gastos-en-varias-monedas/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tookieapps.com/guides/multi-currency-expense-tracker/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tookieapps.com/es/guias/gastos-en-varias-monedas/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tookieapps.com/guides/multi-currency-expense-tracker/"/>
+  </url>
+  <url>
+    <loc>https://tookieapps.com/es/guias/app-de-ahorro-con-un-personaje/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tookieapps.com/guides/cute-budget-app-with-a-character/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tookieapps.com/es/guias/app-de-ahorro-con-un-personaje/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tookieapps.com/guides/cute-budget-app-with-a-character/"/>
+  </url>
+  <url>
+    <loc>https://tookieapps.com/es/guias/alternativas-a-ynab/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tookieapps.com/guides/ynab-alternatives/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tookieapps.com/es/guias/alternativas-a-ynab/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tookieapps.com/guides/ynab-alternatives/"/>
+  </url>
+  <url>
+    <loc>https://tookieapps.com/es/guias/alternativas-a-rocket-money-sin-banco/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tookieapps.com/guides/rocket-money-alternatives-without-bank/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tookieapps.com/es/guias/alternativas-a-rocket-money-sin-banco/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tookieapps.com/guides/rocket-money-alternatives-without-bank/"/>
+  </url>
+  <url>
+    <loc>https://tookieapps.com/es/guias/escanear-tickets-con-el-celular/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tookieapps.com/guides/scan-receipts-with-your-phone/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tookieapps.com/es/guias/escanear-tickets-con-el-celular/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tookieapps.com/guides/scan-receipts-with-your-phone/"/>
   </url>
 </urlset>
