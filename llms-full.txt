@@ -701,7 +701,7 @@ Legal basis: performance of the service.
 - Uses of AI to type and ask: a record of each time you use “Type it and I’ll log it” or “Ask Nara” (when it happened and what the AI put together or answered), without what you typed or your question.
 What it is used for: not processing the same request twice if it is retried. These features are part of Tookie+.
 Legal basis: performance of the service.
-- Tookie together (optional): who you are paired with, the invitation code while it is valid, which goals you share and your shared budgets (name, limit and currency), and which of your expenses you marked under a shared budget. The other person sees your first name, the goals you share with their contributions and how much you spent in total in each shared budget; they never see your expenses one by one, your other goals or the rest of your account. If you leave, they stop seeing your data and nothing is deleted from your account.
+- Tookie together (optional): who you are paired with, the invitation code while it is valid, which goals you share and your shared budgets (name, limit and currency), and which of your expenses you marked under a shared budget. The other person sees your first name, the accessories your Nara is wearing, the goals you share with their contributions and how much you spent in total in each shared budget; they never see your expenses one by one, your other goals or the rest of your account. If you leave, they stop seeing your data and nothing is deleted from your account.
 What it is used for: letting you save for something together and keep a budget together.
 Legal basis: performance of the service.
 - Purchases and subscription: your plan, the status of your free trial and the purchase and renewal history RevenueCat reports to us; if you use an invitation code, the redemption of that code. If someone uses your code, we store that redemption linked to your account to give you the rewards; in the app you only see how many people used it and what status they are in, not who they are.
@@ -728,7 +728,7 @@ These features have their own permission: the app asks for it before the first t
 
 ## 4. What stays only on your phone
 
-- Preferences: app icon, Nara’s accessories, “Hide balances”, the floating “Log” button, the order of the Summary blocks and whether you turned on the weather. (The language you choose in the app is also saved to your account, to send you notifications in your language: see the “Phone and notifications” item in section 2.)
+- Preferences: app icon, Nara’s accessories, “Hide balances”, the floating “Log” button, the order of the Summary blocks and whether you turned on the weather. (The language you choose in the app is also saved to your account, to send you notifications in your language: see the “Phone and notifications” item in section 2. The accessories your Nara is wearing are also copied to your account, so the other person can see them if you use “Tookie together”.)
 - Your signed-in session, so you do not have to sign in again every time you open the app.
 - Your answers in the welcome flow. They are kept on your phone while you go through it and are deleted when you finish it. Only your name (if you give it), the currencies that match the country you chose (and, if you choose the United States, turning on the US account categories) and your first goal (if you set one up) are saved to your account.
 - Shopping block: the list of apps you choose to block and the times you tap “I’ll wait”. How it works is explained in section 6.
@@ -898,7 +898,7 @@ Base: ejecución del servicio.
 - Usos de la IA para escribir y preguntar: un registro de cada vez que usás «Escribilo y lo cargo yo» o «Preguntale a Nara» (cuándo fue y lo que la IA armó o respondió), sin lo que escribiste ni tu pregunta.
 Para qué se usa: no procesar dos veces el mismo pedido si se reintenta. Estas funciones son de Tookie+.
 Base: ejecución del servicio.
-- Tookie en pareja (opcional): con quién formás la pareja, el código de invitación mientras está vigente, qué metas compartís y los presupuestos comunes (nombre, límite y moneda), y qué gastos tuyos marcaste en un presupuesto común. La otra persona ve tu nombre de pila, las metas que compartís con sus aportes y cuánto gastaste en total en cada presupuesto común; nunca ve tus gastos uno por uno, tus otras metas ni el resto de tu cuenta. Si salís de la pareja, deja de ver lo tuyo y no se borra nada de tu cuenta.
+- Tookie en pareja (opcional): con quién formás la pareja, el código de invitación mientras está vigente, qué metas compartís y los presupuestos comunes (nombre, límite y moneda), y qué gastos tuyos marcaste en un presupuesto común. La otra persona ve tu nombre de pila, los accesorios que tiene puestos tu Nara, las metas que compartís con sus aportes y cuánto gastaste en total en cada presupuesto común; nunca ve tus gastos uno por uno, tus otras metas ni el resto de tu cuenta. Si salís de la pareja, deja de ver lo tuyo y no se borra nada de tu cuenta.
 Para qué se usa: que puedan ahorrar para algo en común y llevar un presupuesto juntos.
 Base: ejecución del servicio.
 - Compras y suscripción: el plan que tenés, el estado de la prueba gratis y el historial de compras y renovaciones que nos informa RevenueCat; si usás un código de invitación, el canje de ese código. Si alguien usa tu código, guardamos ese canje vinculado a tu cuenta para darte las recompensas; en la app ves solo cuántas personas lo usaron y en qué estado están, no quiénes son.
@@ -925,7 +925,7 @@ Estas funciones tienen su propio permiso: la app te lo pide antes de la primera 
 
 ## 4. Lo que queda solo en tu teléfono
 
-- Preferencias: logo de la app, accesorios de Nara, «Ocultar saldos», el botón «Cargar» flotante, el orden de los bloques del Resumen y si activaste el clima. (El idioma que elegís en la app se guarda también en tu cuenta, para mandarte los avisos en tu idioma: ver el punto «Teléfono y avisos» de la sección 2.)
+- Preferencias: logo de la app, accesorios de Nara, «Ocultar saldos», el botón «Cargar» flotante, el orden de los bloques del Resumen y si activaste el clima. (El idioma que elegís en la app se guarda también en tu cuenta, para mandarte los avisos en tu idioma: ver el punto «Teléfono y avisos» de la sección 2. Los accesorios que tiene puestos tu Nara también se copian en tu cuenta, para que los vea la otra persona si usás «Tookie en pareja».)
 - Tu sesión iniciada, para que no tengas que volver a entrar cada vez que abrís la app.
 - Respuestas de la pasarela de bienvenida. Se guardan en el teléfono mientras la recorrés y se borran al terminarla. A tu cuenta solo pasan tu nombre (si lo das), las monedas que corresponden al país que elegiste (y, si elegís Estados Unidos, que se activen las categorías de cuentas de EE.UU.) y tu primera meta (si la armás).
 - Bloqueo de compras: la lista de apps que elegís bloquear y las veces que tocás «Elijo esperar». Cómo funciona se explica en la sección 6.
