@@ -19,7 +19,7 @@ Free to start · 3-day Tookie+ free trial · 16 languages
 
 ## Tookie at a glance
 
-Tookie is a personal finance app for iPhone that helps you track your spending and save money. On the free plan you log all your expenses and income, by hand or with a photo of the receipt, which AI reads for you, and you also get budgets, “Should I buy it?” (how many hours of work a purchase costs you), your net worth and your first savings goal. With Tookie+, the paid plan, you add unlimited scans, a budget for every category, unlimited fixed costs and goals, Shopping block and iPhone widgets. Its features are inspired by behavioral science studies, and Nara, the app’s helper, keeps you company along the way.
+Tookie is a personal finance app for iPhone that helps you track your spending and save money. On the free plan you log all your expenses and income, by hand or with a photo of the receipt, which AI reads for you, and you also get budgets, “Should I buy it?” (how many hours of work a purchase costs you), your net worth, your first savings goal and Shopping block for 1 app. With Tookie+, the paid plan, you add unlimited scans, a budget for every category, unlimited fixed costs and goals, unlimited Shopping block and iPhone widgets. Its features are inspired by behavioral science studies, and Nara, the app’s helper, keeps you company along the way.
 
 - What it is: A personal finance app to track your expenses and income, set budgets, save for your goals and see your net worth.
 - Who it’s for: People who want to know where their money goes, buy less on impulse and save for something specific, without spreadsheets.
@@ -41,7 +41,7 @@ Tookie is a personal finance app for iPhone that helps you track your spending a
 Know where your money goes, buy less on impulse and reach what you want.
 
 - Know where your money goes: Every expense lands in its category, and when you save it you see how much you’ve spent there this month. The Summary tells you how much you have left.
-- Buy less on impulse: Before you buy, see how many hours of work it costs, or sleep on it. With Tookie+, put the stores that tempt you on pause.
+- Buy less on impulse: Before you buy, see how many hours of work it costs, or sleep on it. And put the stores that tempt you on pause.
 - Reach your goals: Put an amount on what you want, a trip or an emergency fund, and see how much you still need. What you decide not to spend can go straight to a goal.
 - A habit that lasts, guilt-free: Your streak gets one rest day a week, the weekly review is a single question per purchase, and the month’s wrap-up leaves you just one thing to try.
 
@@ -73,9 +73,9 @@ Enter the price and see how many hours of work it costs, what that money could b
 - “I’ll think about it tomorrow” asks you the next day if you still want it.
 - Hours are based on the salary you enter in Profile → Salary.
 
-### Put the stores that tempt you on pause (Tookie+)
+### Put the stores that tempt you on pause (Free and Tookie+)
 
-With Shopping block, a Tookie+ feature, you choose the shopping apps you’d rather avoid on impulse. If you try to open one, Tookie reminds you of the decision you made.
+With Shopping block you choose the shopping apps you’d rather avoid on impulse: 1 on the free plan and as many as you want with Tookie+. If you try to open one, Tookie reminds you of the decision you made.
 
 - A single button, “I’ll wait”, and a count of how many times you chose to wait this week.
 - To change your mind you go back to Tookie: the block screen can’t unlock the store.
@@ -94,7 +94,7 @@ Decide how much you want to spend this month and in each category, and Tookie wa
 Give what you want a name and an amount, and see how much you still need. Each goal moves forward with your contributions or with what’s left over each month.
 
 - Goals on the free plan: 1. With Tookie+, as many as you want.
-- The Net worth tab adds up your savings, investments and debts: what you own minus what you owe. With Tookie+, your own categories and US accounts.
+- The Net worth tab adds up your savings, investments and debts: what you own minus what you owe, with US accounts like 401(k), IRA and HSA included. With Tookie+, your own categories.
 - Each debt shows how much you’ve paid off.
 
 ### Weekly review and monthly wrap-up (Free)
@@ -167,6 +167,7 @@ The essentials to know where your money goes.
 - AI receipt scanning: 5 a month
 - Budgets: a limit for the month and 3 by category
 - “Should I buy it?”, compound interest, exchange rates and Money saved
+- Shopping block for 1 app
 - Net worth: what you own minus what you owe
 - Savings goals: 1, and fixed costs: 3
 - Custom categories: 3 for expenses and 3 for income
@@ -185,8 +186,8 @@ Every tool to save more and think before you buy.
 - Unlimited receipt scans
 - A budget for every category, also in number of purchases
 - Unlimited goals, categories and fixed costs
-- Shopping block
-- Your full net worth: your own categories and US accounts
+- Unlimited Shopping block
+- Your own net worth categories
 - iPhone widgets
 - Mix and match Nara’s accessories, plus 16 more
 
@@ -198,11 +199,11 @@ Prices in US dollars. Your store shows the price in your currency, which may var
 
 ### Is Tookie free?
 
-Yes, Tookie is free to start. On the free plan you log all your expenses and income, use budgets, “Should I buy it?” and your net worth, scan 5 receipts a month and set up your first savings goal. Tookie+ is the paid plan, with the rest of the tools.
+Yes, Tookie is free to start. On the free plan you log all your expenses and income, use budgets, “Should I buy it?” and your net worth, scan 5 receipts a month, set up your first savings goal and pause 1 shopping app with Shopping block. Tookie+ is the paid plan, with the rest of the tools.
 
 ### What does Tookie+ include and how much is it?
 
-Tookie+ costs US$39.99 a year or US$5.99 a month. If it’s your first time with Tookie+, both plans start with a 3-day free trial. It adds unlimited scans, a budget for every category, unlimited goals, categories and fixed costs, Shopping block, your own net worth categories and US accounts, iPhone widgets, and mixing Nara’s accessories. Your store shows the price in your currency.
+Tookie+ costs US$39.99 a year or US$5.99 a month. If it’s your first time with Tookie+, both plans start with a 3-day free trial. It adds unlimited scans, a budget for every category, unlimited goals, categories and fixed costs, unlimited Shopping block, your own net worth categories, iPhone widgets, and mixing Nara’s accessories. Your store shows the price in your currency.
 
 ### How do I cancel Tookie+?
 
@@ -238,7 +239,7 @@ Tookie is available in 16 languages: Spanish, US and UK English, Portuguese, Fre
 
 ### What is Shopping block?
 
-It’s a Tookie+ feature that puts the shopping apps you choose on pause. If you try to open one, a Tookie screen appears with a single button, “I’ll wait”, and to open it again you have to change your decision in Tookie. It uses Apple’s Screen Time, and Tookie never sees which apps you have. It depends on your iPhone’s permissions and may not be available on every device.
+It’s a feature that puts the shopping apps you choose on pause: 1 on the free plan and as many as you want with Tookie+. If you try to open one, a Tookie screen appears with a single button, “I’ll wait”, and to open it again you have to change your decision in Tookie. It uses Apple’s Screen Time, and Tookie never sees which apps you have. It depends on your iPhone’s permissions and may not be available on every device.
 
 ### Who is Nara?
 
@@ -268,7 +269,7 @@ Gratis para empezar · 3 días de prueba de Tookie+ · 16 idiomas
 
 ## Tookie en pocas palabras
 
-Tookie es una app de finanzas personales para iPhone que te ayuda a controlar tus gastos y a ahorrar. Con el plan gratis cargás todos tus gastos e ingresos, a mano o con una foto del ticket, que lee una IA, y además tenés presupuestos, «¿Lo compro?» (cuántas horas de trabajo te cuesta una compra), tu patrimonio y tu primera meta de ahorro. Con Tookie+, el plan pago, sumás escaneos sin límite, un tope para cada categoría, gastos fijos y metas sin límite, el Bloqueo de compras y widgets en el iPhone. Sus funciones se inspiran en estudios de ciencia del comportamiento y te acompaña Nara, la ayudante de la app.
+Tookie es una app de finanzas personales para iPhone que te ayuda a controlar tus gastos y a ahorrar. Con el plan gratis cargás todos tus gastos e ingresos, a mano o con una foto del ticket, que lee una IA, y además tenés presupuestos, «¿Lo compro?» (cuántas horas de trabajo te cuesta una compra), tu patrimonio, tu primera meta de ahorro y el Bloqueo de compras para 1 app. Con Tookie+, el plan pago, sumás escaneos sin límite, un tope para cada categoría, gastos fijos y metas sin límite, el Bloqueo de compras sin límite y widgets en el iPhone. Sus funciones se inspiran en estudios de ciencia del comportamiento y te acompaña Nara, la ayudante de la app.
 
 - Qué es: Una app de finanzas personales para llevar tus gastos e ingresos, armar presupuestos, ahorrar para tus metas y ver tu patrimonio.
 - Para quién: Para quien quiere saber a dónde va su dinero, comprar menos por impulso y ahorrar para algo concreto, sin planillas.
@@ -290,7 +291,7 @@ Tookie es una app de finanzas personales para iPhone que te ayuda a controlar tu
 Saber a dónde va tu dinero, comprar menos por impulso y llegar a lo que querés.
 
 - Sabé a dónde va tu dinero: Cada gasto queda en su categoría y, al guardarlo, ves cuánto llevás ahí este mes. El Resumen te dice cuánto te queda.
-- Comprá menos por impulso: Antes de comprar, mirá cuántas horas de trabajo te cuesta, o dejalo para mañana. Con Tookie+, poné en pausa las tiendas que te tientan.
+- Comprá menos por impulso: Antes de comprar, mirá cuántas horas de trabajo te cuesta, o dejalo para mañana. Y poné en pausa las tiendas que te tientan.
 - Llegá a tus metas: Ponele un monto a lo que querés lograr, un viaje o un fondo de emergencia, y mirá cuánto te falta. Lo que decidís no gastar puede ir directo a una meta.
 - Un hábito que dura, sin culpa: La racha tiene un día de descanso por semana, la revisión semanal es una sola pregunta por compra y el cierre del mes te deja una sola cosa para probar.
 
@@ -322,9 +323,9 @@ Escribís el precio y ves cuántas horas de trabajo te cuesta, cuánto valdría 
 - «Lo pienso mañana» te pregunta al día siguiente si todavía lo querés.
 - Las horas salen del sueldo que cargás en Perfil → Sueldo.
 
-### Poné en pausa las tiendas que te tientan (Tookie+)
+### Poné en pausa las tiendas que te tientan (Gratis y Tookie+)
 
-Con el Bloqueo de compras, una función de Tookie+, elegís las apps de compras que preferís evitar por impulso. Si intentás abrir una, Tookie te recuerda la decisión que tomaste.
+Con el Bloqueo de compras elegís las apps de compras que preferís evitar por impulso: 1 en el plan gratis y todas las que quieras con Tookie+. Si intentás abrir una, Tookie te recuerda la decisión que tomaste.
 
 - Un solo botón, «Elijo esperar», y la cuenta de cuántas veces elegiste esperar esta semana.
 - Para cambiar tu decisión volvés a Tookie: desde la pantalla de bloqueo no se desbloquea la tienda.
@@ -343,7 +344,7 @@ Decidís cuánto querés gastar en el mes y en cada categoría, y Tookie te avis
 Ponele nombre y monto a lo que querés lograr y mirá cuánto te falta. Cada meta avanza con tus aportes o con lo que te sobra del mes.
 
 - Metas en el plan gratis: 1. Con Tookie+, todas las que quieras.
-- En Patrimonio sumás ahorros, inversiones y deudas, y ves tu patrimonio neto. Con Tookie+, tus propias categorías y las cuentas de EE. UU.
+- En Patrimonio sumás ahorros, inversiones y deudas, y ves tu patrimonio neto, con las cuentas de EE. UU. (401(k), IRA, HSA) incluidas. Con Tookie+, tus propias categorías.
 - Cada deuda muestra cuánto llevás pagado.
 
 ### Revisión semanal y cierre de mes (Gratis)
@@ -416,6 +417,7 @@ Lo esencial para saber a dónde va tu dinero.
 - Escaneo de tickets con IA: 5 por mes
 - Presupuestos: un tope para el mes y 3 por categoría
 - «¿Lo compro?», interés compuesto, tipo de cambio y Dinero ahorrado
+- Bloqueo de compras para 1 app
 - Patrimonio: lo que tenés menos lo que debés
 - Metas de ahorro: 1, y gastos fijos: 3
 - Categorías propias: 3 de gastos y 3 de ingresos
@@ -434,8 +436,8 @@ Todas las herramientas para ahorrar y pensar antes de comprar.
 - Escaneo de tickets sin límite
 - Un tope para cada categoría, también en cantidad de compras
 - Metas, categorías y gastos fijos sin límite
-- Bloqueo de compras
-- Patrimonio completo: tus propias categorías y las cuentas de EE. UU.
+- Bloqueo de compras sin límite
+- Tus propias categorías de patrimonio
 - Widgets en el iPhone
 - Accesorios de Nara combinados, y 16 más
 
@@ -447,11 +449,11 @@ Precios en dólares estadounidenses. En tu tienda vas a ver el precio en tu mone
 
 ### ¿Tookie es gratis?
 
-Sí, Tookie es gratis para empezar. Con el plan gratis cargás todos tus gastos e ingresos, usás presupuestos, «¿Lo compro?» y tu patrimonio, escaneás 5 tickets por mes y armás tu primera meta de ahorro. Tookie+ es el plan pago, con el resto de las herramientas.
+Sí, Tookie es gratis para empezar. Con el plan gratis cargás todos tus gastos e ingresos, usás presupuestos, «¿Lo compro?» y tu patrimonio, escaneás 5 tickets por mes, armás tu primera meta de ahorro y ponés en pausa 1 app de compras con el Bloqueo de compras. Tookie+ es el plan pago, con el resto de las herramientas.
 
 ### ¿Qué incluye Tookie+ y cuánto cuesta?
 
-Tookie+ cuesta US$ 39,99 por año o US$ 5,99 por mes. Si es tu primera vez con Tookie+, los dos planes empiezan con 3 días de prueba gratis. Suma escaneos sin límite, un tope para cada categoría, metas, categorías y gastos fijos sin límite, el Bloqueo de compras, tus propias categorías de patrimonio y las cuentas de EE. UU., widgets en el iPhone y accesorios de Nara combinados. En tu tienda vas a ver el precio en tu moneda.
+Tookie+ cuesta US$ 39,99 por año o US$ 5,99 por mes. Si es tu primera vez con Tookie+, los dos planes empiezan con 3 días de prueba gratis. Suma escaneos sin límite, un tope para cada categoría, metas, categorías y gastos fijos sin límite, el Bloqueo de compras sin límite, tus propias categorías de patrimonio, widgets en el iPhone y accesorios de Nara combinados. En tu tienda vas a ver el precio en tu moneda.
 
 ### ¿Cómo cancelo Tookie+?
 
@@ -487,7 +489,7 @@ Tookie está en 16 idiomas: español, inglés de Estados Unidos y del Reino Unid
 
 ### ¿Qué es el Bloqueo de compras?
 
-Es una función de Tookie+ que pone en pausa las apps de compras que elegís. Si intentás abrir una, aparece una pantalla de Tookie con un solo botón, «Elijo esperar», y para volver a abrirla tenés que cambiar tu decisión desde Tookie. Usa Tiempo en pantalla de Apple y Tookie no ve qué apps tenés. Depende de los permisos del iPhone y puede no estar disponible en todos los dispositivos.
+Es una función que pone en pausa las apps de compras que elegís: 1 en el plan gratis y todas las que quieras con Tookie+. Si intentás abrir una, aparece una pantalla de Tookie con un solo botón, «Elijo esperar», y para volver a abrirla tenés que cambiar tu decisión desde Tookie. Usa Tiempo en pantalla de Apple y Tookie no ve qué apps tenés. Depende de los permisos del iPhone y puede no estar disponible en todos los dispositivos.
 
 ### ¿Quién es Nara?
 
@@ -509,7 +511,7 @@ Tookie va a estar muy pronto en el App Store, para iPhone. Nara ya se está prep
 
 URL: https://tookieapps.com/terminos.html#en
 
-Last updated: November 30, 2026
+Last updated: December 5, 2026
 
 By downloading or using Tookie (“the app”) you agree to these terms. If you do not agree, do not use the app. The app is developed and operated by Santino Castrataro (“we”, “us”).
 
@@ -531,7 +533,7 @@ You need an account to use Tookie. In the App Store version, your account is cre
 
 ## 4. Free plan, Tookie+ and payments
 
-- Free plan. You can use Tookie without paying, with some limits (for example, a number of receipt scans per month, of budgets by category, of fixed costs and of savings goals). Some features, such as Shopping block and widgets, are only available with Tookie+.
+- Free plan. You can use Tookie without paying, with some limits (for example, a number of receipt scans per month, of budgets by category, of fixed costs, of savings goals and of apps in Shopping block). Some features, such as widgets, are only available with Tookie+.
 - Tookie+. Removes those limits and adds features. It is offered as a monthly subscription, an annual subscription or a one-time “lifetime” purchase.
 - Free trial. If it is your first time subscribing (under the App Store rules), the monthly and annual plans may include a 3-day free trial. Unless you cancel at least 24 hours before the trial ends, the plan you chose is charged automatically.
 - Promotional offers. From time to time we may offer Tookie+ at a discount (for example, the annual plan at a lower price). These offers are charged when you confirm the purchase, with no free trial, and renew at the price stated in the offer. Before you confirm, the purchase screen shows you the price and how often it renews.
@@ -587,7 +589,7 @@ support@tookieapps.com
 
 Dirección: https://tookieapps.com/terminos.html#es
 
-Última actualización: 30 de noviembre de 2026
+Última actualización: 5 de diciembre de 2026
 
 Al descargar o usar Tookie (“la app”) aceptás estos términos. Si no estás de acuerdo, no uses la app. La app la desarrolla y opera Santino Castrataro (“nosotros”).
 
@@ -609,7 +611,7 @@ Para usar Tookie necesitás una cuenta. En la versión de la App Store, la cuent
 
 ## 4. Plan gratis, Tookie+ y pagos
 
-- Plan gratis. Podés usar Tookie sin pagar, con algunos límites (por ejemplo, una cantidad de escaneos de tickets por mes, de presupuestos por categoría, de gastos fijos y de metas de ahorro). Algunas funciones, como el Bloqueo de compras y los widgets, son solo de Tookie+.
+- Plan gratis. Podés usar Tookie sin pagar, con algunos límites (por ejemplo, una cantidad de escaneos de tickets por mes, de presupuestos por categoría, de gastos fijos, de metas de ahorro y de apps en el Bloqueo de compras). Algunas funciones, como los widgets, son solo de Tookie+.
 - Tookie+. Quita esos límites y suma funciones. Se ofrece como suscripción mensual, suscripción anual o compra única “de por vida”.
 - Prueba gratis. Si es la primera vez que te suscribís (según las reglas de la App Store), los planes mensual y anual pueden incluir una prueba gratis de 3 días. Si no cancelás al menos 24 horas antes de que termine la prueba, se cobra automáticamente el plan elegido.
 - Ofertas promocionales. De vez en cuando podemos ofrecerte Tookie+ con descuento (por ejemplo, el plan anual a un precio menor). Estas ofertas se cobran al confirmar la compra, sin prueba gratis, y se renuevan al precio indicado en la oferta. Antes de confirmar, la pantalla de compra te muestra el precio y cada cuánto se renueva.
@@ -1093,14 +1095,14 @@ It works, but it’s easy to switch off, and it doesn’t tell you what you save
 ### Apps that add a pause before you buy
 
 If Screen Time is too easy to get around, an app can add the pause for you. They work in different ways:
-- A pause when you open a shopping app. General apps like one sec and Opal do this for any app you pick. Tookie does it inside an expense tracker: with Shopping block (a Tookie+ feature) you choose the stores, and opening one shows a Tookie screen with a single button, "I'll wait". It can't be unlocked from that screen; you change your decision in Tookie. It uses Apple's Screen Time, and Tookie never sees which apps you have.
+- A pause when you open a shopping app. General apps like one sec and Opal do this for any app you pick. Tookie does it inside an expense tracker: with Shopping block (free for 1 app, unlimited with Tookie+) you choose the stores, and opening one shows a Tookie screen with a single button, "I'll wait". It can't be unlocked from that screen; you change your decision in Tookie. It uses Apple's Screen Time, and Tookie never sees which apps you have.
 - A waiting list for things you want. Apps like CartPause hold an item for 24 to 72 hours before you decide. Tookie's "Should I buy it?" (free) has "I'll think about it tomorrow", which asks you the next day if you still want it.
 - A budget that shows the trade-off. Apps like YNAB make every purchase a choice between categories.
 Pick by where your impulse buys happen: on your phone, a pause app; when you see something and want it now, a waiting list; when you just don't know where the money goes, a tracker with a running total.
 
 ### How Tookie helps (honestly)
 
-Tookie is an iPhone expense tracker designed to help you spend less, not just to keep records. On the free plan you log every expense, see your running total per category, and use "Should I buy it?" to see how many hours of work something costs and how much of your goal it would cover. Shopping block, which pauses the stores you choose, is part of Tookie+ (US$5.99 a month or US$39.99 a year, with a 3-day free trial for new subscribers).
+Tookie is an iPhone expense tracker designed to help you spend less, not just to keep records. On the free plan you log every expense, see your running total per category, and use "Should I buy it?" to see how many hours of work something costs and how much of your goal it would cover. Shopping block, which pauses the stores you choose, works for 1 app on the free plan, and Tookie+ removes the limit (US$5.99 a month or US$39.99 a year, with a 3-day free trial for new subscribers).
 Who it's not for: if you want your bank transactions imported automatically, Tookie isn't it. It doesn't connect to your bank; you add expenses by hand or with a photo of the receipt.
 
 ### What is the 24-hour rule for impulse buying?
@@ -1113,7 +1115,7 @@ Yes. In Settings → Screen Time → App Limits (Time Allowances on iOS 27), giv
 
 ### Is there an app that pauses shopping apps?
 
-Yes. one sec and Opal add a pause before any app you choose. Tookie’s Shopping block (Tookie+) does it inside an expense tracker, with a single “I’ll wait” button and a count of how many times you chose to wait.
+Yes. one sec and Opal add a pause before any app you choose. Tookie’s Shopping block (free for 1 app) does it inside an expense tracker, with a single “I’ll wait” button and a count of how many times you chose to wait.
 
 ## How to track your spending without linking your bank account
 
@@ -1254,7 +1256,7 @@ Tookie | Free; Tookie+ US$5.99/month or US$39.99/year, 3-day free trial | Yes: u
 
 ### Where Tookie is different, and where it isn’t
 
-Most budget apps show you what you already spent. Tookie adds tools for the moment before you buy: "Should I buy it?" (hours of work and what the money could become) and, with Tookie+, Shopping block, a pause in front of the shopping apps you choose. Its features are inspired by published behavioral science studies, and Nara, the app’s character, keeps you company with streaks and achievements.
+Most budget apps show you what you already spent. Tookie adds tools for the moment before you buy: "Should I buy it?" (hours of work and what the money could become) and Shopping block, a pause in front of the shopping apps you choose (1 on the free plan, unlimited with Tookie+). Its features are inspired by published behavioral science studies, and Nara, the app’s character, keeps you company with streaks and achievements.
 Where the others are better: Tookie doesn’t import bank transactions, doesn’t track investments the way Monarch or Copilot do, and is only on iPhone. If any of those matter to you, pick one of the others.
 
 ### What is the cheapest budget app?
@@ -1462,14 +1464,14 @@ Funciona, pero es fácil de apagar y no te dice cuánto ahorraste por esperar. L
 ### Apps que ponen una pausa antes de comprar
 
 Si Tiempo en pantalla te resulta muy fácil de saltear, una app puede poner la pausa por vos. Funcionan de maneras distintas:
-- Una pausa al abrir una app de compras. Apps generales como one sec y Opal lo hacen con cualquier app que elijas. Tookie lo hace dentro de una app de gastos: con el Bloqueo de compras (de Tookie+) elegís las tiendas y, si abrís una, aparece una pantalla de Tookie con un solo botón, «Elijo esperar». Desde esa pantalla no se desbloquea: la decisión se cambia en Tookie. Usa Tiempo en pantalla de Apple, y Tookie nunca ve qué apps tenés.
+- Una pausa al abrir una app de compras. Apps generales como one sec y Opal lo hacen con cualquier app que elijas. Tookie lo hace dentro de una app de gastos: con el Bloqueo de compras (gratis con 1 app, sin límite con Tookie+) elegís las tiendas y, si abrís una, aparece una pantalla de Tookie con un solo botón, «Elijo esperar». Desde esa pantalla no se desbloquea: la decisión se cambia en Tookie. Usa Tiempo en pantalla de Apple, y Tookie nunca ve qué apps tenés.
 - Una lista de espera para lo que querés. Apps como CartPause guardan algo entre 24 y 72 horas antes de que decidas. «¿Lo compro?» de Tookie (gratis) tiene «Lo pienso mañana», que al día siguiente te pregunta si lo seguís queriendo.
 - Un presupuesto que muestra lo que resignás. Apps como YNAB hacen que cada compra sea elegir entre categorías.
 Elegí según dónde te pasan las compras por impulso: en el celular, una app de pausa; cuando ves algo y lo querés ya, una lista de espera; si no sabés a dónde se va el dinero, una app de gastos que te muestre cuánto llevás.
 
 ### Cómo ayuda Tookie (sin exagerar)
 
-Tookie es una app de gastos para iPhone pensada para que gastes menos, no solo para anotar. Con el plan gratis cargás todos tus gastos, ves cuánto llevás en cada categoría y usás «¿Lo compro?» para ver cuántas horas de trabajo te cuesta algo y cuánto de tu meta cubriría. El Bloqueo de compras, que pone en pausa las tiendas que elegís, es de Tookie+ (US$ 5,99 por mes o US$ 39,99 por año, con 3 días de prueba gratis para quien se suscribe por primera vez).
+Tookie es una app de gastos para iPhone pensada para que gastes menos, no solo para anotar. Con el plan gratis cargás todos tus gastos, ves cuánto llevás en cada categoría y usás «¿Lo compro?» para ver cuántas horas de trabajo te cuesta algo y cuánto de tu meta cubriría. El Bloqueo de compras, que pone en pausa las tiendas que elegís, funciona con 1 app en el plan gratis, y Tookie+ le quita el límite (US$ 5,99 por mes o US$ 39,99 por año, con 3 días de prueba gratis para quien se suscribe por primera vez).
 Para quién no es: si querés que los movimientos del banco entren solos, Tookie no es para vos. No se conecta a tu banco: los gastos los cargás a mano o con una foto del ticket.
 
 ### ¿Qué es la regla de las 24 horas para las compras por impulso?
@@ -1482,7 +1484,7 @@ Sí. En Ajustes → Tiempo en pantalla → Límites de apps, poné un límite de
 
 ### ¿Hay alguna app que ponga en pausa las apps de compras?
 
-Sí. one sec y Opal ponen una pausa antes de cualquier app que elijas. El Bloqueo de compras de Tookie (Tookie+) lo hace dentro de una app de gastos, con un solo botón, «Elijo esperar», y la cuenta de cuántas veces elegiste esperar.
+Sí. one sec y Opal ponen una pausa antes de cualquier app que elijas. El Bloqueo de compras de Tookie (gratis con 1 app) lo hace dentro de una app de gastos, con un solo botón, «Elijo esperar», y la cuenta de cuántas veces elegiste esperar.
 
 ## Cómo controlar tus gastos sin conectar tu cuenta del banco
 
@@ -1623,7 +1625,7 @@ Tookie | Gratis; Tookie+ US$ 5,99 por mes o US$ 39,99 por año, 3 días de pru
 
 ### En qué Tookie es distinto, y en qué no
 
-La mayoría de las apps de presupuesto te muestran lo que ya gastaste. Tookie suma herramientas para el momento antes de comprar: «¿Lo compro?» (horas de trabajo y en qué se podría convertir el dinero) y, con Tookie+, el Bloqueo de compras, una pausa delante de las apps de compras que elijas. Sus funciones se inspiran en estudios publicados de ciencia del comportamiento, y Nara, la ayudante de la app, te acompaña con racha y logros.
+La mayoría de las apps de presupuesto te muestran lo que ya gastaste. Tookie suma herramientas para el momento antes de comprar: «¿Lo compro?» (horas de trabajo y en qué se podría convertir el dinero) y el Bloqueo de compras, una pausa delante de las apps de compras que elijas (1 en el plan gratis, sin límite con Tookie+). Sus funciones se inspiran en estudios publicados de ciencia del comportamiento, y Nara, la ayudante de la app, te acompaña con racha y logros.
 Donde las otras son mejores: Tookie no importa los movimientos del banco, no sigue inversiones como Monarch o Copilot y está solo en iPhone. Si algo de eso te importa, elegí una de las otras.
 
 ### ¿Cuál es la app de presupuesto más barata?
