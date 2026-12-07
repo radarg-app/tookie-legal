@@ -667,7 +667,7 @@ support@tookieapps.com
 
 URL: https://tookieapps.com/privacidad.html#en
 
-Last updated: November 30, 2026
+Last updated: December 7, 2026
 
 This policy explains what data the Tookie app (“the app”) handles, what it is used for and who it is shared with. The app is developed and operated by Santino Castrataro (“we”, “us”). It also explains what happens when you visit this website (section 14). If you have any questions, write to us at support@tookieapps.com.
 
@@ -839,7 +839,7 @@ The app is not directed at children under 13, and we do not knowingly collect da
 
 ## 14. This website
 
-This website does not use cookies or any third-party analytics or advertising tools, and it does not load anything from other websites except one image: the “Featured on Digivated” badge on the home page, next to the App Store button, which is requested from digivated.com, so that site can see your visit (IP address and browser) under its own policies. The fonts, all other images and Nara’s animations are served from the site itself. Whatever you type in the calculator on the home page is worked out in your browser and is not sent anywhere.
+This website does not use cookies or any third-party analytics or advertising tools, and it does not load anything from other websites except two images: the “Featured on Digivated” and “Find us on Launch Roulette” badges on the home page, next to the App Store button, which are requested from digivated.com and launchroulette.io, so those sites can see your visit (IP address and browser) under their own policies. The fonts, all other images and Nara’s animations are served from the site itself. Whatever you type in the calculator on the home page is worked out in your browser and is not sent anywhere.
 
 To know how many people visit the site, each visit sends a notice to our server (Supabase) with the page you opened, its language, your browser’s time zone (for example, “America/New_York”), whether you came from a phone or a computer, and the website you came from (only its address, for example “linkedin.com”). We do not store your IP address or anything that identifies you, and it is not linked to your app account. So the same visit is not counted twice, your browser keeps a marker that is deleted automatically when you close the tab.
 
@@ -864,7 +864,7 @@ support@tookieapps.com
 
 Dirección: https://tookieapps.com/privacidad.html#es
 
-Última actualización: 30 de noviembre de 2026
+Última actualización: 7 de diciembre de 2026
 
 Esta política explica qué datos maneja la aplicación Tookie (“la app”), para qué los usa y con quién se comparten. La app la desarrolla y opera Santino Castrataro (“nosotros”). También explica qué pasa cuando visitás este sitio web (sección 14). Si tenés dudas, escribinos a support@tookieapps.com.
 
@@ -1036,7 +1036,7 @@ La app no está dirigida a menores de 13 años y no recopilamos deliberadamente 
 
 ## 14. Este sitio web
 
-Este sitio no usa cookies ni herramientas de analítica o de publicidad de otras empresas, y no carga nada de otros sitios, salvo una imagen: la insignia «Featured on Digivated» de la página de inicio, junto al botón de la App Store, que se pide a digivated.com, por lo que ese sitio puede ver tu visita (dirección IP y navegador) según sus propias políticas. Las fuentes, las demás imágenes y las animaciones de Nara se sirven desde el propio sitio. Lo que escribís en la calculadora de la página de inicio se calcula en tu navegador y no se envía a ningún lado.
+Este sitio no usa cookies ni herramientas de analítica o de publicidad de otras empresas, y no carga nada de otros sitios, salvo dos imágenes: las insignias «Featured on Digivated» y «Find us on Launch Roulette» de la página de inicio, junto al botón de la App Store, que se piden a digivated.com y a launchroulette.io, por lo que esos sitios pueden ver tu visita (dirección IP y navegador) según sus propias políticas. Las fuentes, las demás imágenes y las animaciones de Nara se sirven desde el propio sitio. Lo que escribís en la calculadora de la página de inicio se calcula en tu navegador y no se envía a ningún lado.
 
 Para saber cuánta gente visita el sitio, cada visita manda un aviso a nuestro servidor (Supabase) con la página que abriste, su idioma, la zona horaria de tu navegador (por ejemplo, “America/Buenos_Aires”), si entraste desde un celular o una computadora y el sitio desde el que llegaste (solo su dirección, por ejemplo “linkedin.com”). No guardamos tu dirección IP ni nada que te identifique, y no se cruza con tu cuenta de la app. Para no contar dos veces la misma visita, tu navegador guarda una marca que se borra sola al cerrar la pestaña.
 
