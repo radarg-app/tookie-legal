@@ -8,7 +8,11 @@
 //      que cuentan, el link del menú de la sección que se está leyendo y el selector de funciones.
 //   6. Carrusel de la ciencia.
 //   7. Aviso de visitas (27/11/2026): una señal por visita a la función `visita-web` de Supabase.
-//   8. Lista de espera (27/11/2026): el campo de correo del héroe (sin JavaScript no se muestra).
+//   8. Lista de espera (27/11/2026; 07/12/2026): los campos de correo (sin JavaScript no se muestran) y la
+//      tarjeta de «ya te anotaste», compartida por todos los bloques de la página.
+//   9. «Avisame» (`data-ir-aviso`): lleva al campo del correo más cercano y deja el cursor ahí.
+//  10. Barra fija del teléfono (solo la portada).
+//  11. El eco de la calculadora: el cierre y la barra repiten el número de horas de la persona.
 //      Con "Reducir movimiento" (o sin IntersectionObserver) no se anima nada: todo se ve de entrada.
 (function () {
   'use strict';
@@ -17,8 +21,15 @@
   // El script del <head> puso la clase `anima` (ver plantillas/base.cjs) y espera esta señal: si a los 4 s no
   // llegó, la saca para que nada quede escondido.
   window.tookieListo = true;
+  // Si este archivo tardó más de 4 s, el <head> ya volvió la página al estado "sin JavaScript" (el correo de
+  // contacto en vez del campo): ahora que llegó, vuelve el campo.
+  raiz.classList.replace('sin-js', 'con-js');
   var anima = raiz.classList.contains('anima') && 'IntersectionObserver' in window;
   if (!anima) raiz.classList.remove('anima');
+
+  // Lo que comparten la lista de espera, «Avisame» y la barra fija (secciones 8 a 10).
+  var aviso = { anotado: false };
+  var bloques = Array.prototype.slice.call(document.querySelectorAll('[data-captacion]'));
 
   // 1. Sombra del encabezado ------------------------------------------------------------------------
   var encabezado = document.querySelector('[data-encabezado]');
@@ -177,7 +188,10 @@
       if (vacio) vacio.hidden = listo;
       poner(salidaHoras, listo ? duracion(p / valorHora) : '—');
       poner(salidaInvertido, listo ? monto(p * Math.pow(1 + tasa, anios)) : '—');
+      // El eco (sección 11): solo con un número que la persona escribió, nunca con el ejemplo de entrada.
+      if (tocada) ponerEco(listo ? duracion(p / valorHora) : '');
     };
+    var tocada = false;
     // Escribe el resultado y, si cambió, le da un saltito (la clase vuelve a arrancar la animación del CSS).
     var poner = function (salida, texto) {
       if (!salida || salida.textContent === texto) return;
@@ -188,7 +202,10 @@
       salida.classList.add('resultado__valor--cambio');
     };
 
-    calc.addEventListener('input', calcular);
+    calc.addEventListener('input', function () {
+      tocada = true;
+      calcular();
+    });
     calc.addEventListener('submit', function (e) {
       e.preventDefault();
       calcular();
@@ -497,41 +514,113 @@
     }
   })();
 
-  // 8. Lista de espera (27/11/2026; docs/LISTA_DE_ESPERA.md) -------------------------------------------
-  // El campo de correo de la primera sección: lo manda a la función `lista-espera` de Supabase, que solo
-  // acepta pedidos de tookieapps.com. En la compu (localhost) NO manda nada: simula que salió bien, para
-  // poder ver cómo queda. Se manda como texto (no JSON) para que el navegador no haga un pedido previo.
-  (function () {
-    var form = document.querySelector('[data-lista-espera]');
-    if (!form) return;
-    var destino = form.getAttribute('data-lista-espera');
-    var campo = form.querySelector('input[name="email"]');
-    var trampa = form.querySelector('input[name="sitio"]');
-    var boton = form.querySelector('button[type="submit"]');
-    var estado = form.querySelector('[role="status"]');
-    var host = location.hostname;
-    var deVerdad = host === 'tookieapps.com' || host === 'www.tookieapps.com';
-    var CLAVE = 'tookie-lista-espera';
+  // 8. Lista de espera (27/11/2026; rediseño del 07/12/2026; docs/LISTA_DE_ESPERA.md) -------------------
+  // Los campos de correo de la página (la portada tiene tres; una subpágina, uno o dos): cada uno manda a la
+  // función `lista-espera` de Supabase, que solo acepta pedidos de tookieapps.com. En la compu (localhost) NO
+  // manda nada: simula que salió bien, para poder ver cómo queda. Se manda como texto (no JSON) para que el
+  // navegador no haga un pedido previo.
+  // Cuando la persona ya se anotó (ahora o en otra visita: se recuerda en este navegador con la clave
+  // `tookie-lista-espera`, sin cookies), TODOS los bloques de la página muestran la tarjeta de Nara
+  // (<template id="plantilla-anotado">) en lugar del campo, la píldora del encabezado dice «Ya estás en la
+  // lista» y la barra fija no aparece. «Usar otro correo» vuelve todo atrás.
+  var CLAVE_LISTA = 'tookie-lista-espera';
+  var formularios = lista('[data-lista-espera]');
+  var plantillaAnotado = document.getElementById('plantilla-anotado');
+  var conPlantilla = !!(plantillaAnotado && plantillaAnotado.content && plantillaAnotado.content.firstElementChild);
+  var pildoras = lista('[data-texto-anotado]');
 
-    var mostrar = function (tipo, texto) {
-      if (tipo) form.setAttribute('data-estado', tipo);
-      else form.removeAttribute('data-estado');
-      estado.textContent = texto || '';
-      campo.setAttribute('aria-invalid', tipo === 'error' ? 'true' : 'false');
-    };
-    var anotado = function () {
-      mostrar('listo', form.getAttribute('data-listo'));
-      campo.readOnly = true;
-      boton.disabled = true;
-    };
-    try {
-      if (localStorage.getItem(CLAVE) === '1') {
-        anotado();
-        return;
+  var estadoDe = function (form, tipo, texto) {
+    var campo = form.querySelector('input[name="email"]');
+    var estado = form.querySelector('[role="status"]');
+    if (tipo) form.setAttribute('data-estado', tipo);
+    else form.removeAttribute('data-estado');
+    if (estado) estado.textContent = texto || '';
+    if (campo) campo.setAttribute('aria-invalid', tipo === 'error' ? 'true' : 'false');
+  };
+  var botonDe = function (form, enviando) {
+    var boton = form.querySelector('button[type="submit"]');
+    if (!boton) return;
+    if (!boton.hasAttribute('data-texto')) boton.setAttribute('data-texto', boton.textContent);
+    boton.disabled = !!enviando;
+    boton.textContent = enviando ? form.getAttribute('data-enviando') || boton.getAttribute('data-texto') : boton.getAttribute('data-texto');
+  };
+  var tarjetaDe = function (bloque) {
+    return bloque ? bloque.querySelector('[data-anotado-tarjeta]') : null;
+  };
+
+  // Deja toda la página en «ya te anotaste». `foco` es el bloque donde la persona acaba de anotarse.
+  function ponerAnotado(foco) {
+    aviso.anotado = true;
+    formularios.forEach(function (form) {
+      var bloque = form.closest('[data-captacion]');
+      var campo = form.querySelector('input[name="email"]');
+      if (bloque && conPlantilla) {
+        form.hidden = true;
+        if (!tarjetaDe(bloque)) bloque.insertBefore(plantillaAnotado.content.firstElementChild.cloneNode(true), form);
+        bloque.setAttribute('data-anotado', '');
+      } else {
+        // Sin la tarjeta (página sin plantilla o navegador viejo): el campo queda bloqueado con el aviso.
+        estadoDe(form, 'listo', form.getAttribute('data-listo'));
+        botonDe(form, false);
+        if (campo) campo.readOnly = true;
+        var boton = form.querySelector('button[type="submit"]');
+        if (boton) boton.disabled = true;
       }
-    } catch (error) {
-      /* sin memoria del navegador: se puede volver a anotar, y el servidor no duplica */
+    });
+    pildoras.forEach(function (a) {
+      var texto = a.querySelector('[data-ir-aviso-texto]') || a;
+      if (!a.hasAttribute('data-texto')) a.setAttribute('data-texto', texto.textContent);
+      texto.textContent = a.getAttribute('data-texto-anotado');
+      a.setAttribute('data-anotado', '');
+    });
+    revisarBarra();
+    var tarjeta = tarjetaDe(foco);
+    if (tarjeta) {
+      try {
+        tarjeta.focus({ preventScroll: true });
+      } catch (error) {
+        tarjeta.focus();
+      }
     }
+  }
+  // «Usar otro correo»: vuelve el campo en todos los bloques y pone el cursor en el de `foco`.
+  function quitarAnotado(foco) {
+    aviso.anotado = false;
+    try {
+      localStorage.removeItem(CLAVE_LISTA);
+    } catch (error) {
+      /* nada */
+    }
+    formularios.forEach(function (form) {
+      var bloque = form.closest('[data-captacion]');
+      var campo = form.querySelector('input[name="email"]');
+      var tarjeta = tarjetaDe(bloque);
+      if (tarjeta) tarjeta.parentNode.removeChild(tarjeta);
+      if (bloque) bloque.removeAttribute('data-anotado');
+      form.hidden = false;
+      estadoDe(form, null, '');
+      botonDe(form, false);
+      if (campo) {
+        campo.readOnly = false;
+        campo.value = '';
+      }
+    });
+    pildoras.forEach(function (a) {
+      var texto = a.querySelector('[data-ir-aviso-texto]') || a;
+      if (a.hasAttribute('data-texto')) texto.textContent = a.getAttribute('data-texto');
+      a.removeAttribute('data-anotado');
+    });
+    revisarBarra();
+    var campoFoco = foco ? foco.querySelector('input[name="email"]') : null;
+    if (campoFoco) campoFoco.focus();
+  }
+
+  (function () {
+    if (!formularios.length) return;
+    var host = location.hostname;
+    // Solo en la compu se simula el envío. En cualquier otro dominio (un traductor, una copia archivada) se
+    // intenta de verdad: si el servidor lo rechaza, la persona ve el error en vez de un "ya estás" falso.
+    var enCompu = host === 'localhost' || host === '127.0.0.1' || host === '[::1]' || host === '' || /\.localhost$|\.test$/.test(host);
     var correoValido = function (texto) {
       return /^[^\s@]+@[^\s@]+\.[A-Za-z]{2,24}$/.test(texto) && texto.length <= 254;
     };
@@ -547,55 +636,242 @@
         return '';
       }
     };
-    campo.addEventListener('input', function () {
-      if (form.getAttribute('data-estado') === 'error') mostrar(null, '');
-    });
-    form.addEventListener('submit', function (e) {
-      e.preventDefault();
-      if (boton.disabled) return;
-      var email = campo.value.trim();
-      if (!correoValido(email)) {
-        mostrar('error', form.getAttribute('data-invalido'));
-        campo.focus();
-        return;
-      }
-      boton.disabled = true;
-      mostrar('enviando', form.getAttribute('data-enviando'));
-      var listo = function () {
-        try {
-          localStorage.setItem(CLAVE, '1');
-        } catch (error) {
-          /* nada */
+    formularios.forEach(function (form) {
+      var destino = form.getAttribute('data-lista-espera');
+      var campo = form.querySelector('input[name="email"]');
+      var trampa = form.querySelector('input[name="sitio"]');
+      var boton = form.querySelector('button[type="submit"]');
+      if (!campo || !boton) return;
+      campo.addEventListener('input', function () {
+        if (form.getAttribute('data-estado') === 'error') estadoDe(form, null, '');
+      });
+      form.addEventListener('submit', function (e) {
+        e.preventDefault();
+        if (boton.disabled || aviso.anotado) return;
+        var email = campo.value.trim();
+        if (!correoValido(email)) {
+          estadoDe(form, 'error', form.getAttribute('data-invalido'));
+          campo.focus();
+          return;
         }
-        anotado();
-      };
-      var fallo = function (tipo) {
-        boton.disabled = false;
-        mostrar('error', form.getAttribute(tipo === 'email' ? 'data-invalido' : 'data-error'));
-      };
-      if (!deVerdad || !window.fetch) {
-        window.setTimeout(deVerdad ? function () { fallo(); } : listo, 600);
+        botonDe(form, true);
+        estadoDe(form, 'enviando', form.getAttribute('data-enviando'));
+        var listo = function () {
+          try {
+            localStorage.setItem(CLAVE_LISTA, '1');
+          } catch (error) {
+            /* sin memoria del navegador: vale igual para esta visita */
+          }
+          botonDe(form, false);
+          estadoDe(form, 'listo', form.getAttribute('data-listo'));
+          ponerAnotado(form.closest('[data-captacion]'));
+        };
+        var fallo = function (tipo) {
+          botonDe(form, false);
+          estadoDe(form, 'error', form.getAttribute(tipo === 'email' ? 'data-invalido' : 'data-error'));
+        };
+        if (enCompu) {
+          window.setTimeout(listo, 600);
+          return;
+        }
+        if (!window.fetch) {
+          window.setTimeout(function () { fallo(); }, 600);
+          return;
+        }
+        var datos = {
+          email: email,
+          sitio: trampa ? trampa.value : '',
+          idioma: (raiz.lang || '').indexOf('es') === 0 ? 'es' : 'en',
+          pagina: location.pathname,
+          origen: origen(),
+        };
+        fetch(destino, { method: 'POST', headers: { 'Content-Type': 'text/plain' }, body: JSON.stringify(datos) })
+          .then(function (r) {
+            return r.json().catch(function () {
+              return {};
+            }).then(function (cuerpo) {
+              if (r.ok && cuerpo.ok) listo();
+              else fallo(cuerpo.error);
+            });
+          })
+          .catch(function () {
+            fallo();
+          });
+      });
+    });
+    try {
+      if (localStorage.getItem(CLAVE_LISTA) === '1') ponerAnotado(null);
+    } catch (error) {
+      /* sin memoria del navegador: se puede volver a anotar, y el servidor no duplica */
+    }
+  })();
+
+  // La tarjeta de «ya te anotaste»: usar otro correo y compartir la web (el link limpio, sin parámetros).
+  document.addEventListener('click', function (e) {
+    var objetivo = e.target && e.target.closest ? e.target : null;
+    if (!objetivo) return;
+    var otro = objetivo.closest('[data-otro-correo]');
+    if (otro) {
+      quitarAnotado(otro.closest('[data-captacion]'));
+      return;
+    }
+    var compartir = objetivo.closest('[data-compartir]');
+    if (!compartir) return;
+    var canonica = document.querySelector('link[rel="canonical"]');
+    var url = (canonica && canonica.href) || location.origin + location.pathname;
+    var titulo = compartir.getAttribute('data-compartir-titulo') || document.title;
+    var avisarCopiado = function () {
+      var texto = compartir.querySelector('[data-compartir-texto]');
+      var copiado = compartir.getAttribute('data-copiado');
+      if (!texto || !copiado) return;
+      if (!compartir.hasAttribute('data-texto')) compartir.setAttribute('data-texto', texto.textContent);
+      texto.textContent = copiado;
+      window.setTimeout(function () {
+        texto.textContent = compartir.getAttribute('data-texto');
+      }, 2600);
+    };
+    var copiar = function () {
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(url).then(avisarCopiado, function () {});
         return;
       }
-      var datos = {
-        email: email,
-        sitio: trampa ? trampa.value : '',
-        idioma: (raiz.lang || '').indexOf('es') === 0 ? 'es' : 'en',
-        pagina: location.pathname,
-        origen: origen(),
-      };
-      fetch(destino, { method: 'POST', headers: { 'Content-Type': 'text/plain' }, body: JSON.stringify(datos) })
-        .then(function (r) {
-          return r.json().catch(function () {
-            return {};
-          }).then(function (cuerpo) {
-            if (r.ok && cuerpo.ok) listo();
-            else fallo(cuerpo.error);
-          });
-        })
-        .catch(function () {
-          fallo();
-        });
+      try {
+        var caja = document.createElement('textarea');
+        caja.value = url;
+        caja.setAttribute('readonly', '');
+        caja.className = 'solo-lector';
+        document.body.appendChild(caja);
+        caja.select();
+        if (document.execCommand('copy')) avisarCopiado();
+        document.body.removeChild(caja);
+      } catch (error) {
+        /* sin portapapeles: el botón no hace nada */
+      }
+    };
+    if (navigator.share) {
+      navigator.share({ title: titulo, url: url }).catch(function (error) {
+        if (!error || error.name !== 'AbortError') copiar();
+      });
+    } else copiar();
+  });
+
+  // 9. Ir al campo del correo (`data-ir-aviso`) -------------------------------------------------------
+  // «Avisame» del encabezado, del menú, de la barra fija y de las llamadas de cada sección: llevan al bloque
+  // de anotarse y dejan el cursor en el campo (o en la tarjeta, si ya se anotó). Sin esto son links comunes
+  // a un ancla. Si en la página no hay ningún bloque a la vista, el link sigue su camino normal.
+  var seVe = function (el) {
+    return !!(el && (el.offsetWidth || el.offsetHeight || el.getClientRects().length));
+  };
+  document.addEventListener('click', function (e) {
+    var a = e.target && e.target.closest ? e.target.closest('[data-ir-aviso]') : null;
+    if (!a || e.defaultPrevented || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+    var visibles = bloques.filter(seVe);
+    if (!visibles.length) return;
+    var destino = null;
+    var fijo = !!a.closest('[data-encabezado], [data-barra-fija]');
+    var href = a.getAttribute('href') || '';
+    if (!fijo && href.charAt(0) === '#') {
+      var nombrado = document.getElementById(href.slice(1));
+      if (nombrado && visibles.indexOf(nombrado) >= 0) destino = nombrado;
+    }
+    if (!destino && !fijo) {
+      // El primer bloque que viene después del botón.
+      for (var i = 0; i < visibles.length && !destino; i += 1) {
+        if (a.compareDocumentPosition(visibles[i]) & Node.DOCUMENT_POSITION_FOLLOWING) destino = visibles[i];
+      }
+    }
+    if (!destino) {
+      // El más cercano al centro de la pantalla.
+      var centro = window.innerHeight / 2;
+      var mejor = Infinity;
+      visibles.forEach(function (bloque) {
+        var caja = bloque.getBoundingClientRect();
+        var distancia = Math.abs(caja.top + caja.height / 2 - centro);
+        if (distancia < mejor) {
+          mejor = distancia;
+          destino = bloque;
+        }
+      });
+    }
+    if (!destino) return;
+    e.preventDefault();
+    if (menu && menu.open) menu.open = false;
+    var suave = !(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches);
+    try {
+      destino.scrollIntoView({ block: 'center', behavior: suave ? 'smooth' : 'auto' });
+    } catch (error) {
+      destino.scrollIntoView();
+    }
+    // El foco va dentro del toque, para que el iPhone abra el teclado.
+    var foco = tarjetaDe(destino) || destino.querySelector('input[name="email"]') || destino.querySelector('a[href]');
+    if (foco) {
+      try {
+        foco.focus({ preventScroll: true });
+      } catch (error) {
+        foco.focus();
+      }
+    }
+  });
+
+  // 10. Barra fija del teléfono (solo la portada, menos de 760 px) -----------------------------------
+  // Aparece cuando el campo del héroe ya quedó arriba y no hay otro bloque de anotarse a la vista. No aparece
+  // mientras se escribe en un campo (para no tapar el teclado) ni cuando la persona ya se anotó.
+  var barraFija = document.querySelector('[data-barra-fija]');
+  var barraLista = false;
+  var heroePaso = false;
+  var bloquesALaVista = [];
+  var escribiendo = false;
+  var angosto = window.matchMedia ? window.matchMedia('(max-width: 759px)') : null;
+  function revisarBarra() {
+    if (!barraFija || !barraLista) return;
+    var prelanzamiento = !!barraFija.querySelector('[data-ir-aviso]');
+    var mostrar = !!(angosto && angosto.matches) && heroePaso && !bloquesALaVista.length && !escribiendo && !(prelanzamiento && aviso.anotado);
+    if (mostrar) barraFija.setAttribute('data-visible', '');
+    else barraFija.removeAttribute('data-visible');
+    raiz.classList.toggle('con-barra-fija', mostrar);
+  }
+  if (barraFija && bloques.length && 'IntersectionObserver' in window && angosto) {
+    barraLista = true;
+    barraFija.hidden = false;
+    var primero = bloques[0];
+    var vigia = new IntersectionObserver(function (entradas) {
+      entradas.forEach(function (entrada) {
+        var i = bloquesALaVista.indexOf(entrada.target);
+        if (entrada.isIntersecting && i < 0) bloquesALaVista.push(entrada.target);
+        if (!entrada.isIntersecting && i >= 0) bloquesALaVista.splice(i, 1);
+        if (entrada.target === primero) heroePaso = !entrada.isIntersecting && entrada.boundingClientRect.bottom < 0;
+      });
+      revisarBarra();
     });
-  })();
+    bloques.forEach(function (bloque) {
+      vigia.observe(bloque);
+    });
+    var esCampo = function (el) {
+      return !!(el && el.matches && el.matches('input:not([type="checkbox"]):not([type="radio"]), textarea, select'));
+    };
+    document.addEventListener('focusin', function (e) {
+      escribiendo = esCampo(e.target);
+      revisarBarra();
+    });
+    document.addEventListener('focusout', function () {
+      escribiendo = false;
+      revisarBarra();
+    });
+    if (angosto.addEventListener) angosto.addEventListener('change', revisarBarra);
+  }
+
+  // 11. El eco de la calculadora ---------------------------------------------------------------------
+  // Si la persona usó la calculadora, la llamada del cierre y la barra fija repiten SU número de horas. Vive
+  // solo en la memoria de esta página: no se guarda ni se manda a ningún lado.
+  function ponerEco(texto) {
+    lista('[data-eco-valor]').forEach(function (el) {
+      el.textContent = texto || '';
+    });
+    lista('[data-eco-horas], [data-barra-eco]').forEach(function (el) {
+      el.hidden = !texto;
+    });
+    lista('[data-barra-normal]').forEach(function (el) {
+      el.hidden = !!texto;
+    });
+  }
 })();
