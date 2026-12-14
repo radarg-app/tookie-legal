@@ -13,6 +13,7 @@
 //   9. «Avisame» (`data-ir-aviso`): lleva al campo del correo más cercano y deja el cursor ahí.
 //  10. Barra fija del teléfono (solo la portada).
 //  11. El eco de la calculadora: el cierre y la barra repiten el número de horas de la persona.
+//  12. Aviso al tocar el botón del App Store (14/12/2026): una señal a la función `visita-web`.
 //      Con "Reducir movimiento" (o sin IntersectionObserver) no se anima nada: todo se ve de entrada.
 (function () {
   'use strict';
@@ -484,6 +485,8 @@
     var mandar = function () {
       try {
         sessionStorage.setItem('tookie-visita', '1');
+        // El aviso del App Store (§12) usa este origen: en una subpágina el referrer ya es la propia web.
+        sessionStorage.setItem('tookie-origen', origen);
         var zona = '';
         try {
           zona = Intl.DateTimeFormat().resolvedOptions().timeZone || '';
@@ -874,4 +877,61 @@
       el.hidden = !!texto;
     });
   }
+
+  // 12. Aviso al tocar el botón del App Store (14/12/2026, pedido de Santi; docs/AVISO_VISITAS_WEB.md) ------
+  // Cuando alguien toca un link a la ficha de Tookie en el App Store (`data-app-store` del <html>, solo con la
+  // app publicada), se manda una señal a la misma función `visita-web`, con `evento: 'app-store'`, y a Santi le
+  // llega un aviso al iPhone. Mismos datos que una visita, más en qué parte de la página estaba el botón. Una
+  // vez por pestaña, solo en tookieapps.com, y no con ?no-contar=1. La web no puede saber si después la
+  // instaló: eso lo dice App Store Connect.
+  (function () {
+    var destino = raiz.getAttribute('data-visitas');
+    var ficha = raiz.getAttribute('data-app-store');
+    var host = location.hostname;
+    if (!destino || !ficha || (host !== 'tookieapps.com' && host !== 'www.tookieapps.com')) return;
+    if (navigator.webdriver || !navigator.sendBeacon) return;
+    var lugarDe = function (a) {
+      if (a.closest('header')) return 'encabezado';
+      if (a.closest('footer')) return 'pie';
+      if (a.closest('[data-barra-fija]')) return 'barra';
+      var conId = a.closest('[id]');
+      return conId ? conId.id.slice(0, 40) : '';
+    };
+    document.addEventListener(
+      'click',
+      function (e) {
+        var a = e.target && e.target.closest ? e.target.closest('a[href]') : null;
+        if (!a) return;
+        var href = a.getAttribute('href') || '';
+        // La ficha, no el link para dejar una reseña.
+        if (href.indexOf(ficha) !== 0 || href.indexOf('write-review') !== -1) return;
+        try {
+          if (localStorage.getItem('tookie-no-contar') === '1') return;
+          if (sessionStorage.getItem('tookie-app-store') === '1') return;
+          sessionStorage.setItem('tookie-app-store', '1');
+          var zona = '';
+          try {
+            zona = Intl.DateTimeFormat().resolvedOptions().timeZone || '';
+          } catch (error) {
+            zona = '';
+          }
+          // De dónde vino la persona: lo que guardó el aviso de visitas (§7) al entrar.
+          var origen = sessionStorage.getItem('tookie-origen') || '';
+          var datos = {
+            evento: 'app-store',
+            pagina: location.pathname,
+            idioma: (raiz.lang || '').indexOf('es') === 0 ? 'es' : 'en',
+            zona: zona,
+            celular: /Mobi|iPhone|iPad|Android/i.test(navigator.userAgent),
+            origen: origen,
+            lugar: lugarDe(a),
+          };
+          navigator.sendBeacon(destino, new Blob([JSON.stringify(datos)], { type: 'text/plain' }));
+        } catch (error) {
+          /* sin aviso, el link abre el App Store igual */
+        }
+      },
+      true,
+    );
+  })();
 })();

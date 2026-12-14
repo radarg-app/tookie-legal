@@ -40,5 +40,13 @@
       "type": "image/png",
       "purpose": "maskable"
     }
-  ]
+  ],
+  "related_applications": [
+    {
+      "platform": "itunes",
+      "url": "https://apps.apple.com/app/id6809959988",
+      "id": "id6809959988"
+    }
+  ],
+  "prefer_related_applications": true
 }

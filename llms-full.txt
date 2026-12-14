@@ -62,9 +62,9 @@ These are academic references: the authors and their universities do not endorse
 
 ## Start in three steps
 
-1. Leave your email: It takes ten seconds.
-2. Get one email on launch day: That is the only email we send.
-3. Download Tookie and log your first expense: Free to start.
+1. Download Tookie: Free on the App Store, for iPhone.
+2. Sign in with Apple: Your name is optional.
+3. Log your first expense: It takes seconds, and it earns Nara a blue hoodie.
 
 ## Free to start. Tookie+ if you want more.
 
@@ -164,11 +164,11 @@ Yes. Tookie keeps your whole month in one place: income and expenses with their 
 
 Tookie does what a money manager does, and adds help before you buy. You keep track of income, expenses, installments, fixed costs, budgets, goals and net worth, in 38 currencies. Before a purchase, it shows how many hours of work it costs and lets you put the stores that tempt you on pause; many of its features are inspired by behavioral science studies; it doesn’t connect to your bank, so you decide what goes in; and it doesn’t scold you: your streak gets a rest day and Nara keeps you company.
 
-## Want me to tell you the day Tookie is out?
+## Shall we start?
 
-I’m Nara. I keep you company in the app and I never scold. One email on launch day, nothing else.
+I’m Nara. Download Tookie free and log your first expense. I’m with you from day one, and I never scold.
 
-- App Store (iPhone): Coming soon
+- App Store (iPhone): https://apps.apple.com/app/id6809959988
 
 ## App features
 
@@ -320,9 +320,9 @@ Son referencias académicas: los autores y sus universidades no avalan, patrocin
 
 ## Empezás en tres pasos
 
-1. Dejá tu correo: Son diez segundos.
-2. Recibí un correo el día del lanzamiento: Es el único que mandamos.
-3. Descargá Tookie y cargá tu primer gasto: Gratis para empezar.
+1. Descargá Tookie: Gratis en el App Store, para iPhone.
+2. Entrá con Apple: Tu nombre es opcional.
+3. Cargá tu primer gasto: Son segundos, y Nara se gana un buzo azul.
 
 ## Gratis para empezar. Tookie+ si querés más.
 
@@ -422,11 +422,11 @@ Sí. Tookie lleva todo tu mes en un solo lugar: ingresos y gastos con su medio d
 
 Tookie hace lo que hace una app para administrar el dinero, y suma ayuda antes de comprar. Llevás ingresos, gastos, cuotas, gastos fijos, presupuestos, metas y patrimonio, en 38 monedas. Antes de una compra te muestra cuántas horas de trabajo te cuesta y te deja poner en pausa las tiendas que te tientan; muchas de sus funciones se inspiran en estudios de ciencia del comportamiento; no se conecta a tu banco, así que vos decidís qué cargar; y no te reta: la racha tiene un día de descanso y Nara te acompaña.
 
-## ¿Te aviso el día que salga Tookie?
+## ¿Empezamos?
 
-Soy Nara. Te acompaño en la app y nunca te reto. Un solo correo el día del lanzamiento, nada más.
+Soy Nara. Descargá Tookie gratis y cargá tu primer gasto. Te acompaño desde el primer día, y nunca te reto.
 
-- App Store (iPhone): Muy pronto
+- App Store (iPhone): https://apps.apple.com/app/id6809959988
 
 ## Funciones de la app
 
@@ -683,7 +683,7 @@ support@tookieapps.com
 
 URL: https://tookieapps.com/privacidad.html#en
 
-Last updated: December 7, 2026
+Last updated: December 14, 2026
 
 This policy explains what data the Tookie app (“the app”) handles, what it is used for and who it is shared with. The app is developed and operated by Santino Castrataro (“we”, “us”). It also explains what happens when you visit this website (section 14). If you have any questions, write to us at support@tookieapps.com.
 
@@ -857,9 +857,9 @@ The app is not directed at children under 13, and we do not knowingly collect da
 
 This website does not use cookies or any third-party analytics or advertising tools, and it does not load anything from other websites except two images: the “Featured on Digivated” and “Find us on Launch Roulette” badges on the home page, next to the App Store button, which are requested from digivated.com and launchroulette.io, so those sites can see your visit (IP address and browser) under their own policies. The fonts, all other images and Nara’s animations are served from the site itself. Whatever you type in the calculator on the home page is worked out in your browser and is not sent anywhere.
 
-To know how many people visit the site, each visit sends a notice to our server (Supabase) with the page you opened, its language, your browser’s time zone (for example, “America/New_York”), whether you came from a phone or a computer, and the website you came from (only its address, for example “linkedin.com”). We do not store your IP address or anything that identifies you, and it is not linked to your app account. So the same visit is not counted twice, your browser keeps a marker that is deleted automatically when you close the tab.
+To know how many people visit the site, each visit sends a notice to our server (Supabase) with the page you opened, its language, your browser’s time zone (for example, “America/New_York”), whether you came from a phone or a computer, and the website you came from (only its address, for example “linkedin.com”). We do not store your IP address or anything that identifies you, and it is not linked to your app account. So the same visit is not counted twice, your browser keeps a marker that is deleted automatically when you close the tab. If you tap the App Store button, the same kind of notice is sent, also saying which part of the page the button was on; we don’t know whether you then download the app.
 
-Until Tookie is on the App Store, the home page has a field where you can leave your email so we can let you know when it launches. If you use it, we store your email, the page’s language and the website you came from (only its address) on our server (Supabase). We use it only to send you that notice: we do not share it with anyone, we do not send you advertising, and once we have let you know, we delete it. If you want us to delete it sooner, write to us at support@tookieapps.com. Your browser keeps a marker to remember that you already signed up.
+Before Tookie came out on the App Store, the home page had a field where you could leave your email so we could let you know when it launched. If you used it, we stored your email, the page’s language and the website you came from (only its address) on our server (Supabase). We use it only to send you that notice: we do not share it with anyone, we do not send you advertising, and once we have let you know, we delete it. If you want us to delete it sooner, write to us at support@tookieapps.com. Your browser keeps a marker to remember that you already signed up.
 
 Like any web server, the service that hosts the site (currently GitHub Pages, by GitHub) may log technical data about each visit, such as the IP address, the browser and the page requested, to deliver it and keep it secure. GitHub handles those logs under its own policies.
 
@@ -880,7 +880,7 @@ support@tookieapps.com
 
 Dirección: https://tookieapps.com/privacidad.html#es
 
-Última actualización: 7 de diciembre de 2026
+Última actualización: 14 de diciembre de 2026
 
 Esta política explica qué datos maneja la aplicación Tookie (“la app”), para qué los usa y con quién se comparten. La app la desarrolla y opera Santino Castrataro (“nosotros”). También explica qué pasa cuando visitás este sitio web (sección 14). Si tenés dudas, escribinos a support@tookieapps.com.
 
@@ -1054,9 +1054,9 @@ La app no está dirigida a menores de 13 años y no recopilamos deliberadamente 
 
 Este sitio no usa cookies ni herramientas de analítica o de publicidad de otras empresas, y no carga nada de otros sitios, salvo dos imágenes: las insignias «Featured on Digivated» y «Find us on Launch Roulette» de la página de inicio, junto al botón de la App Store, que se piden a digivated.com y a launchroulette.io, por lo que esos sitios pueden ver tu visita (dirección IP y navegador) según sus propias políticas. Las fuentes, las demás imágenes y las animaciones de Nara se sirven desde el propio sitio. Lo que escribís en la calculadora de la página de inicio se calcula en tu navegador y no se envía a ningún lado.
 
-Para saber cuánta gente visita el sitio, cada visita manda un aviso a nuestro servidor (Supabase) con la página que abriste, su idioma, la zona horaria de tu navegador (por ejemplo, “America/Buenos_Aires”), si entraste desde un celular o una computadora y el sitio desde el que llegaste (solo su dirección, por ejemplo “linkedin.com”). No guardamos tu dirección IP ni nada que te identifique, y no se cruza con tu cuenta de la app. Para no contar dos veces la misma visita, tu navegador guarda una marca que se borra sola al cerrar la pestaña.
+Para saber cuánta gente visita el sitio, cada visita manda un aviso a nuestro servidor (Supabase) con la página que abriste, su idioma, la zona horaria de tu navegador (por ejemplo, “America/Buenos_Aires”), si entraste desde un celular o una computadora y el sitio desde el que llegaste (solo su dirección, por ejemplo “linkedin.com”). No guardamos tu dirección IP ni nada que te identifique, y no se cruza con tu cuenta de la app. Para no contar dos veces la misma visita, tu navegador guarda una marca que se borra sola al cerrar la pestaña. Si tocás el botón de la App Store, se manda un aviso igual, que además dice en qué parte de la página estaba el botón; no sabemos si después bajás la app.
 
-Mientras Tookie no esté en el App Store, la página de inicio tiene un campo para dejar tu correo y que te avisemos cuando salga. Si lo usás, guardamos en nuestro servidor (Supabase) tu correo, el idioma de la página y el sitio desde el que llegaste (solo su dirección). Lo usamos solo para mandarte ese aviso: no lo compartimos con nadie, no te mandamos publicidad y, una vez que te avisamos, lo borramos. Si querés que lo borremos antes, escribinos a support@tookieapps.com. Tu navegador guarda una marca para recordar que ya te anotaste.
+Antes de que Tookie saliera en el App Store, la página de inicio tenía un campo para dejar tu correo y que te avisáramos cuando saliera. Si lo usaste, guardamos en nuestro servidor (Supabase) tu correo, el idioma de la página y el sitio desde el que llegaste (solo su dirección). Lo usamos solo para mandarte ese aviso: no lo compartimos con nadie, no te mandamos publicidad y, una vez que te avisamos, lo borramos. Si querés que lo borremos antes, escribinos a support@tookieapps.com. Tu navegador guarda una marca para recordar que ya te anotaste.
 
 Como cualquier servidor web, el servicio que aloja el sitio (hoy, GitHub Pages, de GitHub) puede registrar datos técnicos de cada visita, como la dirección IP, el navegador y la página pedida, para entregarla y protegerla. Esos registros los maneja GitHub según sus propias políticas.
 
@@ -1500,7 +1500,7 @@ Tookie is an iPhone app to track expenses and income, set budgets, save for goal
 
 #### Is Tookie out yet?
 
-Look at the end of this page. If you see the App Store button, Tookie is out and you can get it there. If you see a field for your email, it is coming soon to the App Store for iPhone: leave your address and you get one message the day it is out, and nothing else.
+Yes. Tookie has been on the App Store for iPhone since December 14, 2026. Download it for free with the button at the end of this page; Tookie+ has a 3-day free trial for new subscribers.
 
 #### Who makes Tookie?
 
@@ -2369,8 +2369,8 @@ Profile → Delete account erases your account and your data. It is permanent. O
 
 - No cookies, and no third-party analytics or ads.
 - Two external images. The only things loaded from other sites are the two launch badges, from Digivated and Launch Roulette. Those sites can see that the page was visited.
-- Each visit sends an anonymous notice to Tookie’s server: the page, the language, the time zone, whether it was a phone or a computer and the referring site. No IP address is stored.
-- The waitlist stores your email, the page language and the referring site. The email is used only to tell you when Tookie is out, and it is not shared.
+- Each visit sends an anonymous notice to Tookie’s server: the page, the language, the time zone, whether it was a phone or a computer and the referring site. Tapping the App Store button sends the same kind of notice. No IP address is stored.
+- The launch waitlist stored your email, the page language and the referring site. The email is used only to tell you Tookie is out, it is not shared, and it is deleted afterwards.
 - The calculators run in your browser and send nothing.
 
 Questions this page does not answer are answered in the privacy policy. Who is behind the app is on the About page.
@@ -5330,7 +5330,7 @@ Tookie es una app para iPhone para llevar gastos e ingresos, armar presupuestos,
 
 #### ¿Tookie ya salió?
 
-Mirá el final de esta página. Si ves el botón del App Store, Tookie ya salió y la conseguís ahí. Si ves un campo para tu correo, va a estar muy pronto en el App Store, para iPhone: dejá tu dirección y te llega un solo mensaje el día que salga, y nada más.
+Sí. Tookie está en el App Store para iPhone desde el 14 de diciembre de 2026. Bajala gratis con el botón del final de esta página; Tookie+ tiene 3 días de prueba gratis para quienes se suscriben por primera vez.
 
 #### ¿Quién hace Tookie?
 
@@ -6199,8 +6199,8 @@ Perfil → Eliminar cuenta borra tu cuenta y tus datos. Es definitivo. Algo para
 
 - Sin cookies, y sin herramientas de medición ni publicidad de terceros.
 - Dos imágenes externas. Lo único que se carga desde otros sitios son las dos insignias de lanzamiento, de Digivated y de Launch Roulette. Esos sitios pueden ver que la página fue visitada.
-- Cada visita envía un aviso anónimo al servidor de Tookie: la página, el idioma, la zona horaria, si fue desde un teléfono o una computadora y el sitio desde el que llegaste. No se guarda la dirección IP.
-- La lista de espera guarda tu correo, el idioma de la página y el sitio desde el que llegaste. El correo se usa solo para avisarte cuando Tookie esté publicado, y no se comparte.
+- Cada visita envía un aviso anónimo al servidor de Tookie: la página, el idioma, la zona horaria, si fue desde un teléfono o una computadora y el sitio desde el que llegaste. Tocar el botón del App Store envía un aviso igual. No se guarda la dirección IP.
+- La lista de espera del lanzamiento guardó tu correo, el idioma de la página y el sitio desde el que llegaste. El correo se usa solo para avisarte que Tookie salió, no se comparte y después se borra.
 - Las calculadoras funcionan en tu navegador y no envían nada.
 
 Lo que esta página no contesta está en la política de privacidad. Quién está detrás de la app está en Acerca de Tookie.
