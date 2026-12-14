@@ -34,6 +34,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tookieapps.com/science/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://tookieapps.com/es/ciencia/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://tookieapps.com/science/"/>
+    <image:image><image:loc>https://tookieapps.com/assets/imagenes/capturas/en/RevisionSemanal.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://tookieapps.com/es/ciencia/</loc>
@@ -41,6 +42,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tookieapps.com/science/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://tookieapps.com/es/ciencia/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://tookieapps.com/science/"/>
+    <image:image><image:loc>https://tookieapps.com/assets/imagenes/capturas/es/RevisionSemanal.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://tookieapps.com/pricing/</loc>
@@ -48,6 +50,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tookieapps.com/pricing/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://tookieapps.com/es/precios/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://tookieapps.com/pricing/"/>
+    <image:image><image:loc>https://tookieapps.com/assets/imagenes/capturas/en/Plan.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://tookieapps.com/es/precios/</loc>
@@ -55,6 +58,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tookieapps.com/pricing/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://tookieapps.com/es/precios/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://tookieapps.com/pricing/"/>
+    <image:image><image:loc>https://tookieapps.com/assets/imagenes/capturas/es/Plan.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://tookieapps.com/about/</loc>
@@ -62,6 +66,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tookieapps.com/about/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://tookieapps.com/es/acerca/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://tookieapps.com/about/"/>
+    <image:image><image:loc>https://tookieapps.com/assets/imagenes/capturas/en/Resumen.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://tookieapps.com/es/acerca/</loc>
@@ -69,6 +74,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tookieapps.com/about/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://tookieapps.com/es/acerca/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://tookieapps.com/about/"/>
+    <image:image><image:loc>https://tookieapps.com/assets/imagenes/capturas/es/Resumen.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://tookieapps.com/faq/</loc>
@@ -76,6 +82,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tookieapps.com/faq/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://tookieapps.com/es/preguntas/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://tookieapps.com/faq/"/>
+    <image:image><image:loc>https://tookieapps.com/assets/imagenes/capturas/en/Resumen.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://tookieapps.com/es/preguntas/</loc>
@@ -83,20 +90,23 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tookieapps.com/faq/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://tookieapps.com/es/preguntas/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://tookieapps.com/faq/"/>
+    <image:image><image:loc>https://tookieapps.com/assets/imagenes/capturas/es/Resumen.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://tookieapps.com/features/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://tookieapps.com/features/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://tookieapps.com/es/funciones/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://tookieapps.com/features/"/>
+    <image:image><image:loc>https://tookieapps.com/assets/imagenes/capturas/en/Resumen.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://tookieapps.com/es/funciones/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://tookieapps.com/features/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://tookieapps.com/es/funciones/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://tookieapps.com/features/"/>
+    <image:image><image:loc>https://tookieapps.com/assets/imagenes/capturas/es/Resumen.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://tookieapps.com/features/shopping-block/</loc>
@@ -200,6 +210,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tookieapps.com/features/couples/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://tookieapps.com/es/funciones/en-pareja/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://tookieapps.com/features/couples/"/>
+    <image:image><image:loc>https://tookieapps.com/assets/imagenes/capturas/en/Metas.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://tookieapps.com/es/funciones/en-pareja/</loc>
@@ -207,6 +218,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tookieapps.com/features/couples/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://tookieapps.com/es/funciones/en-pareja/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://tookieapps.com/features/couples/"/>
+    <image:image><image:loc>https://tookieapps.com/assets/imagenes/capturas/es/Metas.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://tookieapps.com/features/net-worth/</loc>
@@ -230,6 +242,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tookieapps.com/features/privacy/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://tookieapps.com/es/funciones/privacidad/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://tookieapps.com/features/privacy/"/>
+    <image:image><image:loc>https://tookieapps.com/assets/imagenes/capturas/en/AgregarGasto.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://tookieapps.com/es/funciones/privacidad/</loc>
@@ -237,6 +250,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tookieapps.com/features/privacy/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://tookieapps.com/es/funciones/privacidad/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://tookieapps.com/features/privacy/"/>
+    <image:image><image:loc>https://tookieapps.com/assets/imagenes/capturas/es/AgregarGasto.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://tookieapps.com/tools/</loc>
@@ -244,6 +258,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tookieapps.com/tools/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://tookieapps.com/es/herramientas/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://tookieapps.com/tools/"/>
+    <image:image><image:loc>https://tookieapps.com/assets/imagenes/capturas/en/LoComproLleno.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://tookieapps.com/es/herramientas/</loc>
@@ -251,6 +266,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tookieapps.com/tools/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://tookieapps.com/es/herramientas/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://tookieapps.com/tools/"/>
+    <image:image><image:loc>https://tookieapps.com/assets/imagenes/capturas/es/LoComproLleno.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://tookieapps.com/tools/debt-payoff-calculator/</loc>
@@ -258,6 +274,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tookieapps.com/tools/debt-payoff-calculator/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://tookieapps.com/es/herramientas/calculadora-bola-de-nieve-avalancha/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://tookieapps.com/tools/debt-payoff-calculator/"/>
+    <image:image><image:loc>https://tookieapps.com/assets/imagenes/capturas/en/Patrimonio.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://tookieapps.com/es/herramientas/calculadora-bola-de-nieve-avalancha/</loc>
@@ -265,6 +282,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tookieapps.com/tools/debt-payoff-calculator/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://tookieapps.com/es/herramientas/calculadora-bola-de-nieve-avalancha/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://tookieapps.com/tools/debt-payoff-calculator/"/>
+    <image:image><image:loc>https://tookieapps.com/assets/imagenes/capturas/es/Patrimonio.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://tookieapps.com/tools/small-expenses-calculator/</loc>
@@ -272,6 +290,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tookieapps.com/tools/small-expenses-calculator/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://tookieapps.com/es/herramientas/calculadora-gastos-hormiga/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://tookieapps.com/tools/small-expenses-calculator/"/>
+    <image:image><image:loc>https://tookieapps.com/assets/imagenes/capturas/en/PresupuestosObjetivos.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://tookieapps.com/es/herramientas/calculadora-gastos-hormiga/</loc>
@@ -279,6 +298,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tookieapps.com/tools/small-expenses-calculator/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://tookieapps.com/es/herramientas/calculadora-gastos-hormiga/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://tookieapps.com/tools/small-expenses-calculator/"/>
+    <image:image><image:loc>https://tookieapps.com/assets/imagenes/capturas/es/PresupuestosObjetivos.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://tookieapps.com/tools/opportunity-cost-calculator/</loc>
@@ -286,6 +306,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tookieapps.com/tools/opportunity-cost-calculator/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://tookieapps.com/es/herramientas/calculadora-costo-de-oportunidad/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://tookieapps.com/tools/opportunity-cost-calculator/"/>
+    <image:image><image:loc>https://tookieapps.com/assets/imagenes/capturas/en/InteresCompuesto.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://tookieapps.com/es/herramientas/calculadora-costo-de-oportunidad/</loc>
@@ -293,6 +314,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tookieapps.com/tools/opportunity-cost-calculator/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://tookieapps.com/es/herramientas/calculadora-costo-de-oportunidad/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://tookieapps.com/tools/opportunity-cost-calculator/"/>
+    <image:image><image:loc>https://tookieapps.com/assets/imagenes/capturas/es/InteresCompuesto.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://tookieapps.com/tools/subscription-cost-calculator/</loc>
@@ -300,6 +322,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tookieapps.com/tools/subscription-cost-calculator/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://tookieapps.com/es/herramientas/calculadora-de-suscripciones/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://tookieapps.com/tools/subscription-cost-calculator/"/>
+    <image:image><image:loc>https://tookieapps.com/assets/imagenes/capturas/en/Movimientos.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://tookieapps.com/es/herramientas/calculadora-de-suscripciones/</loc>
@@ -307,6 +330,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tookieapps.com/tools/subscription-cost-calculator/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://tookieapps.com/es/herramientas/calculadora-de-suscripciones/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://tookieapps.com/tools/subscription-cost-calculator/"/>
+    <image:image><image:loc>https://tookieapps.com/assets/imagenes/capturas/es/Movimientos.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://tookieapps.com/tools/savings-goal-calculator/</loc>
@@ -346,6 +370,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tookieapps.com/guides/how-to-stop-impulse-buying/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://tookieapps.com/es/guias/como-dejar-de-comprar-por-impulso/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://tookieapps.com/guides/how-to-stop-impulse-buying/"/>
+    <image:image><image:loc>https://tookieapps.com/assets/imagenes/capturas/en/BloqueoComprasActivo.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://tookieapps.com/es/guias/como-dejar-de-comprar-por-impulso/</loc>
@@ -353,6 +378,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tookieapps.com/guides/how-to-stop-impulse-buying/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://tookieapps.com/es/guias/como-dejar-de-comprar-por-impulso/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://tookieapps.com/guides/how-to-stop-impulse-buying/"/>
+    <image:image><image:loc>https://tookieapps.com/assets/imagenes/capturas/es/BloqueoComprasActivo.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://tookieapps.com/guides/track-spending-without-linking-your-bank/</loc>
@@ -360,6 +386,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tookieapps.com/guides/track-spending-without-linking-your-bank/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://tookieapps.com/es/guias/controlar-gastos-sin-conectar-el-banco/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://tookieapps.com/guides/track-spending-without-linking-your-bank/"/>
+    <image:image><image:loc>https://tookieapps.com/assets/imagenes/capturas/en/AgregarGasto.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://tookieapps.com/es/guias/controlar-gastos-sin-conectar-el-banco/</loc>
@@ -367,6 +394,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tookieapps.com/guides/track-spending-without-linking-your-bank/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://tookieapps.com/es/guias/controlar-gastos-sin-conectar-el-banco/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://tookieapps.com/guides/track-spending-without-linking-your-bank/"/>
+    <image:image><image:loc>https://tookieapps.com/assets/imagenes/capturas/es/AgregarGasto.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://tookieapps.com/guides/hours-of-work-calculator/</loc>
@@ -374,6 +402,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tookieapps.com/guides/hours-of-work-calculator/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://tookieapps.com/es/guias/cuantas-horas-de-trabajo-cuesta/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://tookieapps.com/guides/hours-of-work-calculator/"/>
+    <image:image><image:loc>https://tookieapps.com/assets/imagenes/capturas/en/LoComproLleno.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://tookieapps.com/es/guias/cuantas-horas-de-trabajo-cuesta/</loc>
@@ -381,6 +410,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tookieapps.com/guides/hours-of-work-calculator/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://tookieapps.com/es/guias/cuantas-horas-de-trabajo-cuesta/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://tookieapps.com/guides/hours-of-work-calculator/"/>
+    <image:image><image:loc>https://tookieapps.com/assets/imagenes/capturas/es/LoComproLleno.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://tookieapps.com/guides/save-for-a-trip/</loc>
@@ -388,6 +418,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tookieapps.com/guides/save-for-a-trip/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://tookieapps.com/es/guias/ahorrar-para-un-viaje/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://tookieapps.com/guides/save-for-a-trip/"/>
+    <image:image><image:loc>https://tookieapps.com/assets/imagenes/capturas/en/Metas.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://tookieapps.com/es/guias/ahorrar-para-un-viaje/</loc>
@@ -395,6 +426,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tookieapps.com/guides/save-for-a-trip/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://tookieapps.com/es/guias/ahorrar-para-un-viaje/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://tookieapps.com/guides/save-for-a-trip/"/>
+    <image:image><image:loc>https://tookieapps.com/assets/imagenes/capturas/es/Metas.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://tookieapps.com/guides/budget-apps-compared/</loc>
@@ -402,6 +434,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tookieapps.com/guides/budget-apps-compared/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://tookieapps.com/es/guias/comparacion-apps-de-presupuesto/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://tookieapps.com/guides/budget-apps-compared/"/>
+    <image:image><image:loc>https://tookieapps.com/assets/imagenes/capturas/en/PresupuestosObjetivos.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://tookieapps.com/es/guias/comparacion-apps-de-presupuesto/</loc>
@@ -409,6 +442,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tookieapps.com/guides/budget-apps-compared/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://tookieapps.com/es/guias/comparacion-apps-de-presupuesto/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://tookieapps.com/guides/budget-apps-compared/"/>
+    <image:image><image:loc>https://tookieapps.com/assets/imagenes/capturas/es/PresupuestosObjetivos.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://tookieapps.com/guides/multi-currency-expense-tracker/</loc>
@@ -416,6 +450,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tookieapps.com/guides/multi-currency-expense-tracker/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://tookieapps.com/es/guias/gastos-en-varias-monedas/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://tookieapps.com/guides/multi-currency-expense-tracker/"/>
+    <image:image><image:loc>https://tookieapps.com/assets/imagenes/capturas/en/AgregarGasto.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://tookieapps.com/es/guias/gastos-en-varias-monedas/</loc>
@@ -423,6 +458,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tookieapps.com/guides/multi-currency-expense-tracker/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://tookieapps.com/es/guias/gastos-en-varias-monedas/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://tookieapps.com/guides/multi-currency-expense-tracker/"/>
+    <image:image><image:loc>https://tookieapps.com/assets/imagenes/capturas/es/AgregarGasto.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://tookieapps.com/guides/cute-budget-app-with-a-character/</loc>
@@ -430,6 +466,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tookieapps.com/guides/cute-budget-app-with-a-character/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://tookieapps.com/es/guias/app-de-ahorro-con-un-personaje/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://tookieapps.com/guides/cute-budget-app-with-a-character/"/>
+    <image:image><image:loc>https://tookieapps.com/assets/imagenes/capturas/en/AccesoriosNara.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://tookieapps.com/es/guias/app-de-ahorro-con-un-personaje/</loc>
@@ -437,6 +474,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tookieapps.com/guides/cute-budget-app-with-a-character/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://tookieapps.com/es/guias/app-de-ahorro-con-un-personaje/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://tookieapps.com/guides/cute-budget-app-with-a-character/"/>
+    <image:image><image:loc>https://tookieapps.com/assets/imagenes/capturas/es/AccesoriosNara.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://tookieapps.com/guides/ynab-alternatives/</loc>
@@ -444,6 +482,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tookieapps.com/guides/ynab-alternatives/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://tookieapps.com/es/guias/alternativas-a-ynab/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://tookieapps.com/guides/ynab-alternatives/"/>
+    <image:image><image:loc>https://tookieapps.com/assets/imagenes/capturas/en/PresupuestosObjetivos.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://tookieapps.com/es/guias/alternativas-a-ynab/</loc>
@@ -451,6 +490,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tookieapps.com/guides/ynab-alternatives/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://tookieapps.com/es/guias/alternativas-a-ynab/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://tookieapps.com/guides/ynab-alternatives/"/>
+    <image:image><image:loc>https://tookieapps.com/assets/imagenes/capturas/es/PresupuestosObjetivos.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://tookieapps.com/guides/rocket-money-alternatives-without-bank/</loc>
@@ -458,6 +498,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tookieapps.com/guides/rocket-money-alternatives-without-bank/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://tookieapps.com/es/guias/alternativas-a-rocket-money-sin-banco/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://tookieapps.com/guides/rocket-money-alternatives-without-bank/"/>
+    <image:image><image:loc>https://tookieapps.com/assets/imagenes/capturas/en/Movimientos.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://tookieapps.com/es/guias/alternativas-a-rocket-money-sin-banco/</loc>
@@ -465,6 +506,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tookieapps.com/guides/rocket-money-alternatives-without-bank/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://tookieapps.com/es/guias/alternativas-a-rocket-money-sin-banco/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://tookieapps.com/guides/rocket-money-alternatives-without-bank/"/>
+    <image:image><image:loc>https://tookieapps.com/assets/imagenes/capturas/es/Movimientos.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://tookieapps.com/guides/scan-receipts-with-your-phone/</loc>
@@ -472,6 +514,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tookieapps.com/guides/scan-receipts-with-your-phone/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://tookieapps.com/es/guias/escanear-tickets-con-el-celular/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://tookieapps.com/guides/scan-receipts-with-your-phone/"/>
+    <image:image><image:loc>https://tookieapps.com/assets/imagenes/capturas/en/ScanTicketResultado.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://tookieapps.com/es/guias/escanear-tickets-con-el-celular/</loc>
@@ -479,6 +522,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tookieapps.com/guides/scan-receipts-with-your-phone/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://tookieapps.com/es/guias/escanear-tickets-con-el-celular/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://tookieapps.com/guides/scan-receipts-with-your-phone/"/>
+    <image:image><image:loc>https://tookieapps.com/assets/imagenes/capturas/es/ScanTicketResultado.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://tookieapps.com/guides/how-to-stop-shopping-on-amazon-tiktok-shop-temu/</loc>
@@ -486,6 +530,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tookieapps.com/guides/how-to-stop-shopping-on-amazon-tiktok-shop-temu/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://tookieapps.com/es/guias/como-dejar-de-comprar-en-shein-temu-y-mercado-libre/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://tookieapps.com/guides/how-to-stop-shopping-on-amazon-tiktok-shop-temu/"/>
+    <image:image><image:loc>https://tookieapps.com/assets/imagenes/capturas/en/BloqueoComprasActivo.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://tookieapps.com/es/guias/como-dejar-de-comprar-en-shein-temu-y-mercado-libre/</loc>
@@ -493,6 +538,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tookieapps.com/guides/how-to-stop-shopping-on-amazon-tiktok-shop-temu/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://tookieapps.com/es/guias/como-dejar-de-comprar-en-shein-temu-y-mercado-libre/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://tookieapps.com/guides/how-to-stop-shopping-on-amazon-tiktok-shop-temu/"/>
+    <image:image><image:loc>https://tookieapps.com/assets/imagenes/capturas/es/BloqueoComprasActivo.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://tookieapps.com/guides/no-buy-challenge/</loc>
@@ -500,6 +546,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tookieapps.com/guides/no-buy-challenge/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://tookieapps.com/es/guias/reto-de-no-comprar/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://tookieapps.com/guides/no-buy-challenge/"/>
+    <image:image><image:loc>https://tookieapps.com/assets/imagenes/capturas/en/CierreMes.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://tookieapps.com/es/guias/reto-de-no-comprar/</loc>
@@ -507,6 +554,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tookieapps.com/guides/no-buy-challenge/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://tookieapps.com/es/guias/reto-de-no-comprar/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://tookieapps.com/guides/no-buy-challenge/"/>
+    <image:image><image:loc>https://tookieapps.com/assets/imagenes/capturas/es/CierreMes.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://tookieapps.com/guides/where-does-my-money-go/</loc>
@@ -526,17 +574,19 @@
   </url>
   <url>
     <loc>https://tookieapps.com/compare/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://tookieapps.com/compare/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://tookieapps.com/es/comparar/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://tookieapps.com/compare/"/>
+    <image:image><image:loc>https://tookieapps.com/assets/imagenes/capturas/en/BloqueoComprasActivo.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://tookieapps.com/es/comparar/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://tookieapps.com/compare/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://tookieapps.com/es/comparar/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://tookieapps.com/compare/"/>
+    <image:image><image:loc>https://tookieapps.com/assets/imagenes/capturas/es/BloqueoComprasActivo.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://tookieapps.com/compare/impulse-buying-apps/</loc>
@@ -544,6 +594,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tookieapps.com/compare/impulse-buying-apps/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://tookieapps.com/es/comparar/apps-para-compras-por-impulso/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://tookieapps.com/compare/impulse-buying-apps/"/>
+    <image:image><image:loc>https://tookieapps.com/assets/imagenes/capturas/en/BloqueoComprasActivo.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://tookieapps.com/es/comparar/apps-para-compras-por-impulso/</loc>
@@ -551,6 +602,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tookieapps.com/compare/impulse-buying-apps/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://tookieapps.com/es/comparar/apps-para-compras-por-impulso/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://tookieapps.com/compare/impulse-buying-apps/"/>
+    <image:image><image:loc>https://tookieapps.com/assets/imagenes/capturas/es/BloqueoComprasActivo.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://tookieapps.com/compare/one-sec-alternatives/</loc>
@@ -558,6 +610,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tookieapps.com/compare/one-sec-alternatives/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://tookieapps.com/es/comparar/alternativas-a-one-sec/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://tookieapps.com/compare/one-sec-alternatives/"/>
+    <image:image><image:loc>https://tookieapps.com/assets/imagenes/capturas/en/BloqueoComprasActivo.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://tookieapps.com/es/comparar/alternativas-a-one-sec/</loc>
@@ -565,6 +618,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tookieapps.com/compare/one-sec-alternatives/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://tookieapps.com/es/comparar/alternativas-a-one-sec/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://tookieapps.com/compare/one-sec-alternatives/"/>
+    <image:image><image:loc>https://tookieapps.com/assets/imagenes/capturas/es/BloqueoComprasActivo.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://tookieapps.com/compare/mint-alternatives/</loc>
@@ -572,6 +626,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tookieapps.com/compare/mint-alternatives/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://tookieapps.com/es/comparar/alternativas-a-mint/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://tookieapps.com/compare/mint-alternatives/"/>
+    <image:image><image:loc>https://tookieapps.com/assets/imagenes/capturas/en/Resumen.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://tookieapps.com/es/comparar/alternativas-a-mint/</loc>
@@ -579,6 +634,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tookieapps.com/compare/mint-alternatives/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://tookieapps.com/es/comparar/alternativas-a-mint/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://tookieapps.com/compare/mint-alternatives/"/>
+    <image:image><image:loc>https://tookieapps.com/assets/imagenes/capturas/es/Resumen.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://tookieapps.com/learn/</loc>
@@ -586,6 +642,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tookieapps.com/learn/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://tookieapps.com/es/aprender/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://tookieapps.com/learn/"/>
+    <image:image><image:loc>https://tookieapps.com/assets/imagenes/capturas/en/LoComproLleno.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://tookieapps.com/es/aprender/</loc>
@@ -593,6 +650,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tookieapps.com/learn/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://tookieapps.com/es/aprender/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://tookieapps.com/learn/"/>
+    <image:image><image:loc>https://tookieapps.com/assets/imagenes/capturas/es/LoComproLleno.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://tookieapps.com/learn/pain-of-paying/</loc>
@@ -600,6 +658,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tookieapps.com/learn/pain-of-paying/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://tookieapps.com/es/aprender/dolor-de-pagar/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://tookieapps.com/learn/pain-of-paying/"/>
+    <image:image><image:loc>https://tookieapps.com/assets/imagenes/capturas/en/AgregarGasto.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://tookieapps.com/es/aprender/dolor-de-pagar/</loc>
@@ -607,6 +666,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tookieapps.com/learn/pain-of-paying/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://tookieapps.com/es/aprender/dolor-de-pagar/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://tookieapps.com/learn/pain-of-paying/"/>
+    <image:image><image:loc>https://tookieapps.com/assets/imagenes/capturas/es/AgregarGasto.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://tookieapps.com/learn/mental-accounting/</loc>
@@ -662,6 +722,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tookieapps.com/learn/30-day-rule/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://tookieapps.com/es/aprender/regla-de-los-30-dias/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://tookieapps.com/learn/30-day-rule/"/>
+    <image:image><image:loc>https://tookieapps.com/assets/imagenes/capturas/en/LoComproLleno.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://tookieapps.com/es/aprender/regla-de-los-30-dias/</loc>
@@ -669,17 +730,114 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tookieapps.com/learn/30-day-rule/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://tookieapps.com/es/aprender/regla-de-los-30-dias/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://tookieapps.com/learn/30-day-rule/"/>
+    <image:image><image:loc>https://tookieapps.com/assets/imagenes/capturas/es/LoComproLleno.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://tookieapps.com/features/money-manager/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tookieapps.com/features/money-manager/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tookieapps.com/es/funciones/administrador-de-dinero/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tookieapps.com/features/money-manager/"/>
+    <image:image><image:loc>https://tookieapps.com/assets/imagenes/capturas/en/Resumen.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://tookieapps.com/es/funciones/administrador-de-dinero/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tookieapps.com/features/money-manager/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tookieapps.com/es/funciones/administrador-de-dinero/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tookieapps.com/features/money-manager/"/>
+    <image:image><image:loc>https://tookieapps.com/assets/imagenes/capturas/es/Resumen.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://tookieapps.com/features/installment-tracker/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tookieapps.com/features/installment-tracker/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tookieapps.com/es/funciones/compras-en-cuotas/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tookieapps.com/features/installment-tracker/"/>
+    <image:image><image:loc>https://tookieapps.com/assets/imagenes/capturas/en/Movimientos.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://tookieapps.com/es/funciones/compras-en-cuotas/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tookieapps.com/features/installment-tracker/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tookieapps.com/es/funciones/compras-en-cuotas/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tookieapps.com/features/installment-tracker/"/>
+    <image:image><image:loc>https://tookieapps.com/assets/imagenes/capturas/es/Movimientos.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://tookieapps.com/features/fixed-costs/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tookieapps.com/features/fixed-costs/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tookieapps.com/es/funciones/gastos-fijos/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tookieapps.com/features/fixed-costs/"/>
+    <image:image><image:loc>https://tookieapps.com/assets/imagenes/capturas/en/Movimientos.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://tookieapps.com/es/funciones/gastos-fijos/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tookieapps.com/features/fixed-costs/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tookieapps.com/es/funciones/gastos-fijos/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tookieapps.com/features/fixed-costs/"/>
+    <image:image><image:loc>https://tookieapps.com/assets/imagenes/capturas/es/Movimientos.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://tookieapps.com/guides/budget-app-argentina/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tookieapps.com/guides/budget-app-argentina/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tookieapps.com/es/guias/app-para-controlar-gastos-en-argentina/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tookieapps.com/guides/budget-app-argentina/"/>
+    <image:image><image:loc>https://tookieapps.com/assets/imagenes/capturas/en/AgregarGasto.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://tookieapps.com/es/guias/app-para-controlar-gastos-en-argentina/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tookieapps.com/guides/budget-app-argentina/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tookieapps.com/es/guias/app-para-controlar-gastos-en-argentina/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tookieapps.com/guides/budget-app-argentina/"/>
+    <image:image><image:loc>https://tookieapps.com/assets/imagenes/capturas/es/AgregarGasto.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://tookieapps.com/guides/personal-finance-apps/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tookieapps.com/guides/personal-finance-apps/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tookieapps.com/es/guias/mejores-apps-de-finanzas-personales/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tookieapps.com/guides/personal-finance-apps/"/>
+    <image:image><image:loc>https://tookieapps.com/assets/imagenes/capturas/en/Resumen.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://tookieapps.com/es/guias/mejores-apps-de-finanzas-personales/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tookieapps.com/guides/personal-finance-apps/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tookieapps.com/es/guias/mejores-apps-de-finanzas-personales/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tookieapps.com/guides/personal-finance-apps/"/>
+    <image:image><image:loc>https://tookieapps.com/assets/imagenes/capturas/es/Resumen.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://tookieapps.com/compare/money-manager-apps/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tookieapps.com/compare/money-manager-apps/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tookieapps.com/es/comparar/apps-para-anotar-gastos/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tookieapps.com/compare/money-manager-apps/"/>
+    <image:image><image:loc>https://tookieapps.com/assets/imagenes/capturas/en/Movimientos.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://tookieapps.com/es/comparar/apps-para-anotar-gastos/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tookieapps.com/compare/money-manager-apps/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tookieapps.com/es/comparar/apps-para-anotar-gastos/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tookieapps.com/compare/money-manager-apps/"/>
+    <image:image><image:loc>https://tookieapps.com/assets/imagenes/capturas/es/Movimientos.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://tookieapps.com/guides/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://tookieapps.com/guides/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://tookieapps.com/es/guias/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://tookieapps.com/guides/"/>
   </url>
   <url>
     <loc>https://tookieapps.com/es/guias/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://tookieapps.com/guides/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://tookieapps.com/es/guias/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://tookieapps.com/guides/"/>

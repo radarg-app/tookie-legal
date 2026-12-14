@@ -21,13 +21,15 @@ Free to start · 3-day Tookie+ free trial for new subscribers
 
 ## Tookie at a glance
 
-Tookie is a personal finance app for iPhone that helps you track your spending and save money. On the free plan you log all your expenses and income, by hand or with a photo of the receipt, which AI reads for you, and you also get budgets, “Should I buy it?” (how many hours of work a purchase costs you), your net worth, your first savings goal and Shopping block for 1 app. With Tookie+, the paid plan, you add unlimited scans, a budget for every category, unlimited fixed costs and goals, unlimited Shopping block and iPhone widgets. Many of its features are inspired by published behavioral science studies, and Nara, the app’s helper, keeps you company along the way.
+Tookie is a money manager app for iPhone that also helps you spend less. You keep track of income and expenses with their payment method, installment purchases, fixed costs and your paycheck, budgets, savings goals and your net worth with debts, in 38 currencies, without linking your bank: by hand or with a photo of the receipt, which AI reads for you. Before you buy, “Should I buy it?” shows how many hours of work a purchase costs. The free plan includes unlimited expenses and income, installments, budgets, your net worth, your first savings goal and Shopping block for 1 app. With Tookie+, the paid plan, you add unlimited scans, a budget for every category, unlimited fixed costs and goals, unlimited Shopping block and iPhone widgets. Many of its features are inspired by published behavioral science studies, and Nara, the app’s helper, keeps you company along the way.
 
-- What it is: A personal finance app to track your expenses and income, set budgets, save for your goals and see your net worth.
+- What it is: A money manager app for iPhone: income and expenses, payment methods, installments, fixed costs, budgets, savings goals and net worth, plus tools to think before you buy.
 - Who it’s for: People who want to know where their money goes, buy less on impulse and save for something specific, without spreadsheets.
 - Platforms: iPhone (iOS).
 - Price: Free to start. Tookie+ costs US$39.99 a year or US$5.99 a month, with a 3-day free trial for new subscribers.
 - How expenses get in: By hand, in seconds, or with a photo of the receipt that AI reads. It doesn’t connect to your bank.
+- What you can track: Expenses and income with their payment method (cash, cards, bank account, virtual wallet, crypto or your own), installment purchases split by month, fixed costs and your paycheck that log themselves, budgets, savings goals, and net worth with debts.
+- What it doesn’t do: It doesn’t import bank transactions, it has no computer or browser version, and it runs only on iPhone.
 - Languages: 16, including English, Spanish, Portuguese, French, German, Italian, Chinese, Japanese and Korean.
 - Currencies: 38. Each expense keeps its currency, and totals are converted to your main currency.
 - Privacy: It doesn’t sell your data, show ads or track you across other apps. A receipt photo is only used to read it and isn’t stored by Tookie.
@@ -154,9 +156,13 @@ It’s a feature that puts the shopping apps you choose on pause: 1 on the free 
 
 Nara is Tookie’s helper. She keeps you company throughout the app, her face changes with how your month is going, she celebrates your achievements and she walks you through it in the Tookie tour. On any plan, your first expense earns her a hoodie and each achievement another accessory, worn one at a time. With Tookie+ you mix them, one per spot, and get 16 more ready to wear.
 
+### Can I use Tookie to manage all my money?
+
+Yes. Tookie keeps your whole month in one place: income and expenses with their payment method, installment purchases split by month, fixed costs and your paycheck, budgets, savings goals and your net worth with debts, in 38 currencies. What it doesn’t do is import transactions from your bank: you log each one in a few seconds or with a photo of the receipt.
+
 ### How is Tookie different from other expense trackers?
 
-Tookie is designed to help you spend less, not just to keep records. Before you buy, it shows how many hours of work something costs and lets you put the stores that tempt you on pause; many of its features are inspired by behavioral science studies; it doesn’t connect to your bank, so you decide what goes in; and it doesn’t scold you: your streak gets a rest day and Nara keeps you company.
+Tookie does what a money manager does, and adds help before you buy. You keep track of income, expenses, installments, fixed costs, budgets, goals and net worth, in 38 currencies. Before a purchase, it shows how many hours of work it costs and lets you put the stores that tempt you on pause; many of its features are inspired by behavioral science studies; it doesn’t connect to your bank, so you decide what goes in; and it doesn’t scold you: your streak gets a rest day and Nara keeps you company.
 
 ## Want me to tell you the day Tookie is out?
 
@@ -242,6 +248,7 @@ An estimate for information only, assuming a 10% annual return. It isn’t finan
 - iPhone widgets (Tookie+): Your month, Budgets, Before you buy and Add on your Home Screen, plus Lock Screen widgets for your balance, budgets and goals.
 - 16 languages: English, Spanish, Portuguese, French, German, Italian, Chinese, Japanese, Korean and more.
 - 38 currencies: Each expense in its own currency; totals in your main currency at today’s exchange rate.
+- Payment methods: Mark each expense as cash, card or crypto, and each income as cash, bank account or virtual wallet, or add your own. See how much went through each one this month.
 - Hide balances: Tap the eye and every amount is covered, for when you’re in public.
 - Fixed costs and installments (Free and Tookie+): Rent or a subscription logs itself every month (3 on the free plan, unlimited with Tookie+), and an installment purchase adds one installment a month until it’s paid off.
 - Compound interest and exchange rates: See how your money grows over the years and convert an amount to another currency.
@@ -272,13 +279,15 @@ Gratis para empezar · 3 días de prueba gratis de Tookie+ para quienes se suscr
 
 ## Tookie en pocas palabras
 
-Tookie es una app de finanzas personales para iPhone que te ayuda a controlar tus gastos y a ahorrar. Con el plan gratis cargás todos tus gastos e ingresos, a mano o con una foto del ticket, que lee una IA, y además tenés presupuestos, «¿Lo compro?» (cuántas horas de trabajo te cuesta una compra), tu patrimonio, tu primera meta de ahorro y el Bloqueo de compras para 1 app. Con Tookie+, el plan pago, sumás escaneos sin límite, un tope para cada categoría, gastos fijos y metas sin límite, el Bloqueo de compras sin límite y widgets en el iPhone. Muchas de sus funciones se inspiran en estudios publicados de ciencias del comportamiento y te acompaña Nara, la ayudante de la app.
+Tookie es una app para administrar tu dinero en iPhone que además te ayuda a gastar menos. Llevás tus ingresos y gastos con su medio de pago, las compras en cuotas, los gastos fijos y tu sueldo, presupuestos, metas de ahorro y tu patrimonio con las deudas, en 38 monedas, sin conectar tu banco: a mano o con una foto del ticket, que lee una IA. Antes de comprar, «¿Lo compro?» te muestra cuántas horas de trabajo te cuesta una compra. El plan gratis incluye gastos e ingresos sin límite, cuotas, presupuestos, tu patrimonio, tu primera meta de ahorro y el Bloqueo de compras para 1 app. Con Tookie+, el plan pago, sumás escaneos sin límite, un tope para cada categoría, gastos fijos y metas sin límite, el Bloqueo de compras sin límite y widgets en el iPhone. Muchas de sus funciones se inspiran en estudios publicados de ciencias del comportamiento y te acompaña Nara, la ayudante de la app.
 
-- Qué es: Una app de finanzas personales para llevar tus gastos e ingresos, armar presupuestos, ahorrar para tus metas y ver tu patrimonio.
+- Qué es: Una app para administrar tu dinero en iPhone: ingresos y gastos, medios de pago, cuotas, gastos fijos, presupuestos, metas de ahorro y patrimonio, más herramientas para pensar antes de comprar.
 - Para quién: Para quien quiere saber a dónde va su dinero, comprar menos por impulso y ahorrar para algo concreto, sin planillas.
 - Plataformas: iPhone (iOS).
 - Precio: Gratis para empezar. Tookie+ cuesta US$ 39,99 por año o US$ 5,99 por mes, con 3 días de prueba gratis para quien se suscribe por primera vez.
 - Cómo se cargan los gastos: A mano, en segundos, o con una foto del ticket que lee una IA. No se conecta a tu banco.
+- Qué podés llevar: Gastos e ingresos con su medio de pago (efectivo, tarjetas, cuenta bancaria, billetera virtual, cripto o los tuyos), compras en cuotas repartidas por mes, gastos fijos y tu sueldo que se cargan solos, presupuestos, metas de ahorro y patrimonio con las deudas.
+- Qué no hace: No importa movimientos del banco, no tiene versión para computadora ni para el navegador y funciona solo en iPhone.
 - Idiomas: 16, entre ellos español, inglés, portugués, francés, alemán, italiano, chino, japonés y coreano.
 - Monedas: 38. Cada gasto queda en su moneda y los totales se pasan a tu moneda principal.
 - Privacidad: No vende tus datos, no muestra publicidad y no te rastrea en otras apps. La foto de un ticket se usa solo para leerlo y Tookie no la guarda.
@@ -405,9 +414,13 @@ Es una función que pone en pausa las apps de compras que elegís: 1 en el plan 
 
 Nara es la ayudante de Tookie. Te acompaña en toda la app, cambia de cara según cómo viene tu mes, festeja tus logros y te muestra cómo se usa en el Paseo por Tookie. Con cualquier plan, con tu primer gasto gana un buzo y con cada logro otro accesorio, que usa de a uno. Con Tookie+ los combinás, uno por zona, y sumás 16 más que se usan de entrada.
 
+### ¿Puedo usar Tookie para administrar todo mi dinero?
+
+Sí. Tookie lleva todo tu mes en un solo lugar: ingresos y gastos con su medio de pago, compras en cuotas repartidas por mes, gastos fijos y tu sueldo, presupuestos, metas de ahorro y tu patrimonio con las deudas, en 38 monedas. Lo que no hace es importar movimientos de tu banco: cargás cada uno en unos segundos o con una foto del ticket.
+
 ### ¿En qué se diferencia Tookie de otras apps de gastos?
 
-Tookie está pensada para que gastes menos, no solo para anotar. Antes de comprar te muestra cuántas horas de trabajo te cuesta y te deja poner en pausa las tiendas que te tientan; muchas de sus funciones se inspiran en estudios de ciencia del comportamiento; no se conecta a tu banco, así que vos decidís qué cargar; y no te reta: la racha tiene un día de descanso y Nara te acompaña.
+Tookie hace lo que hace una app para administrar el dinero, y suma ayuda antes de comprar. Llevás ingresos, gastos, cuotas, gastos fijos, presupuestos, metas y patrimonio, en 38 monedas. Antes de una compra te muestra cuántas horas de trabajo te cuesta y te deja poner en pausa las tiendas que te tientan; muchas de sus funciones se inspiran en estudios de ciencia del comportamiento; no se conecta a tu banco, así que vos decidís qué cargar; y no te reta: la racha tiene un día de descanso y Nara te acompaña.
 
 ## ¿Te aviso el día que salga Tookie?
 
@@ -493,6 +506,7 @@ Es una estimación con un 10 % anual de rendimiento, con fines informativos: no 
 - Widgets en el iPhone (Tookie+): Tu mes, Presupuestos, Antes de comprar y Cargar en la pantalla de inicio, y en la bloqueada tu balance, tus presupuestos y tus metas.
 - 16 idiomas: Español, inglés, portugués, francés, alemán, italiano, chino, japonés, coreano y más.
 - 38 monedas: Cada gasto en su moneda; los totales, en tu moneda principal al tipo de cambio del día.
+- Medios de pago y cobro: Marcá cada gasto como efectivo, tarjeta o cripto, y cada ingreso como efectivo, cuenta bancaria o billetera virtual, o sumá los tuyos. Mirá cuánto pasó por cada uno este mes.
 - Ocultar saldos: Tocá el ojito y se tapan todos los montos, por si estás en público.
 - Gastos fijos y cuotas (Gratis y Tookie+): El alquiler o una suscripción se cargan solos cada mes (3 en el plan gratis, sin límite con Tookie+), y una compra en cuotas suma una cuota por mes hasta terminar.
 - Interés compuesto y tipo de cambio: Mirá cuánto crece tu dinero con los años y pasá un monto a otra moneda.
@@ -1470,9 +1484,13 @@ It’s a feature that puts the shopping apps you choose on pause: 1 on the free 
 
 Nara is Tookie’s helper. She keeps you company throughout the app, her face changes with how your month is going, she celebrates your achievements and she walks you through it in the Tookie tour. On any plan, your first expense earns her a hoodie and each achievement another accessory, worn one at a time. With Tookie+ you mix them, one per spot, and get 16 more ready to wear.
 
+#### Can I use Tookie to manage all my money?
+
+Yes. Tookie keeps your whole month in one place: income and expenses with their payment method, installment purchases split by month, fixed costs and your paycheck, budgets, savings goals and your net worth with debts, in 38 currencies. What it doesn’t do is import transactions from your bank: you log each one in a few seconds or with a photo of the receipt.
+
 #### How is Tookie different from other expense trackers?
 
-Tookie is designed to help you spend less, not just to keep records. Before you buy, it shows how many hours of work something costs and lets you put the stores that tempt you on pause; many of its features are inspired by behavioral science studies; it doesn’t connect to your bank, so you decide what goes in; and it doesn’t scold you: your streak gets a rest day and Nara keeps you company.
+Tookie does what a money manager does, and adds help before you buy. You keep track of income, expenses, installments, fixed costs, budgets, goals and net worth, in 38 currencies. Before a purchase, it shows how many hours of work it costs and lets you put the stores that tempt you on pause; many of its features are inspired by behavioral science studies; it doesn’t connect to your bank, so you decide what goes in; and it doesn’t scold you: your streak gets a rest day and Nara keeps you company.
 
 ### The basics
 
@@ -1594,7 +1612,7 @@ Write to support@tookieapps.com, or use the contact form inside the app, in Prof
 
 https://tookieapps.com/features/
 
-Tookie is an expense tracker for iPhone with tools for three moments: before you buy, when you log what you spent, and when you plan what to save. You add every transaction yourself, so it never connects to your bank. Most of it is free; each page below says exactly what the free plan includes and what Tookie+ adds.
+Tookie is a money manager and expense tracker for iPhone with tools for three moments: before you buy, when you log what you spent, and when you plan what to save. You add every transaction yourself, so it never connects to your bank. Most of it is free; each page below says exactly what the free plan includes and what Tookie+ adds.
 
 ### Before you buy
 
@@ -4383,6 +4401,506 @@ Then you decide whether this is one of the exceptions you set beforehand. If it 
 
 No. Essentials, repairs and anything with a real deadline are outside the rule. It is for wants, and mostly for unplanned ones.
 
+## A money manager for iPhone that also helps you spend less
+
+https://tookieapps.com/features/money-manager/
+
+Tookie is a money manager for iPhone. It keeps your expenses and income, installment purchases, fixed costs, budgets, savings goals and your net worth with your debts, in 38 currencies converted to your main one. It also adds tools for the moment before you buy. It never connects to your bank: you add each entry yourself, by hand or from a receipt photo.
+
+### Everything Tookie keeps track of
+
+A money manager has one job: to tell you what came in, what went out, what is still coming and what you own. This is what Tookie covers, and all of it works without linking a bank account.
+
+- Expenses and income. Unlimited on the free plan. Each entry has an amount, a category, a date and an optional note. The built-in categories can be renamed or hidden, and you can add your own. See how logging works.
+- Payment methods. Mark how you paid: cash, credit card, debit card, crypto, or a method you name yourself, such as your bank’s card or a digital wallet. Income has its own list, like a bank account or a wallet. The month shows how much went through each one.
+- Installment purchases. You enter the total once, and Tookie adds one installment a month until it is paid off. Read how installments work in Tookie.
+- Fixed costs, future bills and your paycheck. Rent and subscriptions log themselves, a bill you know is coming waits as expected, and your salary shows up on payday for you to confirm. More on fixed costs.
+- Budgets. A limit for the whole month and limits by category, with a warning when you get close. See budgets.
+- Savings goals. Name what you are saving for, set the amount and add to it, or let what is left of the month count. See savings goals.
+- Net worth, with your debts. What you have in savings, investments and property, minus what you owe, in one number. See net worth.
+- 38 currencies. Every entry keeps the currency you paid in, and totals are converted to your main currency at the day’s rate. See the guide to a multi-currency expense tracker.
+- Money as a couple. Shared goals and a shared budget with one other person, while each of you keeps your own spending to yourself. See Tookie for couples.
+
+### Where you see your money
+
+The Summary tab is the short version of your month: the balance, income against expenses, how much is left, your budgets, your goals, your fixed costs and this month’s installments. Swipe sideways on the top of the screen to change month. If you move to a month that has not started yet, the installments and fixed costs that will land there are already listed, so the next month does not catch you off guard.
+
+The Expenses tab is the full record: every transaction day by day, with a subtotal per day, search and filters. Swipe a row to edit it or delete it, and a delete can be undone. A chart of income and expenses shows how the last months compare, and you choose how many months to see.
+
+Two short check-ins close the loop. Once a week, the weekly review shows up to five purchases and asks if you would make each one again. From the 1st to the 7th of each month, the monthly wrap-up tells you how the month before went, one thing that went well and one thing to try. Both are free.
+
+Remembering what you’ve already paid shapes what you decide next. (Dilip Soman, 2001. Effects of Payment Mechanism on Spending Behavior: The Role of Rehearsal and Immediacy of Payments. Journal of Consumer Research. https://doi.org/10.1086/319621)
+
+### What a ledger can’t do: the moment before you buy
+
+Writing down what you spent tells you about the past. Tookie also has tools for the minute before a purchase, while the decision is still open:
+
+- Should I buy it? Type a price and Tookie shows how many hours of work it costs you, based on your pay, and what that money could grow to if you invested it. Then you choose: log it, skip it, or think it over until tomorrow. See Should I buy it?
+- Shopping block. Pick the shopping apps that tempt you, and opening one shows a pause with a single button, “I’ll wait”. Free for 1 app. See Shopping block.
+- Your running total. Right after you save an expense, Tookie shows what you have spent in that category this month, while the rest of the month can still change.
+
+Tookie gives you the tools and the decision stays yours. Nothing in the app stops a payment.
+
+### Tookie, a spreadsheet or a bank-linked app?
+
+Three ways to manage your money (Tookie’s column checked on December 14, 2026)
+ | Tookie | A spreadsheet | A bank-linked app
+How entries get in | You add them, by hand or from a receipt photo | You type them in | Imported from your accounts
+Installments split by month | Yes, from the total | If you build the formulas | Depends on the app
+Several currencies | 38, converted to your main one | If you look up the rates | Depends on the app
+Help before you buy | Hours of work and a pause for shopping apps | No | Depends on the app
+Bank login | Never | Never | Required
+Works on | iPhone | Any device | Depends on the app
+
+If you want every card payment to appear by itself, a bank-linked app is the honest pick, and budget apps compared lists the main ones. To see every kind side by side, read personal finance apps for iPhone.
+
+### What Tookie doesn’t do
+
+- It doesn’t connect to banks, cards or wallets. Nothing arrives by itself. If you forget to log a purchase, Tookie can’t know about it.
+- It doesn’t follow market prices. Your savings and investments in Net worth are amounts you enter and update when you want.
+- It doesn’t keep a statement for each account. Payment methods tell you how you paid, but Tookie follows what you spend and earn, not the balance of each bank account.
+- It only runs on iPhone. There is no version for other phones, tablets or computers.
+- It isn’t financial advice. The numbers and suggestions are there to help you look at your own money.
+
+### What’s free and what Tookie+ adds
+
+The free plan covers the everyday part, and logging has no cap: unlimited expenses and income, installments, future-dated entries, your expected paycheck, payment methods, 3 active fixed costs, a budget for the month and 3 by category, 1 savings goal, your net worth and 5 receipt scans a month.
+
+Tookie+ removes those limits and adds tools that look ahead, like an estimate of how your month will close at your current pace and a list of the expenses you pay every month, ready to turn into fixed costs. It costs US$39.99 a year or US$5.99 a month, with a 3-day free trial for new subscribers. Everything is on the pricing page.
+
+### Is Tookie a full money manager or only an app for impulse buying?
+
+Both. Tookie keeps your expenses and income, installments, fixed costs, budgets, savings goals and net worth, in 38 currencies. On top of that it has tools for before you buy, like the price in hours of work and a pause for shopping apps. You can use it only as a money manager and ignore the rest.
+
+### Can Tookie track installment purchases?
+
+Yes, on any plan. You enter the total and the number of installments, and Tookie adds one per month until the purchase is paid off. Each month’s budget carries only its own installment, and future months already show what is coming.
+
+### Can I use two currencies at once, like euros and dollars?
+
+Yes. Each expense or income keeps its currency, out of 38, and the month’s totals are converted to your main currency at the day’s rate. A savings goal can be in a different currency from your spending.
+
+### Can I track cash and cards separately?
+
+Yes. Each entry can carry a payment method, such as cash, credit card, debit card or crypto, or one you add yourself. The month shows how much you spent with each one. Tookie does not read your card or account balances.
+
+### Do I need to link my bank to manage my money in Tookie?
+
+No. You add each entry yourself, by hand in a few seconds or with a photo of the receipt that AI reads. If you want transactions imported automatically, a bank-linked app suits you more.
+
+### How much of the money manager is free?
+
+Tookie is free to start, and logging has no cap. Tookie+ removes the limits on fixed costs, category budgets, goals and scans, and costs US$39.99 a year or US$5.99 a month, with a 3-day free trial for new subscribers.
+
+## Track installment purchases without doing the math
+
+https://tookieapps.com/features/installment-tracker/
+
+In Tookie, an expense tracker for iPhone, you log a purchase in installments once: the total and how many payments. Tookie adds one installment each month, labeled like “Installment 3/12”, until it is paid off. Each month’s budget carries only its own part, and future months already show what is coming. It is free on any plan, with no cap.
+
+### Log an installment purchase in four steps
+
+1. Tap + and type the total: Enter the full price of the purchase, not the monthly payment. If the plan charges interest, enter the total you will end up paying.
+2. Open More options: Choose to pay it in installments and set how many.
+3. Pick a category and save: The category goes with every installment, so that category’s budget gets one payment a month instead of the whole price.
+4. Check the Summary: The installments block shows this month’s installments and how much you still owe on each purchase.
+
+Scanning the receipt works too: after the AI reads it, you can still mark the purchase as paid in installments before saving. See the receipt scanner.
+
+### What you see each month
+
+- A label on every installment. In the Expenses tab each one appears in its month as “Installment 3/12”, and searching for the purchase finds all of them.
+- This month’s installments. The Summary adds up every installment that falls in the month you are looking at and shows how much is left to pay on each purchase.
+- The months ahead. Move to a month that has not started and the installments that will land there are already listed, next to your fixed costs. It is worth a look before you take on a new one.
+- Budgets that make sense. With made-up numbers: a $600 phone in 12 installments counts as $50 in each month’s budget, not $600 in the month you bought it.
+
+### Payments that add up to the exact total
+
+Dividing a price rarely comes out even. Tookie splits the total in cents: every installment gets the same amount rounded down, and the last one takes what is left. $100 in 3 installments is $33.33, $33.33 and $33.34, so the installments always add up to exactly what you paid.
+
+### Change it or cancel it
+
+Tap any installment to open the whole purchase and edit it. If you return the item or pay off the rest early, cancel the purchase: the installments from past months stay where they are, and the ones still to come disappear from this month and the next. A cancel can be undone right away.
+
+### Why installments are easy to lose track of
+
+An installment plan splits one decision into many small payments that arrive far from the thing you bought. Researchers call the discomfort of handing over money the pain of paying, and paying later tends to soften it, so the purchase can feel cheaper than it is. Seeing every installment of the month together, and what is still left to pay, puts that cost back in view.
+
+A practical habit: before you add a new installment purchase, look at next month in Tookie. If the installments already there take a large share of your income, the new one will sit on top of them.
+
+### Buy now, pay later plans
+
+Tookie spreads installments one per month. Many buy now, pay later plans at online checkouts charge every two weeks instead, often in four payments. For those, monthly installments won’t match the dates: log each payment as an expense with a future date, and it waits as expected until you confirm it. Future-dated entries are explained on the page about fixed costs and expected payments.
+
+### Free on every plan
+
+Installment purchases have no cap and no paid tier: they are part of the free plan, like the rest of logging. See what is free and what Tookie+ adds, or the overview of Tookie as a money manager.
+
+### Is there an app to track installment payments on iPhone?
+
+Yes. In Tookie you log the purchase once, with the total and the number of installments, and it adds one installment per month until the purchase is paid off. Each one shows up in its month with a label like “Installment 3/12”.
+
+### Do I enter the monthly payment or the total?
+
+The total. Tookie divides it into equal installments in cents, and the last one takes the remainder, so they add up to exactly what you paid. If the plan charges interest, enter the total including interest.
+
+### Can I see how much I still owe?
+
+Yes. The installments block in the Summary shows this month’s installments and how much is left to pay on each purchase. Moving to a future month lists the installments that will land there.
+
+### What happens if I return the item or pay it off early?
+
+Cancel the installment purchase in Tookie. The installments already logged in past months stay, and the ones still to come disappear. You can undo it right away.
+
+### Does it work with buy now, pay later?
+
+If the plan charges once a month, yes. Plans that charge every two weeks don’t match monthly installments: log each payment as a future-dated expense instead.
+
+### Is it free?
+
+Yes. Installment purchases are free on every plan, with no cap.
+
+## Fixed costs that log themselves, and a paycheck you can see coming
+
+https://tookieapps.com/features/fixed-costs/
+
+In Tookie, an expense tracker for iPhone, a fixed cost like rent or a subscription is set up once and logs itself every month, or every few months, until you stop it. Bills you know are coming wait as expected until you confirm them, and your salary appears on payday as expected income. The free plan keeps 3 fixed costs active, and Tookie+ removes the limit.
+
+### Set up a fixed cost
+
+1. Log it like any expense: Tap +, type the amount and pick a category.
+2. Turn it into a recurring expense: In More options, choose to add it automatically, and pick how often: every month, every 2, 3, 4 or 6 months, or once a year. You can also start from the Fixed costs block in the Summary.
+3. Let it run: Tookie logs it for you each time. Edit the amount when it changes, or stop it when it no longer applies; past months stay as they were.
+
+### Your monthly commitment at a glance
+
+The Fixed costs block in the Summary lists what repeats and adds it up as your monthly commitment, so you know how much of your income is already spoken for before the month starts. Installment purchases in progress sit right next to it, with what is left to pay on each one.
+
+Look at a month that has not started yet and the fixed costs and installments that will land there are already listed. It is the quickest way to answer “can I afford this next month?” before you commit to something new.
+
+### Bills you know are coming
+
+Not everything repeats. A one-off bill with a known date, like an annual insurance payment, can be logged with a future date. It waits in Pending as expected, apart from what you already paid, until you tap the check to confirm it or the trash can if it didn’t happen.
+
+### Your paycheck, expected on payday
+
+In Profile → Salary you enter what you earn, by the hour or by the month, and your payday: the first day, the 5th, the 10th, the 15th, the last day of the month or another day. Before each payday, Tookie notes your salary as expected income for you to confirm when it arrives. If you delete one, it isn’t created again for the same period.
+
+The same salary powers Should I buy it?, which turns a price into hours of work.
+
+### Expenses you pay every month without noticing
+
+With Tookie+, Tookie looks at your last months and points out things you pay every month that aren’t set up as fixed costs, like a subscription you keep logging by hand. You can turn each one into a fixed cost or tell Tookie it doesn’t repeat. On the free plan you see how many there are and how much they add up to.
+
+To add up your subscriptions by hand first, the subscription cost calculator does it in your browser, and nothing you type leaves the page.
+
+### Free, and what Tookie+ adds
+
+Fixed costs, future-dated entries and your expected paycheck all work on the free plan. You can have 3 fixed costs active at a time, and editing or stopping one you already have is always free. Tookie+ removes the limit and adds the list of expenses that repeat. It costs US$39.99 a year or US$5.99 a month, with a 3-day free trial for new subscribers. See the pricing page or the overview of Tookie as a money manager.
+
+### Can Tookie add my rent and subscriptions every month by itself?
+
+Yes. You set up a fixed cost once and Tookie logs it every month, or at the frequency you chose, until you stop it. It doesn’t read your bank or card: it repeats the expense you set up.
+
+### How many fixed costs can I have for free?
+
+3 active at a time on the free plan. Tookie+ removes the limit. Editing or stopping a fixed cost you already have is free on any plan.
+
+### Can I log a bill that hasn’t happened yet?
+
+Yes. Give the expense a future date and it waits in Pending as expected. When it happens, tap the check to confirm it, or the trash can if it didn’t.
+
+### How does the expected paycheck work?
+
+In Profile → Salary you enter your pay and your payday. Before each payday, Tookie adds your salary as expected income, and you confirm it when it arrives. If you delete one, Tookie doesn’t create it again for that period.
+
+### What’s the difference between a fixed cost and an installment purchase?
+
+A fixed cost repeats until you stop it, like rent. An installment purchase has an end: you enter the total and the number of installments, and it stops by itself when it is paid off.
+
+## How to track your spending in Argentina: pesos, dollars and installments
+
+https://tookieapps.com/guides/budget-app-argentina/
+
+In Argentina, an expense app has to handle three things: two currencies, card installments and prices that change fast. In Tookie, each expense keeps the currency you paid in, installments spread themselves month by month, and a savings goal can be in dollars while you spend in pesos. Everything goes in by hand or from a receipt photo, without linking a bank.
+
+### Pesos and dollars in the same app
+
+In Profile → Preferred currencies, pick both. The first one is your main currency, the one your totals use. If you are paid in pesos and save in dollars, putting the peso first is the usual choice.
+
+Each expense or income is logged in the currency it happened in: groceries in pesos, a subscription in dollars, a trip in reais. Nothing is converted when you save it. The month’s totals are converted to your main currency with a reference rate the app updates, so the month still adds up to one number.
+
+The reference rate comes from a public exchange-rate service. It is not the rate your bank gave you, nor the MEP or blue dollar. For monthly totals that is enough; if you need the exact rate of a purchase, write it in the expense’s note.
+
+### Card installments, purchase by purchase
+
+A card statement lumps the installments of all your purchases into one figure, and it is hard to tell how much of it is the fridge from eight months ago. In Tookie you log each purchase once, with the total and the number of installments, and the app adds one per month, labeled like “Installment 3/12”.
+
+For interest-free installments, the total is the price you paid. If they carry interest, enter the total you will end up paying. The Summary shows this month’s installments and how much is left on each purchase, and next month already lists the ones that will land there. The details are on the installment tracker page.
+
+### When prices change fast
+
+Tookie doesn’t adjust your numbers for inflation: a month in pesos is compared with another month in pesos. Three habits help you read your months anyway:
+
+- Look at shares, not just amounts. The Expenses tab shows the category you spent the most on and what share of the total it was. When prices go up, that share says more than the amount alone.
+- Revisit your budgets often. A limit that was enough in March can fall short in June. You can change it for this month only or from now on. See budgets.
+- Save toward a goal in dollars. A savings goal has its own currency: set it in dollars, add to it and see how much is left, even if your spending is in pesos. See savings goals.
+
+### Without linking your bank or Mercado Pago
+
+Tookie doesn’t connect to banks, cards or digital wallets, and never asks for their passwords. You add each expense yourself: by hand in a few seconds, or with a photo of the receipt that AI reads. A screenshot of an online purchase works too.
+
+To know which way the money went, each entry can carry a payment method: cash, credit card, debit card, crypto, or one you name yourself, such as your bank’s card or your digital wallet. The month shows how much you spent with each. The method behind all this is in how to track spending without linking your bank.
+
+### Get started in five steps
+
+1. Pick your currencies: Profile → Preferred currencies: the peso first and the dollar second, or the other way round if you think in dollars.
+2. Enter your salary: In Profile → Salary you enter what you earn and your payday. Tookie notes it as expected income for you to confirm when it arrives.
+3. Add your fixed costs: Rent, building fees, the gym and subscriptions log themselves every month. The free plan keeps 3 active.
+4. Log your installment purchases: Each purchase with its total and number of installments. If one is already halfway through, enter what is left to pay and the installments that remain.
+5. Set a limit for the month: A budget for the month and, if you want, up to 3 by category on the free plan.
+
+### What it doesn’t do
+
+- No bank or wallet sync. Nothing comes in by itself: if you don’t log it, Tookie doesn’t know.
+- No inflation adjustment. Amounts stay as you logged them.
+- Not your bank’s rate. Totals use a reference rate, not the one on your statement.
+- iPhone only. There is no version for other phones or computers.
+
+### Is there an expense app for pesos and dollars at the same time?
+
+Yes. In Tookie each expense keeps the currency you paid in, out of 38, and the month’s totals are converted to your main currency. You can log groceries in pesos and a subscription in dollars in the same app.
+
+### Which dollar rate does Tookie use?
+
+A reference rate from a public exchange-rate service, which the app updates. It isn’t the MEP dollar, the blue dollar or your card’s rate. If the exact rate of a purchase matters to you, write it in the expense’s note.
+
+### Can I log interest-free card installments?
+
+Yes, on any plan. You enter the total price and the number of installments, and Tookie adds one per month until it is paid off. If they carry interest, enter the total you will pay.
+
+### Does it connect to Mercado Pago or my bank?
+
+No. Tookie doesn’t connect to banks, cards or digital wallets. You log each expense by hand or with a photo of the receipt, and you can mark how you paid.
+
+### Does it adjust for inflation?
+
+No. Amounts stay as you logged them. To compare months, it helps to look at what share of your spending went to each category and to revisit your budgets often.
+
+### Is Tookie free to use in Argentina?
+
+Tookie is free to start, with unlimited expenses, income and installments. Tookie+ costs US$39.99 a year or US$5.99 a month, with a 3-day free trial for new subscribers.
+
+## Personal finance apps for iPhone: which one fits you (2026)
+
+https://tookieapps.com/guides/personal-finance-apps/
+
+It depends on the job. For quick manual logging, Monefy, Money Manager and Bluecoins are simple. For automatic bank import, Spendee and Wallet sync in paid plans, mostly in the US, UK and Europe. For couples there is Honeydue, and for splitting with friends, Splitwise. Tookie, for iPhone, tracks your whole month without your bank and helps you think before you buy.
+
+### First, what do you want the app to do?
+
+Lists of personal finance apps put very different tools side by side. An app for logging a coffee in two seconds, a dashboard that pulls in every bank account and an app for splitting rent with roommates solve different problems. Most people who give up on these apps picked one built for a job they do not have.
+
+Answer three questions before you download anything:
+
+- Bank or by hand? Do you want transactions to arrive on their own, or would you rather type each expense and never share your bank login?
+- Currencies and installments? Do you earn or spend in more than one currency, or pay for things in installments?
+- Whose money? Is it only yours, shared with a partner, or split with friends and roommates?
+
+### Quick manual logging: Monefy, Money Manager and Bluecoins
+
+These three work with what you type. None of them needs your bank login, so nothing shows up unless you add it.
+
+- Monefy. Its site promises to “record any purchase in two taps” and says no bank login is required. The core app is free, and Premium adds unlimited accounts, recurring transactions and advanced filters. It handles more than 150 currencies and can sync through Google Drive or Dropbox.
+- Money Manager (Realbyte). More detail, closer to bookkeeping: accounts, budgets and an explicit installment option that shows the number of months and the remaining balance. The free version shows ads and allows 10 accounts.
+- Bluecoins. Free with ads, with a one-time Premium purchase that its site says is never a subscription. It says it never logs into your bank, handles accounts in any currency and tracks unbilled card installments.
+
+### Automatic bank import: Spendee and Wallet
+
+If you want transactions to arrive on their own, you need an app that connects to your bank. Both of these do it in their paid plans, and both also work by hand.
+
+- Spendee. The free plan has one cash wallet and one budget. Bank connection is only in Premium, with more than 9,000 banks in 36 countries, among them the US, the UK, Canada, Europe and Australia. Its bank list includes no Latin American country. Paid plans add shared wallets.
+- Wallet by BudgetBakers. A free tier for manual tracking, full multi-currency support and Premium with bank sync. Its site says over 15,000 institutions; its App Store listing says 4,000. Premium also adds group sharing for couples and families.
+
+If you want a strict budgeting method on top of bank sync, YNAB is the usual name. We compare it with Monarch, Copilot and others in budget apps compared.
+
+### Money with other people: Honeydue and Splitwise
+
+- Honeydue. Built for couples: each person chooses how much to share with the other. It links bank accounts (its App Store listing says most US banks), is free with optional tips and shows amounts in one of four currencies: US, Canadian, British or euro.
+- Splitwise. Not a budget app: it keeps track of who owes whom in a group of friends, roommates or a trip. It works in more than 100 currencies. Free users can add up to 4 expenses a day, and Splitwise Pro removes the limit.
+
+### If you live in Latin America
+
+Bank sync rarely reaches the region. Spendee’s bank list does not include any Latin American country, and the apps that sync in the US usually cover only US banks. A manual app is often the practical choice, and two details matter more there: card installments and more than one currency.
+
+Mobills is built for Brazil, in Portuguese, with a yearly plan priced in reais. It handles installment purchases on credit cards and syncs with some Brazilian banks, but its help center says it cannot use more than one currency at the same time yet.
+
+Tookie does both by hand: card installments that land in their months and 38 currencies with one total for the month. The details for pesos and dollars are in how to track your spending in Argentina.
+
+### Where Tookie fits
+
+Tookie is a money manager for iPhone that never links your bank. It keeps track of the same things as the apps above: income and expenses with their payment method, installment purchases, fixed costs that log themselves, budgets, savings goals and your net worth with debts, in 38 currencies. Couples can share goals and a budget while each person’s purchases stay private.
+
+What it adds is help before the money leaves. “Should I buy it?” shows a price in hours of your work, the Shopping block puts a pause screen in front of the shopping apps you choose, and a weekly review asks if you would buy each purchase again.
+
+What it does not do: it does not import bank transactions, it has no computer or browser version, and it runs only on iPhone. It is not in the App Store yet.
+
+### Side by side
+
+Personal finance apps compared (official sites and the US App Store, checked on December 14, 2026)
+App | Links your bank | Several currencies | Installments | Free version
+Monefy | No. No bank login | Yes, 150+ | Not stated | Yes, the core app
+Money Manager | No connection stated | Yes | Yes, with the remaining balance | Yes, with ads and up to 10 accounts
+Spendee | Premium only, 9,000+ banks in 36 countries | Yes | Not stated | One cash wallet and one budget
+Wallet | Premium, 15,000+ institutions per its site | Yes | Not stated | Yes, for manual tracking
+Bluecoins | No. It never logs into your bank | Yes, any currency | Yes, unbilled card installments | Yes, with ads
+Honeydue | Yes, most US banks | Shows 4 currencies | Not stated | Yes, with optional tips
+Splitwise | Card import in Pro, US only | Yes, 100+ | Not stated | Up to 4 expenses a day
+Tookie | Never | Yes, 38 | Yes, each payment in its month | Yes, unlimited expenses and income
+
+“Not stated” means we did not find it on the app’s own site or App Store listing; it may still exist. We make Tookie. Features and prices change, so check each app’s page before you choose.
+
+### What the paid versions cost
+
+Paid options and where each app runs (US prices, checked on December 14, 2026)
+App | Paid option | Where it runs
+Monefy | Monefy Premium, listed at $59.99 in the App Store | iPhone and other phones
+Money Manager | Sync service: $2.49 a month or $19.99 a year. A separate app without ads: $5.99 | iPhone, iPad and other phones, with a computer view over Wi-Fi
+Spendee | Plus: $2.49 a month or $27.99 a year. Premium: $5.99 a month or $35.99 a year | iPhone, other phones and a browser
+Wallet | Premium, from $5.99. A lifetime option is listed at $29.99 | iPhone, other phones and a browser
+Bluecoins | One-time purchase of $15.99, never a subscription | iPhone and other phones. No computer version
+Honeydue | Free, with optional tips | iPhone and other phones
+Splitwise | Splitwise Pro, from $2.99 | iPhone, other phones and a browser
+Tookie | Tookie+: US$39.99 a year or US$5.99 a month | iPhone only, not in the App Store yet
+
+The App Store lists in-app purchases without always saying if they are monthly, yearly or one-time. Where the app’s own page did not say, we copied the price as listed.
+
+### Which one to choose
+
+- Choose Monefy if: you want the quickest possible logging and a free core app.
+- Choose Money Manager if: you like bookkeeping detail, with accounts and card installments.
+- Choose Spendee or Wallet if: your bank is in the US, the UK or Europe and you will pay for automatic import.
+- Choose Bluecoins if: you would rather pay once than subscribe.
+- Choose Honeydue if: you and your partner bank in the US and want to see shared bills together.
+- Choose Splitwise if: you split costs with roommates, friends or on trips.
+- Choose Tookie if: you use an iPhone, would rather not link your bank, and want a money manager that also helps you think twice before impulse buys.
+
+### What is the “best” personal finance app?
+
+There is no single answer. The right app is the one you keep opening. If you like typing expenses, pick a fast manual app. If you want everything imported, pick one that syncs and check that your bank is on its list. If your goal is to spend less, look for tools that help before you buy, not only reports after.
+
+### Which personal finance apps don’t need my bank?
+
+Monefy says no bank login is required, Bluecoins says it never logs into your bank, and Money Manager does not state a bank connection. Spendee and Wallet work by hand in their free versions. Tookie never connects to a bank: you log each expense in a few taps or with a photo of the receipt.
+
+### Which apps track installment purchases?
+
+Money Manager has an installment option with the remaining balance, Bluecoins tracks unbilled card installments and Mobills handles card installments in Brazil. In Tookie you enter the total once and each payment appears in its month, with the last one taking the leftover cents so the payments add up exactly.
+
+### Is there a free personal finance app?
+
+Most have a free version with limits: Monefy’s core app, Wallet’s manual tracking, Spendee’s single wallet and Money Manager with ads. Honeydue is free with optional tips, and Splitwise is free up to 4 expenses a day. Tookie is free to start, with unlimited expenses and income.
+
+### Which app works for couples?
+
+Honeydue is built for couples and links US banks. Wallet and Spendee have shared wallets in their paid plans. Splitwise splits costs inside any group. In Tookie, two people can share goals and a budget while each person’s purchases stay private.
+
+### Can I use Tookie now?
+
+Not yet. Tookie is not in the App Store at the time of writing. Leave your email on this page and we will send you the link the day it is out. It will be for iPhone only.
+
+## Money manager apps compared: Monefy, Money Manager, Bluecoins and Tookie
+
+https://tookieapps.com/compare/money-manager-apps/
+
+If you log expenses by hand, Monefy is the quickest to start, Money Manager has the most bookkeeping detail, including installments, and Bluecoins is a one-time purchase. Spendee and Wallet add bank import in paid plans. Tookie, for iPhone, covers income, expenses, installments, fixed costs, budgets, goals and net worth, and adds tools that work before you buy.
+
+### What matters in an app you fill in yourself
+
+A money manager you fill in by hand lives or dies on the daily habit. Before features, look at these:
+
+- How fast an entry is. If logging a coffee takes longer than buying it, you will stop.
+- Where the money came from. Accounts, cards or payment methods, so the month matches your statements.
+- What repeats. Rent, subscriptions and installments should appear on their own instead of being typed again.
+- Currencies. If you earn or spend in more than one, each amount should keep its own currency.
+- What you see afterwards. A total for the month, where it went and how it compares with the month before.
+
+### Head to head
+
+Apps for logging expenses by hand (official sites and the US App Store, checked on December 14, 2026)
+App | Bank connection | Repeats and installments | Currencies | Price model
+Monefy | None. No bank login | Recurring transactions in Premium. Installments not stated | 150+ | Free core app and a Premium upgrade
+Money Manager | None stated | Repeat schedules and installments with the remaining balance | Several | Free with ads, a sync subscription and a separate app without ads
+Bluecoins | Never logs into your bank | Unbilled card installments | Any currency | Free with ads and a one-time Premium
+Spendee | Premium only, 9,000+ banks in 36 countries | Not stated | Several | Free plan, then Plus or Premium
+Wallet | Premium, 15,000+ institutions per its site | Not stated | Full multi-currency, per its site | Free manual tier, then Premium
+Tookie | Never | Fixed costs that log themselves, installments in their months | 38, with one total in your main currency | Free to start, Tookie+ optional
+
+“Not stated” means we did not find it on the app’s own pages; it may still exist. We make Tookie. Prices for each app are in our guide to personal finance apps.
+
+### Monefy and Tookie
+
+Monefy is built around speed: its site promises to record any purchase in two taps, and the core app is free. Premium adds unlimited accounts, recurring transactions and advanced filters. It handles more than 150 currencies, more than Tookie, and can sync through Google Drive or Dropbox or with a partner. It is on iPhone and other phones.
+
+Tookie is also quick: you type the amount on its own keypad and pick a category, or take a photo of the receipt and check what the AI read. The difference is what happens around the entry. Each installment lands in its month, fixed costs log themselves, budgets give you a heads-up as you get close, and right after saving you see your running total for that category this month.
+
+### Money Manager and Tookie
+
+Money Manager by Realbyte is the most detailed of the group, closer to bookkeeping. You keep accounts, move money between them and set up an installment with the number of months, and the app shows what is left to pay. The free version has ads and up to 10 accounts. It runs on iPhone, iPad and other phones, and has a computer view that works over Wi-Fi with the phone as the server.
+
+Tookie keeps the month simpler. Instead of accounts, each entry has a payment method: cash, credit or debit card or crypto for expenses, and cash, bank account, virtual wallet or crypto for income, plus any method you add. You see how much went through each one in your month. There is no computer version.
+
+### Bluecoins, Spendee and Wallet
+
+Bluecoins is for people who do not want a subscription: Premium is a one-time purchase. It never logs into your bank, works in any currency and tracks unbilled card installments. Its site says there is no web or desktop version.
+
+Spendee and Wallet both start free and by hand, and both add bank import in Premium. Spendee lists more than 9,000 banks in 36 countries, none of them in Latin America. Wallet lists over 15,000 institutions on its site. Both have shared wallets for couples or families in their paid plans and a browser version.
+
+### What Tookie adds that these apps don’t focus on
+
+All of these apps tell you where the money went. Tookie also works on the moment before it goes:
+
+Remembering what you’ve already paid shapes what you decide next. (Dilip Soman, 2001. Effects of Payment Mechanism on Spending Behavior: The Role of Rehearsal and Immediacy of Payments. Journal of Consumer Research. https://doi.org/10.1086/319621)
+
+- Should I buy it? Type a price and see it in hours of your work, with three answers: I won’t buy it, Yes, log it, or I’ll think about it tomorrow.
+- Shopping block. A pause screen in front of the shopping apps you choose, with one button: I choose to wait. The free plan includes 1 app.
+- Weekly review. Up to five purchases from your week, one at a time, with the question of whether you would make each one again.
+
+### What Tookie does not do
+
+- It does not import bank transactions or files. You start fresh and add each expense yourself.
+- It runs only on iPhone: there is no computer, browser or tablet version.
+- It handles 38 currencies, fewer than Monefy’s 150+.
+- It is not in the App Store yet.
+
+### Which one to choose
+
+- Choose Monefy if: speed is everything and you want a free core app with lots of currencies.
+- Choose Money Manager if: you want accounts, transfers and installments in bookkeeping detail, and a view on your computer.
+- Choose Bluecoins if: you would rather pay once than subscribe.
+- Choose Spendee or Wallet if: you may want bank import later and your bank is on their lists.
+- Choose Tookie if: you use an iPhone, want your whole month in one place without your bank, and want help deciding before you buy.
+
+### Is Tookie like Monefy?
+
+Both are quick apps you fill in by hand and neither asks for your bank login. Monefy handles more currencies and runs on other phones too. Tookie adds installments in their months, fixed costs that log themselves, budgets with a heads-up and tools for the moment before you buy. Tookie is for iPhone only.
+
+### Which money manager app handles installments?
+
+Money Manager has an installment option with the remaining balance, and Bluecoins tracks unbilled card installments. In Tookie you enter the total once and each payment appears in its month, with the exact cents.
+
+### Can I use these apps on a computer?
+
+Spendee and Wallet have a browser version. Money Manager has a computer view over Wi-Fi. Bluecoins says it has no web or desktop version, and Tookie is only for iPhone.
+
+### Can I move my data from Monefy or Money Manager to Tookie?
+
+No. Tookie does not import files or bank transactions. You start fresh and add each expense yourself, by hand or with a photo of the receipt.
+
+### Which one is free?
+
+All six have a free version. Monefy’s core app, Bluecoins and Money Manager with ads, Spendee with one wallet and Wallet for manual tracking. Tookie is free to start, with unlimited expenses and income.
+
 ## Guides to spend less and save more
 
 https://tookieapps.com/guides/
@@ -4796,9 +5314,13 @@ Es una función que pone en pausa las apps de compras que elegís: 1 en el plan 
 
 Nara es la ayudante de Tookie. Te acompaña en toda la app, cambia de cara según cómo viene tu mes, festeja tus logros y te muestra cómo se usa en el Paseo por Tookie. Con cualquier plan, con tu primer gasto gana un buzo y con cada logro otro accesorio, que usa de a uno. Con Tookie+ los combinás, uno por zona, y sumás 16 más que se usan de entrada.
 
+#### ¿Puedo usar Tookie para administrar todo mi dinero?
+
+Sí. Tookie lleva todo tu mes en un solo lugar: ingresos y gastos con su medio de pago, compras en cuotas repartidas por mes, gastos fijos y tu sueldo, presupuestos, metas de ahorro y tu patrimonio con las deudas, en 38 monedas. Lo que no hace es importar movimientos de tu banco: cargás cada uno en unos segundos o con una foto del ticket.
+
 #### ¿En qué se diferencia Tookie de otras apps de gastos?
 
-Tookie está pensada para que gastes menos, no solo para anotar. Antes de comprar te muestra cuántas horas de trabajo te cuesta y te deja poner en pausa las tiendas que te tientan; muchas de sus funciones se inspiran en estudios de ciencia del comportamiento; no se conecta a tu banco, así que vos decidís qué cargar; y no te reta: la racha tiene un día de descanso y Nara te acompaña.
+Tookie hace lo que hace una app para administrar el dinero, y suma ayuda antes de comprar. Llevás ingresos, gastos, cuotas, gastos fijos, presupuestos, metas y patrimonio, en 38 monedas. Antes de una compra te muestra cuántas horas de trabajo te cuesta y te deja poner en pausa las tiendas que te tientan; muchas de sus funciones se inspiran en estudios de ciencia del comportamiento; no se conecta a tu banco, así que vos decidís qué cargar; y no te reta: la racha tiene un día de descanso y Nara te acompaña.
 
 ### Lo básico
 
@@ -4920,7 +5442,7 @@ Escribí a support@tookieapps.com, o usá el formulario «Escribinos» dentro de
 
 https://tookieapps.com/es/funciones/
 
-Tookie es una app de gastos para iPhone con herramientas para tres momentos: antes de comprar, cuando cargás lo que gastaste y cuando planeás cuánto ahorrar. Cada movimiento lo cargás vos, así que nunca se conecta a tu banco. Casi todo es gratis; cada página de abajo dice exactamente qué trae el plan gratis y qué suma Tookie+.
+Tookie es una app para administrar tu dinero y tus gastos en iPhone, con herramientas para tres momentos: antes de comprar, cuando cargás lo que gastaste y cuando planeás cuánto ahorrar. Cada movimiento lo cargás vos, así que nunca se conecta a tu banco. Casi todo es gratis; cada página de abajo dice exactamente qué trae el plan gratis y qué suma Tookie+.
 
 ### Antes de comprar
 
@@ -7710,6 +8232,512 @@ Ahí decidís si es una de las excepciones que pusiste de antemano. Si es algo q
 ### ¿La regla vale para lo que necesito?
 
 No. Lo esencial, los arreglos y todo lo que tiene un plazo real quedan afuera. Es para los gustos, y sobre todo para los no planeados.
+
+## Una app para administrar tu dinero que además te ayuda a gastar menos
+
+https://tookieapps.com/es/funciones/administrador-de-dinero/
+
+Tookie es una app para administrar tu dinero en iPhone. Lleva tus gastos e ingresos, las cuotas, los gastos fijos, los presupuestos, las metas de ahorro y tu patrimonio con tus deudas, en 38 monedas que se pasan a tu moneda principal. Además suma herramientas para antes de comprar. Nunca se conecta a tu banco: cada movimiento lo cargás vos, a mano o con una foto del ticket.
+
+### Todo lo que lleva Tookie
+
+Una app para administrar el dinero tiene una tarea: decirte qué entró, qué salió, qué está por llegar y qué tenés. Esto es lo que cubre Tookie, y todo funciona sin conectar una cuenta del banco.
+
+- Gastos e ingresos. Sin límite en el plan gratis. Cada movimiento tiene monto, categoría, fecha y una nota si querés. Las categorías que vienen se pueden renombrar u ocultar, y podés sumar las tuyas. Mirá cómo se cargan los gastos.
+- Medios de pago. Marcás cómo pagaste: efectivo, tarjeta de crédito, tarjeta de débito, cripto o un medio que nombrás vos, como la tarjeta de tu banco o tu billetera virtual. Los ingresos tienen su propia lista, como una cuenta bancaria o una billetera. En el mes ves cuánto pasó por cada uno.
+- Compras en cuotas. Cargás el total una vez y Tookie suma una cuota por mes hasta terminar de pagarla. Leé cómo funcionan las cuotas en Tookie.
+- Gastos fijos, pagos por venir y tu sueldo. El alquiler y las suscripciones se cargan solos, un pago que sabés que llega espera como previsto y tu sueldo aparece el día de cobro para que lo confirmes. Más sobre gastos fijos.
+- Presupuestos. Un límite para todo el mes y límites por categoría, con un aviso cuando te acercás. Mirá presupuestos.
+- Metas de ahorro. Le ponés nombre a lo que querés, el monto, y le sumás aportes, o dejás que cuente lo que te sobra del mes. Mirá metas de ahorro.
+- Patrimonio, con tus deudas. Lo que tenés en ahorros, inversiones y propiedades, menos lo que debés, en un solo número. Mirá patrimonio.
+- 38 monedas. Cada movimiento queda en la moneda en que pagaste, y los totales se pasan a tu moneda principal con la cotización del día. Mirá la guía de gastos en varias monedas.
+- El dinero en pareja. Metas y un presupuesto en común con otra persona, mientras cada uno se guarda sus propios gastos. Mirá Tookie en pareja.
+
+### Dónde ves tu dinero
+
+La pestaña Resumen es la versión corta de tu mes: el balance, ingresos contra gastos, cuánto te queda, tus presupuestos, tus metas, tus gastos fijos y las cuotas del mes. Deslizá hacia el costado sobre la parte de arriba para cambiar de mes. Si vas a un mes que todavía no empezó, ya están las cuotas y los gastos fijos que van a caer ahí, así el mes que viene no te agarra de sorpresa.
+
+La pestaña Gastos es el registro completo: cada movimiento día por día, con el subtotal de cada día, un buscador y filtros. Deslizás una fila para editarla o borrarla, y un borrado se puede deshacer. Un gráfico de ingresos y gastos compara los últimos meses, y elegís cuántos meses ver.
+
+Dos repasos cortos cierran el círculo. Una vez por semana, la revisión semanal te muestra hasta cinco compras y te pregunta si volverías a hacer cada una. Del 1 al 7 de cada mes, el cierre del mes te cuenta cómo te fue el mes anterior, una cosa que salió bien y una sola para probar. Los dos son gratis.
+
+Recordar lo que ya pagaste influye en lo que decidís después. (Dilip Soman, 2001. Effects of Payment Mechanism on Spending Behavior: The Role of Rehearsal and Immediacy of Payments. Journal of Consumer Research. https://doi.org/10.1086/319621)
+
+### Lo que una planilla no hace: el momento antes de comprar
+
+Anotar lo que gastaste te habla del pasado. Tookie también tiene herramientas para el minuto antes de una compra, cuando la decisión todavía está abierta:
+
+- ¿Lo compro? Escribís un precio y Tookie te muestra cuántas horas de trabajo te cuesta, según tu sueldo, y cuánto podría llegar a ser ese dinero si lo invirtieras. Después elegís: cargarlo, no comprarlo o pensarlo hasta mañana. Mirá ¿Lo compro?
+- Bloqueo de compras. Elegís las apps de compras que te tientan y, al abrir una, aparece una pausa con un solo botón, «Elijo esperar». Gratis con 1 app. Mirá el Bloqueo de compras.
+- Tu acumulado. Apenas guardás un gasto, Tookie te muestra cuánto llevás gastado en esa categoría este mes, cuando todavía podés cambiar el resto del mes.
+
+Tookie te da las herramientas y la decisión sigue siendo tuya. Nada en la app frena un pago.
+
+### ¿Tookie, una planilla o una app conectada al banco?
+
+Tres formas de administrar tu dinero (la columna de Tookie, revisada el 14 de diciembre de 2026)
+ | Tookie | Una planilla | Una app conectada al banco
+Cómo entran los movimientos | Los cargás vos, a mano o con una foto del ticket | Los escribís vos | Se importan de tus cuentas
+Cuotas repartidas por mes | Sí, desde el total | Si armás las fórmulas | Depende de la app
+Varias monedas | 38, pasadas a tu moneda principal | Si buscás las cotizaciones | Depende de la app
+Ayuda antes de comprar | Horas de trabajo y una pausa para las apps de compras | No | Depende de la app
+Clave del banco | Nunca | Nunca | Hace falta
+Funciona en | iPhone | Cualquier dispositivo | Depende de la app
+
+Si querés que cada pago con tarjeta aparezca solo, lo honesto es recomendarte una app conectada al banco, y la comparación de apps de presupuesto nombra las principales. Para ver todos los tipos juntos, leé mejores apps de finanzas personales para iPhone.
+
+### Lo que Tookie no hace
+
+- No se conecta a bancos, tarjetas ni billeteras. Nada entra solo. Si te olvidás de cargar una compra, Tookie no tiene forma de saberlo.
+- No sigue precios de mercado. Tus ahorros e inversiones en Patrimonio son montos que cargás y actualizás cuando querés.
+- No lleva el extracto de cada cuenta. Los medios de pago dicen cómo pagaste, pero Tookie sigue lo que gastás y lo que ganás, no el saldo de cada cuenta del banco.
+- Es solo para iPhone. No hay versión para otros teléfonos, tabletas ni computadoras.
+- No es asesoramiento financiero. Los números y las sugerencias están para ayudarte a mirar tu propio dinero.
+
+### Qué es gratis y qué suma Tookie+
+
+El plan gratis cubre el día a día, y cargar no tiene tope: gastos e ingresos sin límite, cuotas, movimientos con fecha futura, tu sueldo previsto, medios de pago, 3 gastos fijos activos, un presupuesto para el mes y 3 por categoría, 1 meta de ahorro, tu patrimonio y 5 escaneos de tickets por mes.
+
+Tookie+ saca esos límites y suma herramientas que miran hacia adelante, como una estimación de cómo cerrás el mes a este ritmo y la lista de lo que pagás todos los meses, lista para pasar a gasto fijo. Cuesta US$ 39,99 por año o US$ 5,99 por mes, con 3 días de prueba gratis para quienes se suscriben por primera vez. Todo está en la página de precios.
+
+### ¿Tookie es una app para administrar el dinero o solo para dejar de comprar por impulso?
+
+Las dos cosas. Tookie lleva tus gastos e ingresos, las cuotas, los gastos fijos, los presupuestos, las metas de ahorro y tu patrimonio, en 38 monedas. Además tiene herramientas para antes de comprar, como el precio en horas de trabajo y una pausa para las apps de compras. Podés usarla solo para administrar tu dinero y no tocar lo demás.
+
+### ¿Tookie lleva las compras en cuotas?
+
+Sí, con cualquier plan. Cargás el total y la cantidad de cuotas, y Tookie suma una por mes hasta terminar de pagarla. El presupuesto de cada mes lleva solo su cuota, y los meses que vienen ya muestran lo que llega.
+
+### ¿Puedo usar pesos y dólares al mismo tiempo?
+
+Sí. Cada gasto o ingreso queda en su moneda, de 38 posibles, y los totales del mes se pasan a tu moneda principal con la cotización del día. Una meta de ahorro puede estar en otra moneda que tus gastos.
+
+### ¿Puedo separar el efectivo de las tarjetas?
+
+Sí. Cada movimiento puede llevar su medio de pago, como efectivo, tarjeta de crédito, tarjeta de débito o cripto, o uno que sumes vos. En el mes ves cuánto gastaste con cada uno. Tookie no lee el saldo de tus tarjetas ni de tus cuentas.
+
+### ¿Tengo que conectar mi banco para administrar mi dinero en Tookie?
+
+No. Cada movimiento lo cargás vos, a mano en segundos o con una foto del ticket que lee una IA. Si querés que los movimientos se importen solos, te conviene una app conectada al banco.
+
+### ¿Cuánto de la app es gratis?
+
+Tookie es gratis para empezar y cargar no tiene tope. Tookie+ saca los límites de gastos fijos, presupuestos por categoría, metas y escaneos, y cuesta US$ 39,99 por año o US$ 5,99 por mes, con 3 días de prueba gratis para quienes se suscriben por primera vez.
+
+## Controlá tus compras en cuotas sin hacer cuentas
+
+https://tookieapps.com/es/funciones/compras-en-cuotas/
+
+En Tookie, una app de gastos para iPhone, cargás una compra en cuotas una sola vez: el total y la cantidad de cuotas. Tookie suma una cuota por mes, con una etiqueta como «Cuota 3/12», hasta terminar de pagarla. El presupuesto de cada mes lleva solo su parte, y los meses que vienen ya muestran lo que llega. Es gratis con cualquier plan y sin tope.
+
+### Cargá una compra en cuotas en cuatro pasos
+
+1. Tocá + y escribí el total: Cargás el precio completo de la compra, no la cuota. Si son cuotas sin interés, es el precio que pagaste; si tienen interés, el total que vas a terminar pagando.
+2. Abrí Más opciones: Elegí pagarlo en cuotas y la cantidad.
+3. Elegí la categoría y guardá: La categoría va con cada cuota, así el presupuesto de esa categoría recibe una cuota por mes en lugar del precio entero.
+4. Mirá el Resumen: El bloque de cuotas muestra las cuotas del mes y cuánto te queda por pagar de cada compra.
+
+También sirve escanear el ticket: después de que la IA lo lee, podés marcar la compra en cuotas antes de guardarla. Mirá escanear tickets.
+
+### El resumen de la tarjeta, compra por compra
+
+El resumen de la tarjeta junta las cuotas de todas tus compras en un solo número, y cuesta saber cuánto de ese número es la heladera de hace ocho meses y cuánto el celular del mes pasado. En Tookie cada compra va por separado: ves qué cuota toca este mes y cuánto te queda de cada una.
+
+### Qué ves cada mes
+
+- Una etiqueta en cada cuota. En la pestaña Gastos cada una aparece en su mes como «Cuota 3/12», y si buscás la compra encontrás todas.
+- Las cuotas del mes. El Resumen suma todas las cuotas que caen en el mes que estás mirando y muestra cuánto te queda por pagar de cada compra.
+- Los meses que vienen. Si vas a un mes que todavía no empezó, ya están las cuotas que van a caer ahí, al lado de tus gastos fijos. Vale la pena mirarlo antes de sumar una compra nueva.
+- Presupuestos que tienen sentido. Con números inventados: una heladera de $ 1.200.000 en 12 cuotas cuenta $ 100.000 en el presupuesto de cada mes, no $ 1.200.000 en el mes en que la compraste.
+
+### Cuotas que suman justo el total
+
+Dividir un precio casi nunca da redondo. Tookie reparte el total en centavos: cada cuota recibe el mismo monto redondeado hacia abajo y la última se lleva lo que sobra. $ 100 en 3 cuotas son $ 33,33, $ 33,33 y $ 33,34, así las cuotas siempre suman justo lo que pagaste.
+
+### Cambiarla o cancelarla
+
+Tocá cualquier cuota para abrir la compra entera y editarla. Si devolvés el producto o cancelás lo que falta antes, cancelá la compra: las cuotas de los meses anteriores quedan donde están, y las que faltaban se van de este mes y de los que vienen. Una cancelación se puede deshacer en el momento.
+
+Si una compra ya va por la mitad cuando empezás a usar Tookie, cargá lo que falta pagar y las cuotas que quedan.
+
+### Por qué las cuotas se pierden de vista
+
+Una compra en cuotas parte una sola decisión en muchos pagos chicos que llegan lejos de lo que compraste. A la incomodidad de entregar dinero los investigadores le dicen el dolor de pagar, y pagar después tiende a aflojarlo, así que la compra puede parecer más barata de lo que es. Ver todas las cuotas del mes juntas, y lo que falta pagar, vuelve a poner ese costo a la vista.
+
+Una costumbre práctica: antes de sumar una compra en cuotas, mirá el mes que viene en Tookie. Si las cuotas que ya están se llevan una parte grande de lo que cobrás, la nueva se va a sumar encima.
+
+### Pagos cada dos semanas
+
+Tookie reparte las cuotas una por mes. Algunas tiendas online ofrecen pagar en partes cada dos semanas. En ese caso las cuotas mensuales no coinciden con las fechas: cargá cada pago como un gasto con fecha futura, y espera como previsto hasta que lo confirmes. Los movimientos con fecha futura se explican en la página de gastos fijos y pagos previstos.
+
+### Gratis con cualquier plan
+
+Las compras en cuotas no tienen tope ni parte paga: son del plan gratis, como el resto de las cargas. Mirá qué es gratis y qué suma Tookie+, o el repaso de Tookie como app para administrar tu dinero.
+
+### ¿Hay una app para controlar las cuotas de la tarjeta?
+
+Sí. En Tookie cargás la compra una sola vez, con el total y la cantidad de cuotas, y la app suma una cuota por mes hasta terminar de pagarla. Cada una aparece en su mes con una etiqueta como «Cuota 3/12».
+
+### ¿Cargo la cuota o el total?
+
+El total. Tookie lo divide en cuotas iguales en centavos y la última se lleva lo que sobra, así suman justo lo que pagaste. Si las cuotas tienen interés, cargá el total con el interés.
+
+### ¿Puedo ver cuánto me falta pagar?
+
+Sí. El bloque de cuotas del Resumen muestra las cuotas del mes y cuánto te queda por pagar de cada compra. Si vas a un mes futuro, ves las cuotas que van a caer ahí.
+
+### ¿Qué pasa si devuelvo el producto o la cancelo antes?
+
+Cancelás la compra en cuotas en Tookie. Las cuotas ya cargadas en meses anteriores quedan, y las que faltaban se van. Lo podés deshacer en el momento.
+
+### ¿Sirve para cuotas sin interés?
+
+Sí. Cargás el precio que pagaste y la cantidad de cuotas. Si tienen interés, cargás el total que vas a terminar pagando, y Tookie lo reparte igual.
+
+### ¿Es gratis?
+
+Sí. Las compras en cuotas son gratis con cualquier plan y sin tope.
+
+## Gastos fijos que se cargan solos, y un sueldo que ves venir
+
+https://tookieapps.com/es/funciones/gastos-fijos/
+
+En Tookie, una app de gastos para iPhone, un gasto fijo como el alquiler o una suscripción se arma una vez y se carga solo cada mes, o cada algunos meses, hasta que lo cortás. Los pagos que sabés que llegan esperan hasta que los confirmás, y tu sueldo aparece el día de cobro como ingreso previsto. El plan gratis tiene 3 gastos fijos activos y Tookie+ saca el límite.
+
+### Armá un gasto fijo
+
+1. Cargalo como cualquier gasto: Tocá +, escribí el monto y elegí la categoría.
+2. Pasalo a gasto recurrente: En Más opciones, elegí que se cargue solo y cada cuánto: todos los meses, cada 2, 3, 4 o 6 meses, o una vez por año. También podés empezar desde el bloque Gastos fijos del Resumen.
+3. Dejalo andar: Tookie lo carga por vos cada vez. Si cambia el monto, lo editás; si ya no corresponde, lo cortás, y los meses anteriores quedan como estaban.
+
+### Tu compromiso mensual, de un vistazo
+
+El bloque Gastos fijos del Resumen lista lo que se repite y lo suma como tu compromiso mensual, así sabés cuánto de lo que cobrás ya tiene destino antes de que empiece el mes. Al lado están las compras en cuotas que siguen en curso, con lo que te queda por pagar de cada una.
+
+Si mirás un mes que todavía no empezó, ya están los gastos fijos y las cuotas que van a caer ahí. Es la forma más rápida de responder «¿me alcanza el mes que viene?» antes de comprometerte con algo nuevo.
+
+### Pagos que sabés que llegan
+
+No todo se repite. Un pago único con fecha conocida, como el seguro anual, se carga con fecha futura. Espera en Pendientes como previsto, separado de lo que ya pagaste, hasta que tocás el tilde para confirmarlo o el tachito si al final no pasó.
+
+### Tu sueldo, previsto para el día de cobro
+
+En Perfil → Sueldo cargás cuánto ganás, por hora o por mes, y tu día de cobro: el primer día, el 5, el 10, el 15, el último día del mes u otro día. Antes de cada cobro, Tookie anota tu sueldo como ingreso previsto para que lo confirmes cuando llega. Si borrás uno, no se vuelve a crear para el mismo período.
+
+Ese mismo sueldo es el que usa ¿Lo compro? para pasar un precio a horas de trabajo.
+
+### Lo que pagás todos los meses sin darte cuenta
+
+Con Tookie+, Tookie mira tus últimos meses y te señala lo que pagás todos los meses y todavía no armaste como gasto fijo, como una suscripción que seguís cargando a mano. Cada una la podés pasar a gasto fijo o decirle a Tookie que no se repite. En el plan gratis ves cuántas son y cuánto suman.
+
+Para sumar tus suscripciones a mano primero, la calculadora de suscripciones lo hace en tu navegador, y lo que escribís no sale de la página.
+
+### Gratis, y lo que suma Tookie+
+
+Los gastos fijos, los movimientos con fecha futura y tu sueldo previsto funcionan en el plan gratis. Podés tener 3 gastos fijos activos a la vez, y editar o cortar uno que ya tenés siempre es gratis. Tookie+ saca el límite y suma la lista de lo que se repite. Cuesta US$ 39,99 por año o US$ 5,99 por mes, con 3 días de prueba gratis para quienes se suscriben por primera vez. Mirá la página de precios o el repaso de Tookie como app para administrar tu dinero.
+
+### ¿Tookie carga solo el alquiler y las suscripciones cada mes?
+
+Sí. Armás un gasto fijo una vez y Tookie lo carga todos los meses, o cada cuánto elegiste, hasta que lo cortás. No lee tu banco ni tu tarjeta: repite el gasto que armaste.
+
+### ¿Cuántos gastos fijos puedo tener gratis?
+
+3 activos a la vez en el plan gratis. Tookie+ saca el límite. Editar o cortar un gasto fijo que ya tenés es gratis con cualquier plan.
+
+### ¿Puedo cargar un pago que todavía no pasó?
+
+Sí. Le ponés fecha futura al gasto y espera en Pendientes como previsto. Cuando pasa, tocás el tilde para confirmarlo, o el tachito si no pasó.
+
+### ¿Cómo funciona el sueldo previsto?
+
+En Perfil → Sueldo cargás cuánto cobrás y qué día. Antes de cada cobro, Tookie suma tu sueldo como ingreso previsto, y lo confirmás cuando llega. Si borrás uno, Tookie no lo vuelve a crear para ese período.
+
+### ¿Qué diferencia hay entre un gasto fijo y una compra en cuotas?
+
+Un gasto fijo se repite hasta que lo cortás, como el alquiler. Una compra en cuotas tiene un final: cargás el total y la cantidad de cuotas, y se termina sola cuando la pagaste.
+
+## Cómo controlar tus gastos en Argentina: pesos, dólares y cuotas
+
+https://tookieapps.com/es/guias/app-para-controlar-gastos-en-argentina/
+
+En Argentina, una app de gastos tiene que manejar tres cosas: dos monedas, las cuotas de la tarjeta y precios que cambian rápido. Con Tookie, cada gasto queda en la moneda en que pagaste, las cuotas se reparten solas mes a mes y tus metas pueden estar en dólares aunque gastes en pesos. Todo se carga a mano o con una foto del ticket, sin conectar el banco.
+
+### Pesos y dólares en la misma app
+
+En Perfil → Monedas preferidas elegí las dos. La primera es tu moneda principal, la que usan los totales. Si cobrás en pesos y ahorrás en dólares, lo habitual es dejar el peso primero.
+
+Cada gasto o ingreso se carga en la moneda en que pasó: el súper en pesos, una suscripción en dólares, el viaje en reales. Nada se convierte al guardarlo. Los totales del mes sí se pasan a tu moneda principal con una cotización de referencia que la app actualiza, así el mes suma un solo número.
+
+La cotización de referencia sale de un servicio público de tipos de cambio. No es la que te dio tu banco, ni el dólar MEP, ni el blue. Para los totales del mes alcanza; si necesitás el tipo de cambio exacto de una compra, anotalo en la nota del gasto.
+
+### Las cuotas de la tarjeta, compra por compra
+
+El resumen de la tarjeta junta las cuotas de todas tus compras en un solo número, y cuesta saber cuánto de ese número es la heladera de hace ocho meses. En Tookie cargás cada compra una vez, con el total y la cantidad de cuotas, y la app suma una cuota por mes, como «Cuota 3/12».
+
+Si son cuotas sin interés, el total es el precio que pagaste. Si tienen interés, cargá el total que vas a terminar pagando. El Resumen muestra las cuotas del mes y cuánto te queda de cada compra, y el mes que viene ya tiene las que van a caer. El detalle está en compras en cuotas.
+
+### Cuando los precios cambian rápido
+
+Tookie no ajusta tus números por inflación: un mes en pesos se compara con otro mes en pesos. Para leer tus meses igual, ayudan tres costumbres:
+
+- Mirá proporciones, no solo montos. La pestaña Gastos te muestra en qué categoría gastaste más y qué parte del total fue. Cuando los precios suben, esa parte dice más que el monto suelto.
+- Revisá los presupuestos seguido. Un límite que alcanzaba en marzo puede quedar corto en junio. Lo podés cambiar solo para este mes o desde ahora. Mirá presupuestos.
+- Ahorrá con una meta en dólares. Una meta tiene su propia moneda: la armás en dólares, le sumás aportes y ves cuánto te falta, aunque tus gastos estén en pesos. Mirá metas de ahorro.
+
+### Sin conectar el banco ni Mercado Pago
+
+Tookie no se conecta a bancos, tarjetas ni billeteras virtuales, y nunca te pide sus claves. Cada gasto lo cargás vos: a mano, en segundos, o con una foto del ticket que lee una IA. También sirve una captura de una compra online.
+
+Para saber por dónde salió el dinero, cada movimiento puede llevar su medio de pago: efectivo, tarjeta de crédito, tarjeta de débito, cripto o uno que nombres vos, como la tarjeta de tu banco o tu billetera virtual. En el mes ves cuánto gastaste con cada uno. El método detrás de todo esto está en cómo controlar tus gastos sin conectar el banco.
+
+### Cómo arrancar en cinco pasos
+
+1. Elegí tus monedas: Perfil → Monedas preferidas: el peso primero y el dólar después, o al revés si pensás en dólares.
+2. Cargá tu sueldo: En Perfil → Sueldo ponés cuánto cobrás y tu día de cobro. Tookie lo anota como ingreso previsto para que lo confirmes cuando llega.
+3. Sumá tus gastos fijos: El alquiler, las expensas, el gimnasio y las suscripciones se cargan solos cada mes. El plan gratis tiene 3 activos.
+4. Cargá tus compras en cuotas: Cada compra con su total y la cantidad de cuotas. Si una ya va por la mitad, cargá lo que falta pagar y las cuotas que quedan.
+5. Ponele un límite al mes: Un presupuesto para el mes y, si querés, hasta 3 por categoría en el plan gratis.
+
+### Lo que no hace
+
+- No se conecta al banco ni a billeteras. Nada entra solo: si no lo cargás, Tookie no lo sabe.
+- No ajusta por inflación. Los montos quedan como los cargaste.
+- No usa la cotización de tu banco. Los totales usan una cotización de referencia, no la de tu resumen.
+- Es solo para iPhone. No hay versión para otros teléfonos ni para computadoras.
+
+### ¿Hay una app para controlar gastos en pesos y en dólares?
+
+Sí. En Tookie cada gasto queda en la moneda en que pagaste, de 38 posibles, y los totales del mes se pasan a tu moneda principal. Así podés cargar el súper en pesos y una suscripción en dólares en la misma app.
+
+### ¿Qué dólar usa Tookie para convertir?
+
+Una cotización de referencia de un servicio público de tipos de cambio, que la app actualiza. No es el dólar MEP, el blue ni el de tu tarjeta. Si te importa el tipo de cambio exacto de una compra, anotalo en la nota del gasto.
+
+### ¿Puedo cargar compras en cuotas sin interés?
+
+Sí, con cualquier plan. Cargás el precio total y la cantidad de cuotas, y Tookie suma una cuota por mes hasta terminar. Si tienen interés, cargá el total que vas a pagar.
+
+### ¿Se conecta con Mercado Pago o con mi banco?
+
+No. Tookie no se conecta a bancos, tarjetas ni billeteras virtuales. Cargás cada gasto a mano o con una foto del ticket, y podés marcar con qué lo pagaste.
+
+### ¿Ajusta por inflación?
+
+No. Los montos quedan como los cargaste. Para comparar meses ayuda mirar qué parte de tu gasto se fue en cada categoría y revisar tus presupuestos seguido.
+
+### ¿Tookie es gratis en Argentina?
+
+Tookie es gratis para empezar, con gastos, ingresos y cuotas sin límite. Tookie+ cuesta US$ 39,99 por año o US$ 5,99 por mes, con 3 días de prueba gratis para quienes se suscriben por primera vez.
+
+## Mejores apps de finanzas personales para iPhone: cuál te conviene (2026)
+
+https://tookieapps.com/es/guias/mejores-apps-de-finanzas-personales/
+
+Depende de para qué la quieras. Para anotar a mano están Monefy, Money Manager y Bluecoins. Para que los movimientos lleguen solos del banco, Spendee y Wallet se conectan en sus planes pagos, sobre todo en Estados Unidos, el Reino Unido y Europa. Para parejas está Honeydue, y para dividir con amigos, Splitwise. Tookie, para iPhone, lleva tu mes sin tu banco y te ayuda a pensar antes de comprar.
+
+### Primero: ¿para qué querés la app?
+
+Las listas de apps de finanzas ponen juntas herramientas muy distintas. Una app para anotar un café en dos segundos, un tablero que trae todas tus cuentas del banco y una app para dividir el alquiler con quienes vivís resuelven problemas diferentes. Mucha gente abandona estas apps porque eligió una hecha para un trabajo que no tiene.
+
+Antes de bajar cualquiera, contestá tres preguntas:
+
+- ¿Banco o a mano? ¿Querés que los movimientos lleguen solos, o preferís anotar cada gasto y no darle la clave del banco a nadie?
+- ¿Monedas y cuotas? ¿Cobrás o gastás en más de una moneda, o pagás cosas en cuotas?
+- ¿De quién es el dinero? ¿Es solo tuyo, lo compartís con tu pareja o lo dividís con amigos?
+
+### Para anotar rápido a mano: Monefy, Money Manager y Bluecoins
+
+Las tres trabajan con lo que escribís. Ninguna necesita la clave de tu banco, así que no aparece nada que no hayas cargado.
+
+- Monefy. Su web promete anotar cualquier compra “en dos toques” y dice que no pide la clave del banco. La app básica es gratis, y Premium suma cuentas ilimitadas, movimientos que se repiten y filtros avanzados. Maneja más de 150 monedas y se puede sincronizar con Google Drive o Dropbox.
+- Money Manager (Realbyte). Más detalle, más cerca de la contabilidad: cuentas, presupuestos y una opción de cuotas que muestra la cantidad de meses y el saldo que falta. La versión gratis tiene anuncios y permite 10 cuentas.
+- Bluecoins. Gratis con anuncios, con un Premium que se paga una sola vez y que, según su web, nunca es una suscripción. Dice que nunca entra a tu banco, maneja cuentas en cualquier moneda y lleva las cuotas de la tarjeta que todavía no se facturaron.
+
+### Para que el banco cargue todo solo: Spendee y Wallet
+
+Si querés que los movimientos lleguen solos, necesitás una app que se conecte a tu banco. Estas dos lo hacen en sus planes pagos, y las dos también funcionan a mano.
+
+- Spendee. El plan gratis tiene una billetera de efectivo y un presupuesto. La conexión con el banco está solo en Premium, con más de 9.000 bancos en 36 países, entre ellos Estados Unidos, el Reino Unido, Canadá, Europa y Australia. Su lista de bancos no incluye ningún país de América Latina. Los planes pagos suman billeteras compartidas.
+- Wallet de BudgetBakers. Un plan gratis para anotar a mano, varias monedas y Premium con conexión bancaria. Su web habla de más de 15.000 instituciones; su ficha del App Store, de 4.000. Premium también suma compartir con la pareja o la familia.
+
+Si además de la conexión con el banco querés un método estricto de presupuesto, el nombre de siempre es YNAB. Lo comparamos con Monarch, Copilot y otras en apps de presupuesto comparadas.
+
+### Dinero con otras personas: Honeydue y Splitwise
+
+- Honeydue. Hecha para parejas: cada persona elige cuánto le muestra a la otra. Conecta cuentas bancarias (su ficha del App Store dice que la mayoría de los bancos de Estados Unidos), es gratis con propinas opcionales y muestra los montos en una de cuatro monedas: dólar estadounidense, dólar canadiense, libra o euro.
+- Splitwise. No es una app de presupuesto: lleva quién le debe a quién en un grupo de amigos, de convivencia o de viaje. Funciona en más de 100 monedas. En la versión gratis se cargan hasta 4 gastos por día, y Splitwise Pro saca ese límite.
+
+### Si vivís en América Latina
+
+La conexión con el banco casi nunca llega a la región. La lista de bancos de Spendee no incluye ningún país latinoamericano, y las apps que se conectan en Estados Unidos suelen cubrir solo bancos de allá. Anotar a mano suele ser lo práctico, y ahí importan dos cosas: las cuotas de la tarjeta y tener más de una moneda.
+
+Mobills está hecha para Brasil, en portugués, con un plan anual en reales. Maneja compras en cuotas con tarjeta y se conecta con algunos bancos brasileños, pero su centro de ayuda dice que todavía no puede usar más de una moneda al mismo tiempo.
+
+Tookie hace las dos cosas a mano: cuotas de la tarjeta que caen en su mes y 38 monedas con un solo total del mes. Los detalles para pesos y dólares están en cómo controlar tus gastos en Argentina.
+
+### Dónde entra Tookie
+
+Tookie es una app para administrar tu dinero en iPhone que nunca se conecta a tu banco. Lleva lo mismo que las apps de arriba: ingresos y gastos con su medio de pago, compras en cuotas, gastos fijos que se cargan solos, presupuestos, metas de ahorro y tu patrimonio con las deudas, en 38 monedas. En pareja pueden compartir metas y un presupuesto, y las compras de cada uno quedan privadas.
+
+Lo que suma es ayuda antes de que el dinero se vaya. «¿Lo compro?» te muestra un precio en horas de tu trabajo, el Bloqueo de compras pone una pantalla de pausa delante de las apps de compras que elijas, y la revisión semanal te pregunta si volverías a hacer cada compra.
+
+Lo que no hace: no importa movimientos del banco, no tiene versión para computadora ni para el navegador, y funciona solo en iPhone. Todavía no está en el App Store.
+
+### Una al lado de la otra
+
+Apps de finanzas personales comparadas (sitios oficiales y App Store de Estados Unidos, revisado el 14 de diciembre de 2026)
+App | Se conecta al banco | Varias monedas | Cuotas | Versión gratis
+Monefy | No. No pide la clave del banco | Sí, más de 150 | No lo dice | Sí, la app básica
+Money Manager | No dice que se conecte | Sí | Sí, con el saldo que falta | Sí, con anuncios y hasta 10 cuentas
+Spendee | Solo en Premium, más de 9.000 bancos en 36 países | Sí | No lo dice | Una billetera de efectivo y un presupuesto
+Wallet | En Premium, más de 15.000 instituciones según su web | Sí | No lo dice | Sí, para anotar a mano
+Bluecoins | No. Nunca entra a tu banco | Sí, cualquier moneda | Sí, cuotas de la tarjeta sin facturar | Sí, con anuncios
+Honeydue | Sí, la mayoría de los bancos de EE.UU. | Muestra 4 monedas | No lo dice | Sí, con propinas opcionales
+Splitwise | Importa la tarjeta en Pro, solo en EE.UU. | Sí, más de 100 | No lo dice | Hasta 4 gastos por día
+Tookie | Nunca | Sí, 38 | Sí, cada cuota en su mes | Sí, gastos e ingresos sin límite
+
+«No lo dice» significa que no lo encontramos en la web de la app ni en su ficha del App Store; puede existir igual. Tookie la hacemos nosotros. Las funciones y los precios cambian: mirá la página de cada app antes de elegir.
+
+### Cuánto cuestan las versiones pagas
+
+Opciones pagas y dónde funciona cada app (precios de Estados Unidos, revisado el 14 de diciembre de 2026)
+App | Opción paga | Dónde funciona
+Monefy | Monefy Premium, a 59,99 dólares en el App Store | iPhone y otros teléfonos
+Money Manager | Servicio de sincronización: 2,49 dólares por mes o 19,99 por año. Una app aparte sin anuncios: 5,99 | iPhone, iPad y otros teléfonos, con una vista en la computadora por wifi
+Spendee | Plus: 2,49 dólares por mes o 27,99 por año. Premium: 5,99 por mes o 35,99 por año | iPhone, otros teléfonos y el navegador
+Wallet | Premium, desde 5,99 dólares. Figura una opción de por vida a 29,99 | iPhone, otros teléfonos y el navegador
+Bluecoins | Un solo pago de 15,99 dólares, nunca una suscripción | iPhone y otros teléfonos. Sin versión para computadora
+Honeydue | Gratis, con propinas opcionales | iPhone y otros teléfonos
+Splitwise | Splitwise Pro, desde 2,99 dólares | iPhone, otros teléfonos y el navegador
+Tookie | Tookie+: US$ 39,99 por año o US$ 5,99 por mes | Solo iPhone, todavía no está en el App Store
+
+El App Store muestra las compras dentro de la app sin decir siempre si son por mes, por año o de una sola vez. Donde la web de la app no lo aclaraba, copiamos el precio tal como figura.
+
+### Cuál elegir
+
+- Elegí Monefy si: querés anotar lo más rápido posible y con una app básica gratis.
+- Elegí Money Manager si: te gusta el detalle de la contabilidad, con cuentas y cuotas de la tarjeta.
+- Elegí Spendee o Wallet si: tu banco está en Estados Unidos, el Reino Unido o Europa y vas a pagar para que todo llegue solo.
+- Elegí Bluecoins si: preferís pagar una vez antes que suscribirte.
+- Elegí Honeydue si: vos y tu pareja tienen banco en Estados Unidos y quieren ver juntos las cuentas en común.
+- Elegí Splitwise si: dividís gastos con amigos, en la casa o en un viaje.
+- Elegí Tookie si: usás iPhone, preferís no conectar tu banco y querés una app para administrar tu dinero que además te ayude a pensarlo dos veces antes de comprar por impulso.
+
+### ¿Cuál es la “mejor” app de finanzas personales?
+
+No hay una sola respuesta. La que te conviene es la que vas a seguir abriendo. Si te gusta anotar, elegí una app rápida a mano. Si querés que todo llegue solo, elegí una que se conecte y fijate que tu banco esté en su lista. Si lo que buscás es gastar menos, buscá herramientas que ayuden antes de comprar, no solo reportes después.
+
+### ¿Qué apps de finanzas no necesitan mi banco?
+
+Monefy dice que no pide la clave del banco, Bluecoins dice que nunca entra a tu banco y Money Manager no dice que se conecte. Spendee y Wallet funcionan a mano en sus versiones gratis. Tookie nunca se conecta a un banco: cargás cada gasto en unos toques o con una foto del ticket.
+
+### ¿Qué apps llevan las compras en cuotas?
+
+Money Manager tiene una opción de cuotas con el saldo que falta, Bluecoins lleva las cuotas de la tarjeta sin facturar y Mobills maneja cuotas con tarjeta en Brasil. En Tookie cargás el total una vez y cada cuota aparece en su mes, y la última se lleva los centavos que sobran para que la suma dé justo.
+
+### ¿Hay alguna app de finanzas gratis?
+
+Casi todas tienen una versión gratis con límites: la app básica de Monefy, Wallet para anotar a mano, la billetera única de Spendee y Money Manager con anuncios. Honeydue es gratis con propinas opcionales, y Splitwise, hasta 4 gastos por día. Tookie es gratis para empezar, con gastos e ingresos sin límite.
+
+### ¿Qué app sirve para llevar las cuentas en pareja?
+
+Honeydue está hecha para parejas y conecta bancos de Estados Unidos. Wallet y Spendee tienen billeteras compartidas en sus planes pagos. Splitwise divide gastos dentro de cualquier grupo. En Tookie, dos personas pueden compartir metas y un presupuesto, y las compras de cada una quedan privadas.
+
+### ¿Ya puedo usar Tookie?
+
+Todavía no. Tookie no está en el App Store mientras escribimos esto. Dejá tu correo en esta página y te mandamos el link el día que salga. Va a ser solo para iPhone.
+
+## Apps para anotar gastos comparadas: Monefy, Money Manager, Bluecoins y Tookie
+
+https://tookieapps.com/es/comparar/apps-para-anotar-gastos/
+
+Si anotás tus gastos a mano, Monefy es la más rápida para empezar, Money Manager tiene más detalle de contabilidad, con cuotas incluidas, y Bluecoins se paga una sola vez. Spendee y Wallet suman la conexión con el banco en sus planes pagos. Tookie, para iPhone, lleva ingresos, gastos, cuotas, gastos fijos, presupuestos, metas y patrimonio, y suma herramientas para antes de comprar.
+
+### Qué importa en una app que llenás vos
+
+Una app para anotar gastos a mano vive o muere por el hábito de todos los días. Antes que las funciones, mirá esto:
+
+- Cuánto tarda anotar. Si cargar un café tarda más que comprarlo, vas a dejar de hacerlo.
+- De dónde salió el dinero. Cuentas, tarjetas o medios de pago, para que el mes coincida con tus resúmenes.
+- Lo que se repite. El alquiler, las suscripciones y las cuotas tienen que aparecer solos, sin volver a escribirlos.
+- Las monedas. Si cobrás o gastás en más de una, cada monto tiene que guardar su moneda.
+- Lo que ves después. Un total del mes, a dónde fue y cómo se compara con el mes anterior.
+
+### Cara a cara
+
+Apps para anotar gastos a mano (sitios oficiales y App Store de Estados Unidos, revisado el 14 de diciembre de 2026)
+App | Conexión con el banco | Repetidos y cuotas | Monedas | Cómo se paga
+Monefy | Ninguna. No pide la clave del banco | Movimientos que se repiten en Premium. Cuotas: no lo dice | Más de 150 | App básica gratis y Premium
+Money Manager | No dice que se conecte | Pagos repetidos y cuotas con el saldo que falta | Varias | Gratis con anuncios, una suscripción para sincronizar y una app aparte sin anuncios
+Bluecoins | Nunca entra a tu banco | Cuotas de la tarjeta sin facturar | Cualquier moneda | Gratis con anuncios y Premium de un solo pago
+Spendee | Solo en Premium, más de 9.000 bancos en 36 países | No lo dice | Varias | Plan gratis, después Plus o Premium
+Wallet | En Premium, más de 15.000 instituciones según su web | No lo dice | Varias monedas, según su web | Plan gratis a mano, después Premium
+Tookie | Nunca | Gastos fijos que se cargan solos y cuotas en su mes | 38, con un total en tu moneda principal | Gratis para empezar, Tookie+ opcional
+
+«No lo dice» significa que no lo encontramos en las páginas de la app; puede existir igual. Tookie la hacemos nosotros. Los precios de cada app están en nuestra guía de apps de finanzas personales.
+
+### Monefy y Tookie
+
+Monefy está pensada para la velocidad: su web promete anotar cualquier compra en dos toques, y la app básica es gratis. Premium suma cuentas ilimitadas, movimientos que se repiten y filtros avanzados. Maneja más de 150 monedas, más que Tookie, y se puede sincronizar con Google Drive o Dropbox o compartir con la pareja. Está para iPhone y para otros teléfonos.
+
+Tookie también es rápida: escribís el monto en su teclado propio y elegís una categoría, o sacás una foto del ticket y revisás lo que leyó la IA. La diferencia está alrededor de cada gasto. Cada cuota cae en su mes, los gastos fijos se cargan solos, los presupuestos te avisan cuando te acercás al límite, y apenas guardás ves cuánto llevás en esa categoría este mes.
+
+### Money Manager y Tookie
+
+Money Manager, de Realbyte, es la más detallada del grupo, más cerca de la contabilidad. Llevás cuentas, pasás dinero de una a otra y armás una compra en cuotas con la cantidad de meses, y la app te muestra lo que falta pagar. La versión gratis tiene anuncios y hasta 10 cuentas. Funciona en iPhone, iPad y otros teléfonos, y tiene una vista en la computadora que anda por wifi, con el teléfono como servidor.
+
+Tookie deja el mes más simple. En vez de cuentas, cada movimiento tiene un medio de pago: efectivo, tarjeta de crédito o de débito o cripto para los gastos, y efectivo, cuenta bancaria, billetera virtual o cripto para los ingresos, más los que agregues. Ves cuánto pasó por cada uno en tu mes. No tiene versión para computadora.
+
+### Bluecoins, Spendee y Wallet
+
+Bluecoins es para quien no quiere una suscripción: Premium se paga una sola vez. Nunca entra a tu banco, funciona en cualquier moneda y lleva las cuotas de la tarjeta sin facturar. Su web dice que no tiene versión para el navegador ni para computadora.
+
+Spendee y Wallet arrancan gratis y a mano, y las dos suman la conexión con el banco en Premium. Spendee nombra más de 9.000 bancos en 36 países, ninguno de América Latina. Wallet habla de más de 15.000 instituciones en su web. Las dos tienen billeteras compartidas para la pareja o la familia en sus planes pagos y una versión para el navegador.
+
+### Lo que suma Tookie y estas apps no tienen como foco
+
+Todas estas apps te dicen a dónde fue el dinero. Tookie también trabaja en el momento antes de que se vaya:
+
+Recordar lo que ya pagaste influye en lo que decidís después. (Dilip Soman, 2001. Effects of Payment Mechanism on Spending Behavior: The Role of Rehearsal and Immediacy of Payments. Journal of Consumer Research. https://doi.org/10.1086/319621)
+
+- ¿Lo compro? Escribís un precio y lo ves en horas de tu trabajo, con tres respuestas: No lo compro, Sí, cargarlo, o Lo pienso mañana.
+- Bloqueo de compras. Una pantalla de pausa delante de las apps de compras que elijas, con un solo botón: Elijo esperar. El plan gratis incluye 1 app.
+- Revisión semanal. Hasta cinco compras de tu semana, de a una, con la pregunta de si volverías a hacer cada una.
+
+### Lo que Tookie no hace
+
+- No importa movimientos del banco ni archivos. Empezás de cero y cargás cada gasto vos.
+- Funciona solo en iPhone: no tiene versión para computadora, navegador ni tablet.
+- Maneja 38 monedas, menos que las más de 150 de Monefy.
+- Todavía no está en el App Store.
+
+### Cuál elegir
+
+- Elegí Monefy si: la velocidad es todo y querés una app básica gratis con muchas monedas.
+- Elegí Money Manager si: querés cuentas, transferencias y cuotas con detalle de contabilidad, y verlo en la computadora.
+- Elegí Bluecoins si: preferís pagar una vez antes que suscribirte.
+- Elegí Spendee o Wallet si: quizás más adelante quieras conectar el banco y tu banco está en sus listas.
+- Elegí Tookie si: usás iPhone, querés todo tu mes en un solo lugar sin tu banco y querés ayuda para decidir antes de comprar.
+
+### ¿Tookie es como Monefy?
+
+Las dos son apps rápidas que llenás vos y ninguna pide la clave del banco. Monefy maneja más monedas y también está para otros teléfonos. Tookie suma cuotas que caen en su mes, gastos fijos que se cargan solos, presupuestos que te avisan y herramientas para el momento antes de comprar. Tookie es solo para iPhone.
+
+### ¿Qué app para anotar gastos maneja cuotas?
+
+Money Manager tiene una opción de cuotas con el saldo que falta, y Bluecoins lleva las cuotas de la tarjeta sin facturar. En Tookie cargás el total una vez y cada cuota aparece en su mes, con los centavos justos.
+
+### ¿Puedo usar estas apps en la computadora?
+
+Spendee y Wallet tienen versión para el navegador. Money Manager tiene una vista en la computadora por wifi. Bluecoins dice que no tiene versión para el navegador ni para computadora, y Tookie es solo para iPhone.
+
+### ¿Puedo pasar mis datos de Monefy o Money Manager a Tookie?
+
+No. Tookie no importa archivos ni movimientos del banco. Empezás de cero y cargás cada gasto vos, a mano o con una foto del ticket.
+
+### ¿Cuál es gratis?
+
+Las seis tienen versión gratis: la app básica de Monefy, Bluecoins y Money Manager con anuncios, Spendee con una billetera y Wallet para anotar a mano. Tookie es gratis para empezar, con gastos e ingresos sin límite.
 
 ## Guías para gastar menos y ahorrar más
 

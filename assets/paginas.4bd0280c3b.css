@@ -15,6 +15,7 @@ color: var(--tinta);
 font-weight: 600;
 }
 .pagina-ceja { margin: 0 0 var(--e-s); font-size: 14px; font-weight: 600; letter-spacing: 0.01em; color: var(--primario-texto); }
+.pagina-gancho { max-width: 38em; margin-top: var(--e-m); font-size: clamp(18px, 2.4vw, 21px); font-weight: 500; line-height: 1.45; color: var(--tinta-suave); }
 .pagina-cuerpo { min-width: 0; }
 .pagina-cuerpo--hub { max-width: 920px; margin-inline: auto; }
 .pagina-seo .pagina-seccion { scroll-margin-top: calc(var(--encabezado-alto) + var(--e-l)); }
@@ -95,6 +96,8 @@ scroll-margin-top: calc(var(--encabezado-alto) + var(--e-l));
 .pagina-visual { display: flex; justify-content: center; margin: var(--e-xxl) 0 0; }
 .pagina-visual__telefono { --tel-ancho: 220px; }
 .pagina-visual--nara { align-items: flex-end; min-height: 160px; }
+.pagina-visual--doble { align-items: flex-end; gap: var(--e-l); }
+.pagina-visual--doble .pagina-visual__nara { flex: 0 0 auto; margin-bottom: var(--e-l); --nara-ancho: 84px !important; }
 .pagina-relacionadas { margin-top: 56px; padding-top: var(--e-xxl); border-top: 1px solid var(--borde); }
 .guia .legal-cuerpo .pagina-relacionadas h2 { margin-top: 0; }
 .legal-cuerpo .pagina-tarjetas { display: grid; gap: var(--e-m); margin-top: var(--e-l); padding-left: 0; list-style: none; }
@@ -227,6 +230,7 @@ overflow-wrap: anywhere;
 .h-tarjeta__marca { justify-self: end; font-size: 13px; font-weight: 600; color: var(--tinta-tenue); }
 .herramienta--reglasNoComprar .herramienta__salida { padding: 0; background: transparent; }
 @media (min-width: 560px) {
+.pagina-visual--doble .pagina-visual__nara { --nara-ancho: 130px !important; }
 .h-campos { grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: start; }
 .h-campos > :is(.h-opciones, .h-grupo, .h-sugerencias, .h-filas, .campo--texto), .herramienta--compacta .h-campos { grid-column: 1 / -1; }
 .herramienta--compacta .h-campos { grid-template-columns: minmax(0, 1fr); }
