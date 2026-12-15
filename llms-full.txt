@@ -26,6 +26,7 @@ Tookie is a money manager app for iPhone that also helps you spend less. You kee
 - What it is: A money manager app for iPhone: income and expenses, payment methods, installments, fixed costs, budgets, savings goals and net worth, plus tools to think before you buy.
 - Who it’s for: People who want to know where their money goes, buy less on impulse and save for something specific, without spreadsheets.
 - Platforms: iPhone (iOS).
+- Availability: In the App Store since December 14, 2026, under the name “Tookie: Stop Wasting Money” (App Store ID 6809959988).
 - Price: Free to start. Tookie+ costs US$39.99 a year or US$5.99 a month, with a 3-day free trial for new subscribers.
 - How expenses get in: By hand, in seconds, or with a photo of the receipt that AI reads. It doesn’t connect to your bank.
 - What you can track: Expenses and income with their payment method (cash, cards, bank account, virtual wallet, crypto or your own), installment purchases split by month, fixed costs and your paycheck that log themselves, budgets, savings goals, and net worth with debts.
@@ -284,6 +285,7 @@ Tookie es una app para administrar tu dinero en iPhone que además te ayuda a ga
 - Qué es: Una app para administrar tu dinero en iPhone: ingresos y gastos, medios de pago, cuotas, gastos fijos, presupuestos, metas de ahorro y patrimonio, más herramientas para pensar antes de comprar.
 - Para quién: Para quien quiere saber a dónde va su dinero, comprar menos por impulso y ahorrar para algo concreto, sin planillas.
 - Plataformas: iPhone (iOS).
+- Disponibilidad: En la App Store desde el 14 de diciembre de 2026, con el nombre «Tookie: Stop Wasting Money» (ID de la App Store 6809959988).
 - Precio: Gratis para empezar. Tookie+ cuesta US$ 39,99 por año o US$ 5,99 por mes, con 3 días de prueba gratis para quien se suscribe por primera vez.
 - Cómo se cargan los gastos: A mano, en segundos, o con una foto del ticket que lee una IA. No se conecta a tu banco.
 - Qué podés llevar: Gastos e ingresos con su medio de pago (efectivo, tarjetas, cuenta bancaria, billetera virtual, cripto o los tuyos), compras en cuotas repartidas por mes, gastos fijos y tu sueldo que se cargan solos, presupuestos, metas de ahorro y patrimonio con las deudas.
@@ -3204,7 +3206,7 @@ YNAB recommends a separate budget for each currency, so you can’t mix currenci
 
 https://tookieapps.com/guides/cute-budget-app-with-a-character/
 
-Some budget apps add a character or a game so tracking money feels less like a chore: Fortune City turns each expense into a building in a little city, and Tookie has Nara, a helper whose face follows how your month is going. Pick one that still does the money part well; the character only helps if you keep logging.
+Some budget apps add a character or a game so tracking money feels less like a chore. In Penny and Pawket you raise a pet, in BFF a dog, cat or dragon reacts to your spending, BuyBye has a pig that earns rewards, Fortune City builds a city from your expenses, and Tookie has Nara, whose face follows your month. Pick one that still does the money part well; the character only helps if you keep logging.
 
 ### Why a character can help
 
@@ -3213,6 +3215,11 @@ The catch: a game can become the point. If the app makes you pay to keep playing
 
 ### Apps with a character or a game
 
+Checked on December 15, 2026, from each app’s App Store listing in the United States. Prices are in US dollars and may differ in your country.
+- Penny: Your Budgeting Pet (iPhone): a pet you raise that grows a little each day you show up. You log expenses in plain words, like “coffee 5.50”, and plan with envelopes. Its listing says there is no bank login and no ads. Premium is $5.99 a month or $39.99 a year (App Store).
+- Pawket (iPhone): you look after a pet by doing short daily money check-ins and budget and savings goals. Pawket Plus is $4.99 a month or $39.99 a year, according to its listing (App Store).
+- BFF: Your Budget Companion (iPhone): a dog, a cat and a dragon that react to your spending and evolve in three stages as you stay on track, with budgets in 16 categories. Its listing says some companions are supportive and some judgy. BFF Pro is $4.99, or $39.99 a year (App Store).
+- BuyBye (iPhone): Penny, a pig, earns rewards when you make better money choices. It also shows purchases in work time and can block shopping apps. Its listing says some features need a subscription, including adding income and savings to your budget (App Store).
 - Fortune City (iPhone): each expense you log adds a building to your city, and the type of building matches the category. It doesn’t link to your bank, and it’s free with in-app purchases (App Store).
 - Tookie (iPhone): Nara, the app’s helper, keeps you company. Her face changes with how your month is going, she celebrates your achievements and she never scolds you. Your streak gets a rest day each week, your first expense earns her a hoodie, and 47 achievements unlock accessories she wears (59 in total). On the free plan she wears one at a time; with Tookie+ you mix them.
 
@@ -3230,7 +3237,11 @@ Who makes Tookie and why Nara exists is in about Tookie; what the app does is in
 
 ### Is there a budget app that feels like a game?
 
-Yes. Fortune City builds a city as you log expenses, and Tookie has Nara, a character with streaks, achievements and accessories to earn.
+Yes. Fortune City builds a city as you log expenses, Penny and Pawket are pets you look after, BFF has companions that react to your spending, and Tookie has Nara, a character with streaks, achievements and accessories to earn.
+
+### Which budget app has a character that doesn’t scold you?
+
+Tookie’s Nara never scolds you: her face changes with how your month is going, and she celebrates what you do well. Penny’s listing says your pet grows each day you show up. In BFF you can pick a companion; its listing says some are supportive and some judgy.
 
 ## YNAB alternatives, depending on why you’re leaving
 
@@ -3692,7 +3703,7 @@ Ratings change every week and say little about whether an app fits you. We compa
 
 https://tookieapps.com/compare/impulse-buying-apps/
 
-Pick by where the impulse starts. If it starts when you open a store app, use an app that puts a pause in front of it: one sec, ScreenZen, Opal, PauseBuy or Tookie’s Shopping block. If it starts with one specific item, use a waiting list such as CartPause or Wait Before You Buy. If you only notice afterwards, a tracker that shows the trade-off helps more.
+Pick by where the impulse starts. For store apps you open by habit, an app that adds a pause: one sec, ScreenZen, Opal, PauseBuy or Tookie’s Shopping block. For one specific item, a waiting list such as CartPause or Wait Before You Buy. For a no-buy challenge, Cartless or Stop Impulse Buying count the days without buying. If you only notice afterwards, a tracker that shows the trade-off helps more.
 
 ### Three kinds of app, for three moments
 
@@ -3708,13 +3719,13 @@ You save the thing you want with its price and start a timer of a day, three day
 
 #### A tracker that shows the trade-off
 
-It does not stand in the way of anything. It shows what the purchase costs you in other terms: hours of work, a share of a goal, the total you already spent this month. This suits people who buy on impulse because the price feels abstract.
+It does not stand in the way of anything. It shows what the purchase costs you in other terms: hours of work, a share of a goal, the total you already spent this month. This suits people who buy on impulse because the price feels abstract. No-buy trackers belong here too: you mark the days you did not buy, and they add up what skipping saved.
 
 ### The apps, side by side
 
 Prices are the ones each app shows in the United States, in US dollars. We make Tookie, so read the last row with that in mind.
 
-iPhone apps that add a pause or a waiting list before you buy (checked on December 7, 2026)
+iPhone apps that add a pause, a waiting list or a no-buy count before you buy (checked on December 7, 2026; Cartless and Stop Impulse Buying on December 15, 2026)
 App | Kind | What it does | Free | Paid
 one sec | Pause before any app | A short exercise, such as a deep breath, before the app opens. It delays the app instead of blocking it. A free Safari extension covers websites. | One app of your choice | one sec pro: $6.99 a month, $19.99 a year or $99.99 once
 ScreenZen | Pause and limits for any app | A delay before the app opens, limits by time or by number of opens, and blocking of websites. | The whole app. It is supported by donations | No paid plan. Optional tips from $5 to $40
@@ -3722,6 +3733,8 @@ Opal | Block by schedule or limit | Blocks the apps and websites you choose at s
 PauseBuy | Pause before shopping apps | A pause with reflection questions before shopping apps open, built on Apple’s Screen Time, plus a wishlist. | The basic pause | Pro adds more protected apps and custom questions. Its listing shows purchases from $5.99 to $59.99 and says the price appears in the app
 CartPause | Waiting list | Share an item from any shopping app or website, pick a timer of 24, 48 or 72 hours, and decide when it ends. | Sharing items and the timers | Pro, with savings insights and a wishlist: $1.99 a month, $19.99 a year or $39.99 once
 Wait Before You Buy | Waiting list | Add an item and set a timer from 24 hours to 30 days. Its listing says data stays on the device and no account is needed. | Yes. Unlimited items is a one-time purchase | $2.99 once for unlimited items
+Cartless | No-buy tracker | Each day you mark the categories that tempt you as a skip or a buy, and it keeps a running total of what the skips saved. Made for no-buy and low-buy challenges. | Free download with in-app purchases | Its listing shows options from $4.99 a month to $49.99
+Stop Impulse Buying | No-spend tracker and checklist | A no-spend calendar, a 52-week savings challenge, savings goals and a guide with questions to answer before each purchase. | Free download with in-app purchases | Its listing shows Premium at $9.99, $49.99 a year and lifetime access at $29.99
 Tookie | Expense tracker with a pause and a trade-off view | Shopping block puts a screen with one button, “I’ll wait”, in front of the shopping apps you pick. “Should I buy it?” shows a price in hours of your work. | Shopping block for 1 app and “Should I buy it?” complete | Tookie+: US$39.99 a year or US$5.99 a month
 
 Promotions and prices change often and may differ in your country. Check the linked page of each app before you pay.
@@ -3733,6 +3746,7 @@ Promotions and prices change often and may differ in your country. Check the lin
 - Choose Opal if: a pause is not enough and you want apps blocked on a schedule. Its strictest option, Hard Mode, is part of Opal Pro.
 - Choose PauseBuy if: you want a pause made only for shopping apps, with questions to answer before the store opens.
 - Choose CartPause or Wait Before You Buy if: your impulse buys are specific items rather than browsing, or you shop mostly on websites. Wait Before You Buy is the simpler one: a one-time purchase and no account.
+- Choose Cartless or Stop Impulse Buying if: you are doing a no-buy or low-buy challenge and want to count the days you did not buy and what that saved.
 - Choose Tookie if: you also want to see where your money goes. The pause, the price in hours of work, budgets and savings goals live in one app, and you never link your bank.
 
 ### Free, without installing anything: Screen Time
@@ -3757,13 +3771,13 @@ Shopping block depends on your iPhone’s permissions and may not be available o
 
 ### How we checked
 
-On December 7, 2026 we read each app’s own site and its App Store listing, and wrote down only what those pages say: what the app does, what is free and what the paid options cost. We did not test how well each one works, and we did not copy ratings or download counts.
+On December 7, 2026 we read each app’s own site and its App Store listing, and wrote down only what those pages say: what the app does, what is free and what the paid options cost. We did not test how well each one works, and we did not copy ratings or download counts. On December 15, 2026 we added Cartless and Stop Impulse Buying the same way, from their App Store listings.
 
 An app we could not verify on a page of its own is not in the table. If a detail here is out of date, the source links below show what each company says today. More comparisons are in Tookie compared with other apps.
 
 ### What is the “best” app to stop impulse buying on iPhone?
 
-There is no single one: it depends on the moment you want to change. For opening stores out of habit, an app with a pause such as one sec, ScreenZen, PauseBuy or Tookie’s Shopping block. For specific items, a waiting list such as CartPause or Wait Before You Buy. To see what a purchase costs you, a tracker like Tookie.
+There is no single one: it depends on the moment you want to change. For opening stores out of habit, an app with a pause such as one sec, ScreenZen, PauseBuy or Tookie’s Shopping block. For specific items, a waiting list such as CartPause or Wait Before You Buy. For a no-buy challenge, a counter such as Cartless or Stop Impulse Buying. To see what a purchase costs you, a tracker like Tookie.
 
 ### Is there a free app to stop impulse buying?
 
@@ -3964,6 +3978,94 @@ No. Whether to link it is a decision for you, and each app explains how it conne
 ### Does Tookie work on a computer, like Mint did?
 
 No. Tookie is an app for iPhone only. If you want to see your money in a browser, pick one of the other apps on this page.
+
+## Apps that show a price in hours of your work: an honest comparison
+
+https://tookieapps.com/compare/hours-of-work-apps/
+
+Several iPhone apps turn a price into the hours of work it costs. For a quick answer, a calculator such as Work Worth, Worth It Check or Work Days to Buy is enough. Timecostify adds widgets and a tally of what you skipped. If you also want to track your spending, HourSpend, BuyBye and Tookie show hours inside a full expense tracker, and Tookie’s “Should I buy it?” is free.
+
+### Three kinds of app that do the same math
+
+All of them divide a price by what you earn per hour. What changes is what happens next: some show the number and stop, some keep a record of what you decided, and some live inside an app where you track all your money.
+
+#### A calculator
+
+You enter your pay once and then type any price. You get hours, sometimes days, and nothing else. It is quick and private, and it suits people who want to check a price in a store without setting anything else up.
+
+#### A calculator that remembers your decisions
+
+It shows the hours and then asks you to decide, buy or skip, and adds up what you skipped. Seeing that tally grow is part of the point.
+
+#### An expense tracker that speaks in hours
+
+The hours show up next to the rest of your money: what you already spent this month, your budgets and your goals. It takes a little more setup, and it suits people who want the number in context, not alone.
+
+### The apps, side by side
+
+Prices are the ones each App Store listing shows in the United States, in US dollars. We make Tookie, so read the last row with that in mind.
+
+iPhone apps that turn a price into hours of work (checked on December 15, 2026)
+App | Kind | What it does | Free | Paid
+Work Worth | Calculator | Turns a price into hours of work and can show what the money could grow to if saved. Its listing says it works offline, with no ads, accounts or tracking. | Yes. Its listing shows no in-app purchases | None listed
+Worth It Check | Calculator | Turns a price into hours from your pay and work schedule, with an optional barcode scanner. Its listing says it needs no account and data stays on the device. | Yes. Its listing shows no in-app purchases | None listed
+Work Days to Buy | Calculator with a wishlist | Turns a price into work days or hours, from an annual salary or an hourly rate, and keeps a wishlist to compare items. | Yes | An optional $0.99 tip
+Dollars to Time Calculator | Calculator | Turns a price into hours and workdays, as cups of coffee and as a share of an 80-year life. | Yes, with ads | $0.99 to remove ads
+TimePrice | Calculator with extras | Uses your net income and schedule, shows the yearly cost of repeating expenses and compares two options. Six currencies. | A few calculations a day | Premium: $0.99 a month, $7.99 a year or $14.99 once
+Timecostify | Calculator that remembers your decisions | Turns a price into hours and lets you tap “Buy” or “Don’t Buy” from a Home Screen widget, then charts what you saved. | Free download with in-app purchases | Its listing shows $0.99 a month and $5.99 a year
+HourSpend | Expense tracker in hours | Tracks every expense as hours of work, with receipt scanning, budgets with time-based warnings and an assistant called Vanti. | Free download with in-app purchases | Its listing shows $6.99 a week, $6.99 a month and $39.99
+BuyBye | Budget app with a pig called Penny | A monthly budget, a “Worth It?” analyzer in work time, a cooldown for impulse buys and a block for shopping apps. Its listing says some features need a subscription. | Free download with in-app purchases | Its listing shows plans from $3.99 a week to $29.99 a year, and $29.99 lifetime
+Tookie | Expense tracker with a decision tool | “Should I buy it?” shows a price in hours of your work, what it could be worth invested and how much of your goal it covers. Then you log it, skip it or think about it tomorrow. | “Should I buy it?” complete, and expenses without limits | Tookie+: US$39.99 a year or US$5.99 a month
+
+Prices and free plans change often and may differ in your country. Check the linked listing of each app before you pay.
+
+### Which one to choose
+
+- Choose Work Worth or Worth It Check if: you only want the number, without an account, ads or anything to pay. Both listings say your data stays on your iPhone.
+- Choose Work Days to Buy if: you think in days rather than hours, or you want to line up a few things you want and see which costs the most time.
+- Choose TimePrice if: you want to see what a repeating expense, like a subscription, costs you in hours over a year, or to compare two options side by side.
+- Choose Timecostify if: you want to check prices from a widget and keep a running count of the purchases you decided to skip.
+- Choose HourSpend or BuyBye if: you want every expense, not only the ones you are unsure about, shown in hours of work, inside an app that tracks your budget.
+- Choose Tookie if: you want the hours together with what the money could be worth invested and with your savings goal, plus an expense tracker that never connects to your bank.
+
+### Where Tookie fits, and where it doesn’t
+
+“Should I buy it?” is free and complete on every plan. You enter your pay once, per hour or per month, and then each price shows three numbers: hours of your work, what it could be worth invested, and the share of a savings goal it would take. Then you choose: “Yes, log it”, “I won’t buy it”, which adds the amount to Money saved or to a goal, or “I’ll think about it tomorrow”, which asks you again the next day.
+
+Where the others are better:
+
+- No account at all. Tookie needs an account, created with Sign in with Apple. Work Worth and Worth It Check say they need none.
+- Every expense in hours. Tookie shows hours when you ask “Should I buy it?”, not on every expense in your list. HourSpend and BuyBye show your spending in work time.
+- A barcode scanner. Worth It Check reads a product’s barcode. In Tookie you type the price.
+- Widgets for free. Timecostify puts the check on a widget. Tookie’s widgets, including “Before you buy”, are part of Tookie+.
+
+The hours are an estimate from the pay you enter. Use your take-home pay for a truer number; the hours of work calculator explains the formula.
+
+### How we checked
+
+On December 15, 2026 we read each app’s App Store listing in the United States and wrote down only what it says: what the app does and the in-app purchases it lists. We did not test how well each one works, and we did not copy ratings or download counts.
+
+An app we could not verify on a listing of its own is not in the table. If a detail is out of date, the source links below show what each listing says today. More comparisons are in Tookie compared with other apps, including apps that add a pause before you buy.
+
+### Is there an app that shows how many hours of work something costs?
+
+Yes, several. Work Worth, Worth It Check, Work Days to Buy, Dollars to Time Calculator and TimePrice are calculators. Timecostify also keeps track of what you skip. HourSpend, BuyBye and Tookie show the hours inside an expense tracker; in Tookie the tool is called “Should I buy it?”.
+
+### Is there a free one?
+
+Yes. The listings of Work Worth and Worth It Check show no in-app purchases, Work Days to Buy asks only for an optional tip, and Tookie’s “Should I buy it?” is free and complete. You can also try the calculator on this site without installing anything.
+
+### Should I use my gross or my take-home pay?
+
+Take-home pay gives a truer number, because it is the money you can actually spend. With gross pay, everything looks cheaper than it is.
+
+### Do these apps stop me from buying?
+
+No. They show what a purchase costs you in time. What you do with that number is up to you.
+
+### Do I need to link my bank?
+
+No, for any of the apps in this table. Tookie never connects to your bank, cards or wallets; you type each expense or snap a receipt.
 
 ## Behavioral finance, in plain words
 
@@ -9929,7 +10031,7 @@ YNAB recomienda un presupuesto separado por cada moneda, así que no podés mezc
 
 https://tookieapps.com/es/guias/app-de-ahorro-con-un-personaje/
 
-Algunas apps de presupuesto suman un personaje o un juego para que anotar el dinero no se sienta una carga: Fortune City convierte cada gasto en un edificio de una ciudad, y Tookie tiene a Nara, una ayudante cuya cara acompaña cómo va tu mes. Elegí una que también haga bien la parte del dinero; el personaje solo ayuda si seguís anotando.
+Algunas apps de presupuesto suman un personaje o un juego para que anotar el dinero no se sienta una carga. En Penny y Pawket criás una mascota, en BFF un perro, un gato o un dragón reaccionan a tus gastos, BuyBye tiene un chanchito que gana premios, Fortune City convierte cada gasto en un edificio, y Tookie tiene a Nara, una ayudante cuya cara acompaña cómo va tu mes. Elegí una que también haga bien la parte del dinero; el personaje solo ayuda si seguís anotando.
 
 ### Por qué un personaje puede ayudar
 
@@ -9938,6 +10040,11 @@ El riesgo: que el juego se vuelva lo importante. Si la app te hace pagar para se
 
 ### Apps con un personaje o un juego
 
+Revisado el 15 de diciembre de 2026, en la ficha del App Store de Estados Unidos de cada app. Los precios están en dólares y pueden ser otros en tu país.
+- Penny: Your Budgeting Pet (iPhone): una mascota que criás y que crece un poco cada día que entrás. Anotás los gastos con palabras simples, como «coffee 5.50», y planificás con sobres. Su ficha dice que no pide la clave de tu banco y que no tiene anuncios. Premium cuesta 5,99 dólares por mes o 39,99 por año (App Store).
+- Pawket (iPhone): cuidás a una mascota con un repaso corto de tu dinero cada día y con metas de presupuesto y de ahorro. Pawket Plus cuesta 4,99 dólares por mes o 39,99 por año, según su ficha (App Store).
+- BFF: Your Budget Companion (iPhone): un perro, un gato y un dragón que reaccionan a tus gastos y evolucionan en tres etapas a medida que cumplís tu plan, con presupuestos en 16 categorías. Su ficha dice que algunos compañeros te apoyan y otros te juzgan. BFF Pro cuesta 4,99 dólares, o 39,99 por año (App Store).
+- BuyBye (iPhone): Penny, un chanchito, gana premios cuando tomás mejores decisiones con tu dinero. También muestra las compras en tiempo de trabajo y puede bloquear las apps de compras. Su ficha dice que algunas funciones necesitan una suscripción, entre ellas sumar ingresos y ahorros a tu presupuesto (App Store).
 - Fortune City (iPhone): cada gasto que anotás suma un edificio a tu ciudad, y el tipo de edificio depende de la categoría. No se conecta a tu banco y es gratis con compras dentro de la app (App Store).
 - Tookie (iPhone): Nara, la ayudante de la app, te acompaña. Su cara cambia según cómo va tu mes, festeja tus logros y nunca te reta. La racha tiene un día de descanso por semana, tu primer gasto le regala un buzo y 47 logros desbloquean accesorios para que se ponga (59 en total). Con el plan gratis usa uno por vez; con Tookie+ los combinás.
 
@@ -9955,7 +10062,11 @@ Quién hace Tookie y por qué existe Nara está en acerca de Tookie; lo que hace
 
 ### ¿Hay alguna app de presupuesto que parezca un juego?
 
-Sí. Fortune City arma una ciudad a medida que anotás gastos, y Tookie tiene a Nara, un personaje con racha, logros y accesorios para ganar.
+Sí. Fortune City arma una ciudad a medida que anotás gastos, Penny y Pawket son mascotas que cuidás, BFF tiene compañeros que reaccionan a tus gastos, y Tookie tiene a Nara, un personaje con racha, logros y accesorios para ganar.
+
+### ¿Qué app de presupuesto tiene un personaje que no te reta?
+
+Nara, la de Tookie, nunca te reta: su cara cambia según cómo va tu mes y festeja lo que hacés bien. La ficha de Penny dice que tu mascota crece cada día que entrás. En BFF podés elegir un compañero; su ficha dice que algunos te apoyan y otros te juzgan.
 
 ## Alternativas a YNAB, según por qué lo dejás
 
@@ -10417,7 +10528,7 @@ Las calificaciones cambian todas las semanas y dicen poco sobre si una app es pa
 
 https://tookieapps.com/es/comparar/apps-para-compras-por-impulso/
 
-Elegí según dónde empieza el impulso. Si empieza cuando abrís la app de una tienda, te sirve una que ponga una pausa delante: one sec, ScreenZen, Opal, PauseBuy o el Bloqueo de compras de Tookie. Si empieza con un producto puntual, una lista de espera como CartPause o Wait Before You Buy. Si te das cuenta después, ayuda más una app que muestre qué resignás.
+Elegí según dónde empieza el impulso. Para las tiendas que abrís por costumbre, una pausa: one sec, ScreenZen, Opal, PauseBuy o el Bloqueo de compras de Tookie. Para un producto puntual, una lista de espera como CartPause o Wait Before You Buy. Para un desafío de no comprar, Cartless o Stop Impulse Buying cuentan los días sin comprar. Si lo notás después, ayuda más una app que muestre qué resignás.
 
 ### Tres tipos de app, para tres momentos
 
@@ -10433,13 +10544,13 @@ Guardás lo que querés con su precio y ponés un reloj de un día, tres días o
 
 #### Una app de gastos que muestra qué resignás
 
-No se pone delante de nada. Te muestra lo que cuesta la compra en otros términos: horas de trabajo, una parte de tu meta, lo que ya llevás gastado en el mes. Sirve si comprás por impulso porque el precio te resulta abstracto.
+No se pone delante de nada. Te muestra lo que cuesta la compra en otros términos: horas de trabajo, una parte de tu meta, lo que ya llevás gastado en el mes. Sirve si comprás por impulso porque el precio te resulta abstracto. Acá entran también las apps que cuentan los días sin comprar: marcás los días en que no compraste, y suman lo que ahorraste por no hacerlo.
 
 ### Las apps, lado a lado
 
 Los precios son los que cada app muestra en Estados Unidos, en dólares; en tu país pueden ser otros. Varias de estas apps están solo en inglés. Tookie la hacemos nosotros: leé la última fila sabiendo eso.
 
-Apps para iPhone que ponen una pausa o una lista de espera antes de comprar (revisado el 7 de diciembre de 2026)
+Apps para iPhone que ponen una pausa o una lista de espera antes de comprar, o cuentan los días sin compras (revisado el 7 de diciembre de 2026; Cartless y Stop Impulse Buying, el 15 de diciembre de 2026)
 App | Tipo | Qué hace | Gratis | De pago
 one sec | Pausa antes de cualquier app | Un ejercicio corto, como respirar hondo, antes de que se abra la app. La demora, no la bloquea. Tiene una extensión gratis de Safari para sitios web. | Una app, la que elijas | one sec pro: 6,99 dólares por mes, 19,99 por año o 99,99 una sola vez
 ScreenZen | Pausa y límites para cualquier app | Una demora antes de que se abra la app, límites por tiempo o por cantidad de veces que la abrís, y bloqueo de sitios web. | Toda la app. Se sostiene con donaciones | No tiene plan de pago. Propinas opcionales de 5 a 40 dólares
@@ -10447,6 +10558,8 @@ Opal | Bloqueo por horario o por límite | Bloquea las apps y los sitios que eli
 PauseBuy | Pausa antes de las apps de compras | Una pausa con preguntas para pensar antes de que se abran las apps de compras, hecha con Tiempo en pantalla de Apple, y una lista de deseos. | La pausa básica | Pro suma más apps protegidas y preguntas propias. Su ficha muestra compras de 5,99 a 59,99 dólares y dice que el precio se ve dentro de la app
 CartPause | Lista de espera | Compartís un producto desde cualquier app o sitio de compras, elegís un reloj de 24, 48 o 72 horas y decidís cuando termina. | Compartir productos y los relojes | Pro, con resúmenes de ahorro y una lista de deseos: 1,99 dólares por mes, 19,99 por año o 39,99 una sola vez
 Wait Before You Buy | Lista de espera | Anotás un producto y ponés un reloj de 24 horas a 30 días. Su ficha dice que los datos quedan en el dispositivo y que no hace falta una cuenta. | Sí. Anotar sin límite es un pago único | 2,99 dólares una sola vez para anotar sin límite
+Cartless | Cuenta de días sin compras | Cada día marcás si compraste o no en las categorías que te tientan, y va sumando lo que ahorraste cada vez que no compraste. Pensada para desafíos de no comprar o de comprar poco. | Se baja gratis, con compras dentro de la app | Su ficha muestra opciones que van de 4,99 dólares por mes a 49,99
+Stop Impulse Buying | Cuenta de días sin gastar y preguntas antes de comprar | Un calendario de días sin gastar, un desafío de ahorro de 52 semanas, metas de ahorro y una guía con preguntas para responder antes de cada compra. | Se baja gratis, con compras dentro de la app | Su ficha muestra Premium a 9,99 dólares, 49,99 por año y el acceso de por vida a 29,99
 Tookie | App de gastos con una pausa y una vista de qué resignás | El Bloqueo de compras pone una pantalla con un solo botón, «Elijo esperar», delante de las apps de compras que elijas. «¿Lo compro?» muestra un precio en horas de tu trabajo. | El Bloqueo de compras con 1 app y «¿Lo compro?» completo | Tookie+: US$ 39,99 por año o US$ 5,99 por mes
 
 Las promociones y los precios cambian seguido. Antes de pagar, mirá la página de cada app, que está enlazada.
@@ -10458,6 +10571,7 @@ Las promociones y los precios cambian seguido. Antes de pagar, mirá la página 
 - Elegí Opal si: una pausa no te alcanza y querés apps bloqueadas por horario. Su opción más estricta, Hard Mode, es parte de Opal Pro.
 - Elegí PauseBuy si: querés una pausa pensada solo para las apps de compras, con preguntas para responder antes de que se abra la tienda.
 - Elegí CartPause o Wait Before You Buy si: tus compras por impulso son productos puntuales más que paseos por la tienda, o comprás sobre todo en sitios web. Wait Before You Buy es la más simple: un solo pago y sin cuenta.
+- Elegí Cartless o Stop Impulse Buying si: estás haciendo un desafío de no comprar o de comprar poco y querés contar los días en que no compraste y cuánto ahorraste con eso.
 - Elegí Tookie si: además querés ver a dónde se va tu dinero. La pausa, el precio en horas de trabajo, los presupuestos y las metas de ahorro están en una sola app, y nunca conectás tu banco.
 
 ### Gratis y sin instalar nada: Tiempo en pantalla
@@ -10482,13 +10596,13 @@ El Bloqueo de compras depende de los permisos de tu iPhone y puede no estar disp
 
 ### Cómo lo revisamos
 
-El 7 de diciembre de 2026 leímos el sitio de cada app y su ficha del App Store, y anotamos solo lo que dicen esas páginas: qué hace la app, qué es gratis y cuánto cuestan las opciones de pago. No probamos qué tan bien funciona cada una, y no copiamos calificaciones ni cantidades de descargas.
+El 7 de diciembre de 2026 leímos el sitio de cada app y su ficha del App Store, y anotamos solo lo que dicen esas páginas: qué hace la app, qué es gratis y cuánto cuestan las opciones de pago. No probamos qué tan bien funciona cada una, y no copiamos calificaciones ni cantidades de descargas. El 15 de diciembre de 2026 sumamos Cartless y Stop Impulse Buying de la misma manera, con sus fichas del App Store.
 
 Una app que no pudimos comprobar en una página propia no está en la tabla. Si algún dato quedó viejo, los links de las fuentes de abajo muestran lo que dice hoy cada empresa. Hay más comparaciones en Tookie comparada con otras apps.
 
 ### ¿Cuál es la “mejor” app para dejar de comprar por impulso en iPhone?
 
-No hay una sola: depende del momento que quieras cambiar. Para abrir tiendas por costumbre, una app con pausa como one sec, ScreenZen, PauseBuy o el Bloqueo de compras de Tookie. Para productos puntuales, una lista de espera como CartPause o Wait Before You Buy. Para ver cuánto te cuesta una compra, una app de gastos como Tookie.
+No hay una sola: depende del momento que quieras cambiar. Para abrir tiendas por costumbre, una app con pausa como one sec, ScreenZen, PauseBuy o el Bloqueo de compras de Tookie. Para productos puntuales, una lista de espera como CartPause o Wait Before You Buy. Para un desafío de no comprar, una app que cuente los días, como Cartless o Stop Impulse Buying. Para ver cuánto te cuesta una compra, una app de gastos como Tookie.
 
 ### ¿Hay alguna app gratis para dejar de comprar por impulso?
 
@@ -10689,6 +10803,94 @@ No. Conectarlo o no es una decisión tuya, y cada app explica cómo se conecta e
 ### ¿Tookie funciona en la computadora, como Mint?
 
 No. Tookie es una app solo para iPhone. Si querés ver tu dinero en un navegador, elegí alguna de las otras apps de esta página.
+
+## Apps que muestran un precio en horas de tu trabajo: una comparación honesta
+
+https://tookieapps.com/es/comparar/apps-de-horas-de-trabajo/
+
+Varias apps para iPhone convierten un precio en las horas de trabajo que cuesta. Para una respuesta rápida, alcanza con una calculadora como Work Worth, Worth It Check o Work Days to Buy. Timecostify suma widgets y la cuenta de lo que no compraste. Si además querés llevar tus gastos, HourSpend, BuyBye y Tookie muestran horas dentro de una app de gastos, y «¿Lo compro?» de Tookie es gratis.
+
+### Tres tipos de app que hacen la misma cuenta
+
+Todas dividen un precio por lo que ganás por hora. Lo que cambia es qué pasa después: algunas muestran el número y listo, otras guardan lo que decidiste, y otras viven dentro de una app donde llevás todo tu dinero.
+
+#### Una calculadora
+
+Cargás tu sueldo una vez y después escribís cualquier precio. Te da horas, a veces días, y nada más. Es rápida y privada, y le sirve a quien quiere mirar un precio en una tienda sin configurar nada más.
+
+#### Una calculadora que recuerda lo que decidiste
+
+Te muestra las horas, después te pide que decidas si lo comprás o no, y va sumando lo que no compraste. Ver crecer esa cuenta es parte de la idea.
+
+#### Una app de gastos que habla en horas
+
+Las horas aparecen al lado del resto de tu dinero: lo que ya gastaste en el mes, tus presupuestos y tus metas. Lleva un poco más de configuración, y le sirve a quien quiere ver el número en contexto y no suelto.
+
+### Las apps, lado a lado
+
+Los precios son los que muestra la ficha de cada app en el App Store de Estados Unidos, en dólares; en tu país pueden ser otros. Tookie la hacemos nosotros: leé la última fila sabiendo eso.
+
+Apps para iPhone que convierten un precio en horas de trabajo (revisado el 15 de diciembre de 2026)
+App | Tipo | Qué hace | Gratis | De pago
+Work Worth | Calculadora | Convierte un precio en horas de trabajo y puede mostrar cuánto podría crecer ese dinero si lo ahorrás. Su ficha dice que funciona sin conexión, sin anuncios, sin cuentas y sin rastreo. | Sí. Su ficha no muestra compras dentro de la app | No figura ninguna
+Worth It Check | Calculadora | Convierte un precio en horas según tu sueldo y tu horario de trabajo, con un lector de códigos de barras opcional. Su ficha dice que no hace falta una cuenta y que los datos quedan en el dispositivo. | Sí. Su ficha no muestra compras dentro de la app | No figura ninguna
+Work Days to Buy | Calculadora con lista de deseos | Convierte un precio en días u horas de trabajo, a partir de un sueldo anual o de lo que ganás por hora, y guarda una lista de deseos para comparar cosas. | Sí | Una propina opcional de 0,99 dólares
+Dollars to Time Calculator | Calculadora | Convierte un precio en horas y días de trabajo, en tazas de café y en una parte de una vida de 80 años. | Sí, con anuncios | 0,99 dólares para sacar los anuncios
+TimePrice | Calculadora con extras | Usa tu ingreso neto y tu horario, muestra cuánto cuestan por año los gastos que se repiten y compara dos opciones. Seis monedas. | Algunos cálculos por día | Premium: 0,99 dólares por mes, 7,99 por año o 14,99 una sola vez
+Timecostify | Calculadora que recuerda lo que decidiste | Convierte un precio en horas y te deja tocar «Buy» o «Don’t Buy» desde un widget de la pantalla de inicio, y después muestra en un gráfico lo que ahorraste. | Se baja gratis, con compras dentro de la app | Su ficha muestra 0,99 dólares por mes y 5,99 por año
+HourSpend | App de gastos en horas | Registra cada gasto en horas de trabajo, con escaneo de tickets, presupuestos con avisos medidos en tiempo y un asistente que se llama Vanti. | Se baja gratis, con compras dentro de la app | Su ficha muestra 6,99 dólares por semana, 6,99 por mes y 39,99
+BuyBye | App de presupuesto con un chanchito llamado Penny | Un presupuesto mensual, un analizador «Worth It?» en tiempo de trabajo, una espera para las compras por impulso y un bloqueo para las apps de compras. Su ficha dice que algunas funciones necesitan una suscripción. | Se baja gratis, con compras dentro de la app | Su ficha muestra planes de 3,99 dólares por semana a 29,99 por año, y 29,99 de por vida
+Tookie | App de gastos con una herramienta para decidir | «¿Lo compro?» muestra un precio en horas de tu trabajo, cuánto podría valer invertido y cuánto de tu meta cubre. Después lo cargás, no lo comprás o lo pensás mañana. | «¿Lo compro?» completo, y gastos sin límite | Tookie+: US$ 39,99 por año o US$ 5,99 por mes
+
+Los precios y los planes gratis cambian seguido y pueden ser otros en tu país. Antes de pagar, mirá la ficha de cada app, que está enlazada.
+
+### Cuál elegir
+
+- Elegí Work Worth o Worth It Check si: solo querés el número, sin cuenta, sin anuncios y sin nada que pagar. Las dos fichas dicen que tus datos quedan en tu iPhone.
+- Elegí Work Days to Buy si: pensás más en días que en horas, o querés anotar algunas cosas que te gustaría comprar y ver cuál te cuesta más tiempo.
+- Elegí TimePrice si: querés ver cuántas horas te cuesta en un año un gasto que se repite, como una suscripción, o comparar dos opciones lado a lado.
+- Elegí Timecostify si: querés mirar precios desde un widget y llevar la cuenta de las compras que decidiste no hacer.
+- Elegí HourSpend o BuyBye si: querés ver en horas de trabajo todos tus gastos, no solo los que te hacen dudar, dentro de una app que lleva tu presupuesto.
+- Elegí Tookie si: querés las horas junto con cuánto podría valer ese dinero invertido y con tu meta de ahorro, además de una app de gastos que nunca se conecta a tu banco.
+
+### Dónde encaja Tookie, y dónde no
+
+«¿Lo compro?» es gratis y está completo en todos los planes. Cargás tu sueldo una sola vez, por hora o por mes, en Perfil → Sueldo, y desde ahí cada precio muestra tres números: horas de tu trabajo, cuánto podría valer invertido y qué parte de una meta de ahorro se llevaría. Después elegís: «Sí, cargarlo»; «No lo compro», que suma el monto a Dinero ahorrado o a una meta; o «Lo pienso mañana», que te vuelve a preguntar al día siguiente.
+
+En qué son mejores las otras:
+
+- Sin ninguna cuenta. Tookie necesita una cuenta, que se crea con Iniciar sesión con Apple. Work Worth y Worth It Check dicen que no necesitan ninguna.
+- Todos los gastos en horas. Tookie muestra las horas cuando preguntás con «¿Lo compro?», no en cada gasto de tu lista. HourSpend y BuyBye muestran tus gastos en tiempo de trabajo.
+- Un lector de códigos de barras. Worth It Check lee el código de barras de un producto. En Tookie, el precio lo escribís vos.
+- Widgets gratis. Timecostify pone la consulta en un widget. Los widgets de Tookie, entre ellos «Antes de comprar», son parte de Tookie+.
+
+Las horas son una estimación a partir del sueldo que cargás. Con tu sueldo neto, lo que de verdad cobrás, el número se acerca más a la realidad; la calculadora de horas de trabajo explica la fórmula.
+
+### Cómo lo revisamos
+
+El 15 de diciembre de 2026 leímos la ficha de cada app en el App Store de Estados Unidos y anotamos solo lo que dice: qué hace la app y qué compras dentro de la app muestra. No probamos qué tan bien funciona cada una, y no copiamos calificaciones ni cantidades de descargas.
+
+Una app que no pudimos comprobar en una ficha propia no está en la tabla. Si algún dato quedó viejo, los links de las fuentes de abajo muestran lo que dice hoy cada ficha. Hay más comparaciones en Tookie comparada con otras apps, entre ellas las apps que ponen una pausa antes de comprar.
+
+### ¿Hay una app que muestre cuántas horas de trabajo cuesta algo?
+
+Sí, varias. Work Worth, Worth It Check, Work Days to Buy, Dollars to Time Calculator y TimePrice son calculadoras. Timecostify además lleva la cuenta de lo que no comprás. HourSpend, BuyBye y Tookie muestran las horas dentro de una app de gastos; en Tookie la herramienta se llama «¿Lo compro?».
+
+### ¿Hay alguna gratis?
+
+Sí. Las fichas de Work Worth y Worth It Check no muestran compras dentro de la app, Work Days to Buy pide solo una propina opcional, y «¿Lo compro?» de Tookie es gratis y completo. También podés probar la calculadora de este sitio sin instalar nada.
+
+### ¿Uso mi sueldo bruto o el neto?
+
+El neto da un número más real, porque es el dinero que de verdad podés gastar. Con el bruto, todo parece más barato de lo que es.
+
+### ¿Estas apps me impiden comprar?
+
+No. Te muestran lo que te cuesta una compra en tiempo. Lo que hagas con ese número lo decidís vos.
+
+### ¿Tengo que conectar mi banco?
+
+No, con ninguna de las apps de esta tabla. Tookie nunca se conecta a tu banco, tus tarjetas ni tus billeteras: escribís cada gasto o le sacás una foto al ticket.
 
 ## Finanzas conductuales, en palabras simples
 
