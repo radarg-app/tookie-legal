@@ -63,6 +63,20 @@
   }
 
   // 2. Menú del celular -----------------------------------------------------------------------------
+  // Menú de idiomas (<details>): se cierra con Escape o tocando afuera.
+  var idiomas = document.querySelector('[data-idiomas]');
+  if (idiomas) {
+    document.addEventListener('click', function (e) {
+      if (idiomas.open && !idiomas.contains(e.target)) idiomas.open = false;
+    });
+    document.addEventListener('keydown', function (e) {
+      if (idiomas.open && (e.key === 'Escape' || e.key === 'Esc')) {
+        idiomas.open = false;
+        var s = idiomas.querySelector('summary');
+        if (s) s.focus();
+      }
+    });
+  }
   var menu = document.querySelector('[data-menu]');
   if (menu) {
     var boton = menu.querySelector('summary');
@@ -117,6 +131,11 @@
     // "$ 54.000" en español y "$6,538.12" en inglés: lo decide la plantilla (data-separador).
     var separador = calc.getAttribute('data-separador');
     if (separador === null) separador = ' ';
+    // Euros y yenes van detrás de la cifra ("120 €", "18,000円"); el yen, sin decimales; en japonés, las
+    // unidades pegadas ("4時間16分").
+    var sufijo = dato('sufijo', '');
+    var enteros = dato('enteros', '') === '1';
+    var esp = dato('junto', '') === '1' ? '' : ' ';
     var uHora = dato('u-hora', 'h');
     var uMinuto = dato('u-minuto', 'min');
     var uMenos = dato('u-menos', '< 1 ' + uMinuto);
@@ -163,20 +182,21 @@
     var duracion = function (horas) {
       if (!isFinite(horas) || horas < 0) return '—';
       if (horas < 1 / 60) return uMenos;
-      if (horas < 1) return Math.round(horas * 60) + ' ' + uMinuto;
+      if (horas < 1) return Math.round(horas * 60) + esp + uMinuto;
       var h = Math.floor(horas);
       var min = Math.round((horas - h) * 60);
       if (min === 60) {
         h += 1;
         min = 0;
       }
-      return min > 0 ? entero.format(h) + ' ' + uHora + ' ' + min + ' ' + uMinuto : entero.format(h) + ' ' + uHora;
+      return min > 0 ? entero.format(h) + esp + uHora + esp + min + esp + uMinuto : entero.format(h) + esp + uHora;
     };
 
     var monto = function (valor) {
       if (!isFinite(valor)) return '—';
       // Sin decimales desde 100; por debajo, siempre dos ("$7.40", "$ 7,40"; nunca "7.4"), como en la plantilla.
-      var texto = formato(valor >= 100 ? { maximumFractionDigits: 0 } : { minimumFractionDigits: 2, maximumFractionDigits: 2 }).format(valor);
+      var texto = formato(valor >= 100 || enteros ? { maximumFractionDigits: 0 } : { minimumFractionDigits: 2, maximumFractionDigits: 2 }).format(valor);
+      if (sufijo) return texto + sufijo;
       return simbolo ? simbolo + separador + texto : texto;
     };
 

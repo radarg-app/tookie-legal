@@ -387,13 +387,18 @@
 
   /**
    * Leer y escribir números como la calculadora del inicio (js/sitio.js §3).
-   * o = { locale: 'en-US' | 'es-AR', simbolo: '$', separador: '' | ' ' }
+   * o = { locale: 'en-US' | 'es-AR' | 'pt-BR' | 'de-DE' | 'ja-JP', simbolo: '$', separador: '' | ' ',
+   *       sufijo: '' | ' €' | '円' (si hay, el monto va con el sufijo detrás y sin símbolo adelante),
+   *       enteros: true (montos siempre sin decimales: yenes), junto: true (unidades pegadas: 4時間16分) }
    */
   function crearFormato(o) {
     o = o || {};
     var locale = o.locale || 'en-US';
     var simbolo = o.simbolo === undefined ? '$' : o.simbolo;
     var separador = o.separador === undefined ? '' : o.separador;
+    var sufijo = o.sufijo || '';
+    var enteros = !!o.enteros;
+    var esp = o.junto ? '' : ' ';
     var nf = function (opciones) {
       try {
         return new Intl.NumberFormat(locale, opciones);
@@ -438,8 +443,9 @@
     /** Sin decimales desde 100; por debajo, siempre dos. Con el símbolo adelante. */
     F.monto = function (valor) {
       if (!esNumero(valor)) return '-';
-      var opciones = Math.abs(valor) >= 100 ? { maximumFractionDigits: 0 } : { minimumFractionDigits: 2, maximumFractionDigits: 2 };
+      var opciones = enteros || Math.abs(valor) >= 100 ? { maximumFractionDigits: 0 } : { minimumFractionDigits: 2, maximumFractionDigits: 2 };
       var texto = nf(opciones).format(valor);
+      if (sufijo) return texto + sufijo;
       return simbolo ? simbolo + separador + texto : texto;
     };
     /** Un número sin símbolo, con hasta `decimales` decimales. */
@@ -460,7 +466,7 @@
       if (!esNumero(horasTrabajo) || horasTrabajo < 0) return '-';
       if (horasTrabajo < 1 / 60) return u.menosDeUnMinuto || '< 1 ' + min;
       var minutosTotales = Math.round(horasTrabajo * 60);
-      if (minutosTotales < 60) return minutosTotales + ' ' + min;
+      if (minutosTotales < 60) return minutosTotales + esp + min;
       var horasEnt = Math.floor(horasTrabajo);
       var minutos = Math.round((horasTrabajo - horasEnt) * 60);
       if (minutos === 60) {
@@ -468,12 +474,12 @@
         minutos = 0;
       }
       var horasTexto = entero.format(horasEnt);
-      return minutos > 0 ? horasTexto + ' ' + h + ' ' + minutos + ' ' + min : horasTexto + ' ' + h;
+      return minutos > 0 ? horasTexto + esp + h + esp + minutos + esp + min : horasTexto + esp + h;
     };
     /** "33 months" / "1 mes". u = { mes, meses }. */
     F.meses = function (n, u) {
       u = u || {};
-      return entero.format(n) + ' ' + (n === 1 ? u.mes || 'month' : u.meses || 'months');
+      return entero.format(n) + esp + (n === 1 ? u.mes || 'month' : u.meses || 'months');
     };
     // Una fecha imposible (millones de meses mientras se escribe) no rompe: sale '-', igual que los números.
     var fechaValida = function (fecha) {
@@ -729,6 +735,29 @@
     },
   };
 
+  /** F.10 · Regla 50/30/20 (15/12/2026). e = { ingreso, reparto: '50-30-20' | '60-20-20' | '70-20-10' }. */
+  var REPARTOS = { '50-30-20': [50, 30, 20], '60-20-20': [60, 20, 20], '70-20-10': [70, 20, 10] };
+  function regla503020(e) {
+    if (!positivo(e.ingreso)) return null;
+    var pct = REPARTOS[e.reparto] || REPARTOS['50-30-20'];
+    var necesidades = saturar((e.ingreso * pct[0]) / 100);
+    var gustos = saturar((e.ingreso * pct[1]) / 100);
+    var ahorro = saturar((e.ingreso * pct[2]) / 100);
+    return { pct: pct, necesidades: necesidades, gustos: gustos, ahorro: ahorro, ahorroAnio: saturar(ahorro * 12) };
+  }
+
+  /** F.11 · Fondo de emergencia (15/12/2026). e = { gastos, meses, ahorrado?, porMes? }. Sin intereses. */
+  function fondoEmergencia(e) {
+    if (!positivo(e.gastos) || !positivo(e.meses)) return null;
+    var meses = Math.max(1, Math.round(e.meses));
+    var meta = saturar(e.gastos * meses);
+    var ahorrado = positivo(e.ahorrado) ? e.ahorrado : 0;
+    var falta = Math.max(0, meta - ahorrado);
+    var r = { meta: meta, mesesCubre: meses, ahorrado: ahorrado, falta: falta, listo: falta <= 0, mesesHasta: null, cubreHoy: saturar(ahorrado / e.gastos) };
+    if (!r.listo && positivo(e.porMes)) r.mesesHasta = Math.ceil(falta / e.porMes - 1e-9);
+    return r;
+  }
+
   /** F.9 · Las reglas del reto de no comprar, como renglones de texto. */
   function reglasLineas(e, T, F, hoy) {
     var L = [];
@@ -779,10 +808,65 @@
     },
   };
 
+  DEF.regla503020 = {
+    estado: function (v, F) {
+      return { ingreso: F.leer(v.ingreso), reparto: REPARTOS[v.reparto] ? v.reparto : '50-30-20' };
+    },
+    calcular: regla503020,
+    vista: function (e, T, F) {
+      var r = regla503020(e);
+      if (!r) return vacio(T);
+      var html = linea('principal', frase(T.rNecesidades, { n: F.numero(r.pct[0]), monto: F.monto(r.necesidades) }));
+      html += linea('principal', frase(T.rGustos, { n: F.numero(r.pct[1]), monto: F.monto(r.gustos) }));
+      html += linea('principal', frase(T.rAhorro, { n: F.numero(r.pct[2]), monto: F.monto(r.ahorro) }));
+      html += linea('', frase(T.rAnio, { monto: F.monto(r.ahorroAnio) }));
+      html += linea('nota', esc(T.guia));
+      return html;
+    },
+  };
+
+  DEF.fondoEmergencia = {
+    estado: function (v, F) {
+      var meses = Number(v.mesesCubrir);
+      return { gastos: F.leer(v.gastos), meses: [3, 6, 9, 12].indexOf(meses) >= 0 ? meses : 6, ahorrado: F.leer(v.ahorrado), porMes: F.leer(v.aporte) };
+    },
+    calcular: fondoEmergencia,
+    vista: function (e, T, F, hoy) {
+      var r = fondoEmergencia(e);
+      if (!r) return vacio(T);
+      var html = linea('principal', frase(T.rMeta, { monto: F.monto(r.meta), meses: F.meses(r.mesesCubre, T) }));
+      if (r.listo) {
+        html += linea('bien', esc(T.listo));
+      } else {
+        if (r.ahorrado > 0) html += linea('', frase(T.rFalta, { monto: F.monto(r.falta) }));
+        if (r.mesesHasta !== null) {
+          if (r.mesesHasta > MAX_ANIOS * 12) html += linea('', frase(T.rLejos, { meses: F.meses(r.mesesHasta, T) }));
+          else html += linea('', frase(T.rLlegas, { meses: F.meses(r.mesesHasta, T), fecha: F.fechaMes(sumarMeses(hoy || new Date(), r.mesesHasta)) }));
+        }
+      }
+      html += linea('nota', esc(T.esenciales));
+      return html;
+    },
+  };
+
   // ───────────────────────────── Los ejemplos de la spec (los imprime el servidor y los revisa la prueba) ─────────────────────────────
-  var PAGO = { en: { pago: 28.13, modo: 'hora' }, es: { pago: 9000, modo: 'hora' } };
+  // Portugués, alemán y japonés (15/12/2026): los montos del inglés pasados a reales (× 5), euros (× 1) y yenes
+  // (× 150, redondeado a yenes enteros). Los textos de las páginas traducidas usan estos mismos números.
+  var PAGO = {
+    en: { pago: 28.13, modo: 'hora' },
+    es: { pago: 9000, modo: 'hora' },
+    pt: { pago: 140.65, modo: 'hora' },
+    de: { pago: 28.13, modo: 'hora' },
+    ja: { pago: 4220, modo: 'hora' },
+  };
   var EJEMPLOS = {
-    horas: { en: { precio: 120, pago: 28.13, modo: 'hora' }, es: { precio: 120000, pago: 9000, modo: 'hora' } },
+    horas: {
+      en: { precio: 120, pago: 28.13, modo: 'hora' },
+      es: { precio: 120000, pago: 9000, modo: 'hora' },
+      pt: { precio: 600, pago: 140.65, modo: 'hora' },
+      de: { precio: 120, pago: 28.13, modo: 'hora' },
+      ja: { precio: 18000, pago: 4220, modo: 'hora' },
+    },
     deudas: {
       en: {
         deudas: [
@@ -801,12 +885,48 @@
         extra: 50000,
         orden: 'avalancha',
       },
+      pt: {
+        deudas: [
+          { nombre: 'Cartão de crédito', saldo: 24000, tasaAnual: 24.99, pagoMinimo: 720 },
+          { nombre: 'Cartão de loja', saldo: 4500, tasaAnual: 19.99, pagoMinimo: 175 },
+          { nombre: 'Financiamento do carro', saldo: 47500, tasaAnual: 7.9, pagoMinimo: 1425 },
+        ],
+        extra: 500,
+        orden: 'avalancha',
+      },
+      de: {
+        deudas: [
+          { nombre: 'Kreditkarte', saldo: 4800, tasaAnual: 24.99, pagoMinimo: 144 },
+          { nombre: 'Kundenkarte', saldo: 900, tasaAnual: 19.99, pagoMinimo: 35 },
+          { nombre: 'Autokredit', saldo: 9500, tasaAnual: 7.9, pagoMinimo: 285 },
+        ],
+        extra: 100,
+        orden: 'avalancha',
+      },
+      ja: {
+        deudas: [
+          { nombre: 'クレジットカード', saldo: 720000, tasaAnual: 24.99, pagoMinimo: 21600 },
+          { nombre: 'ストアカード', saldo: 135000, tasaAnual: 19.99, pagoMinimo: 5250 },
+          { nombre: '自動車ローン', saldo: 1425000, tasaAnual: 7.9, pagoMinimo: 42750 },
+        ],
+        extra: 15000,
+        orden: 'avalancha',
+      },
     },
     hormiga: {
       en: { monto: 6.5, veces: 5, pago: PAGO.en.pago, modo: 'hora', anios: 10, tasa: 10 },
       es: { monto: 4500, veces: 5, pago: PAGO.es.pago, modo: 'hora', anios: 10, tasa: 10 },
+      pt: { monto: 32.5, veces: 5, pago: PAGO.pt.pago, modo: 'hora', anios: 10, tasa: 10 },
+      de: { monto: 6.5, veces: 5, pago: PAGO.de.pago, modo: 'hora', anios: 10, tasa: 10 },
+      ja: { monto: 975, veces: 5, pago: PAGO.ja.pago, modo: 'hora', anios: 10, tasa: 10 },
     },
-    oportunidad: { en: { precio: 120, anios: 20, tasa: 10 }, es: { precio: 120000, anios: 20, tasa: 10 } },
+    oportunidad: {
+      en: { precio: 120, anios: 20, tasa: 10 },
+      es: { precio: 120000, anios: 20, tasa: 10 },
+      pt: { precio: 600, anios: 20, tasa: 10 },
+      de: { precio: 120, anios: 20, tasa: 10 },
+      ja: { precio: 18000, anios: 20, tasa: 10 },
+    },
     suscripciones: {
       en: {
         filas: [
@@ -830,19 +950,81 @@
         pago: PAGO.es.pago,
         modo: 'hora',
       },
+      pt: {
+        filas: [
+          { nombre: 'Vídeo', precio: 77.45, cada: 'mes' },
+          { nombre: 'Música', precio: 59.95, cada: 'mes' },
+          { nombre: 'Nuvem', precio: 14.95, cada: 'mes' },
+          { nombre: 'Academia', precio: 175, cada: 'mes' },
+          { nombre: 'Um app', precio: 299.95, cada: 'anio' },
+        ],
+        pago: PAGO.pt.pago,
+        modo: 'hora',
+      },
+      de: {
+        filas: [
+          { nombre: 'Video', precio: 15.49, cada: 'mes' },
+          { nombre: 'Musik', precio: 11.99, cada: 'mes' },
+          { nombre: 'Cloud-Speicher', precio: 2.99, cada: 'mes' },
+          { nombre: 'Fitnessstudio', precio: 35, cada: 'mes' },
+          { nombre: 'Eine App', precio: 59.99, cada: 'anio' },
+        ],
+        pago: PAGO.de.pago,
+        modo: 'hora',
+      },
+      ja: {
+        filas: [
+          { nombre: '動画', precio: 2300, cada: 'mes' },
+          { nombre: '音楽', precio: 1800, cada: 'mes' },
+          { nombre: 'クラウド', precio: 450, cada: 'mes' },
+          { nombre: 'ジム', precio: 5250, cada: 'mes' },
+          { nombre: 'アプリ', precio: 9000, cada: 'anio' },
+        ],
+        pago: PAGO.ja.pago,
+        modo: 'hora',
+      },
     },
     metaAhorro: {
       en: { meta: 2400, ahorrado: 300, modo: 'fecha', meses: 10, porMes: 210, saltear: 12 },
       es: { meta: 1800000, ahorrado: 200000, modo: 'fecha', meses: 8, porMes: 200000, saltear: NaN },
+      pt: { meta: 12000, ahorrado: 1500, modo: 'fecha', meses: 10, porMes: 1050, saltear: 60 },
+      de: { meta: 2400, ahorrado: 300, modo: 'fecha', meses: 10, porMes: 210, saltear: 12 },
+      ja: { meta: 360000, ahorrado: 45000, modo: 'fecha', meses: 10, porMes: 31500, saltear: 1800 },
     },
     costoUso: {
       en: { a: { precio: 180, usos: 90 }, b: { precio: 60, usos: 12 } },
       es: { a: { precio: 180000, usos: 90 }, b: { precio: 60000, usos: 12 } },
+      pt: { a: { precio: 900, usos: 90 }, b: { precio: 300, usos: 12 } },
+      de: { a: { precio: 180, usos: 90 }, b: { precio: 60, usos: 12 } },
+      ja: { a: { precio: 27000, usos: 90 }, b: { precio: 9000, usos: 12 } },
     },
-    espera: { en: { precio: 120, pago: 28.13, modo: 'hora' }, es: { precio: 120000, pago: 9000, modo: 'hora' } },
+    espera: {
+      en: { precio: 120, pago: 28.13, modo: 'hora' },
+      es: { precio: 120000, pago: 9000, modo: 'hora' },
+      pt: { precio: 600, pago: 140.65, modo: 'hora' },
+      de: { precio: 120, pago: 28.13, modo: 'hora' },
+      ja: { precio: 18000, pago: 4220, modo: 'hora' },
+    },
     reglasNoComprar: {
       en: { duracion: 'mes', puedo: [0, 1, 2, 3, 4], pausa: [0, 1, 3], pases: 1, tentacion: 0, destino: 'My trip fund' },
       es: { duracion: 'mes', puedo: [0, 1, 2, 3, 4], pausa: [0, 1, 3], pases: 1, tentacion: 0, destino: 'Mi fondo para el viaje' },
+      pt: { duracion: 'mes', puedo: [0, 1, 2, 3, 4], pausa: [0, 1, 3], pases: 1, tentacion: 0, destino: 'Meu fundo para a viagem' },
+      de: { duracion: 'mes', puedo: [0, 1, 2, 3, 4], pausa: [0, 1, 3], pases: 1, tentacion: 0, destino: 'Mein Reisefonds' },
+      ja: { duracion: 'mes', puedo: [0, 1, 2, 3, 4], pausa: [0, 1, 3], pases: 1, tentacion: 0, destino: '旅行の積立' },
+    },
+    regla503020: {
+      en: { ingreso: 4000, reparto: '50-30-20' },
+      es: { ingreso: 1500000, reparto: '50-30-20' },
+      pt: { ingreso: 5000, reparto: '50-30-20' },
+      de: { ingreso: 3000, reparto: '50-30-20' },
+      ja: { ingreso: 300000, reparto: '50-30-20' },
+    },
+    fondoEmergencia: {
+      en: { gastos: 2500, meses: 6, ahorrado: 1000, porMes: 300 },
+      es: { gastos: 900000, meses: 6, ahorrado: 400000, porMes: 250000 },
+      pt: { gastos: 3000, meses: 6, ahorrado: 1000, porMes: 400 },
+      de: { gastos: 2000, meses: 6, ahorrado: 1000, porMes: 300 },
+      ja: { gastos: 200000, meses: 6, ahorrado: 100000, porMes: 30000 },
     },
   };
 
@@ -878,6 +1060,9 @@
       locale: form.getAttribute('data-locale') || doc.documentElement.lang || 'en-US',
       simbolo: form.getAttribute('data-simbolo') || '',
       separador: separador === null ? '' : separador,
+      sufijo: form.getAttribute('data-sufijo') || '',
+      enteros: form.getAttribute('data-enteros') === '1',
+      junto: form.getAttribute('data-junto') === '1',
     });
     var sugerencias = form.querySelector('[data-sugerencias]');
     var ejemplo = form.querySelector('[data-ejemplo]');
@@ -990,7 +1175,7 @@
     TASA_INICIAL: TASA_INICIAL,
     ANIOS_INICIAL: ANIOS_INICIAL,
     TOPE_MESES: TOPE_MESES,
-    IDS: ['horas', 'deudas', 'hormiga', 'oportunidad', 'suscripciones', 'metaAhorro', 'costoUso', 'espera', 'reglasNoComprar'],
+    IDS: ['horas', 'deudas', 'hormiga', 'oportunidad', 'suscripciones', 'metaAhorro', 'costoUso', 'espera', 'reglasNoComprar', 'regla503020', 'fondoEmergencia'],
     EJEMPLOS: EJEMPLOS,
     DEF: DEF,
     // cuentas puras
@@ -1010,6 +1195,8 @@
     metaAhorro: metaAhorro,
     costoUso: costoUso,
     espera: espera,
+    regla503020: regla503020,
+    fondoEmergencia: fondoEmergencia,
     reglasLineas: reglasLineas,
     sumarMeses: sumarMeses,
     sumarDias: sumarDias,

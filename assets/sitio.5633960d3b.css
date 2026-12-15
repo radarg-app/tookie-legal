@@ -296,6 +296,37 @@ transition: background-color var(--mov-rapido) ease, color var(--mov-rapido) eas
 .nav a:hover, .idioma:hover { background: var(--superficie-hundida); color: var(--tinta); }
 .nav a[aria-current="true"] { background: var(--primario-suave); color: var(--primario-texto); }
 .idioma .icono { width: 18px; height: 18px; }
+.idiomas { position: relative; }
+.idiomas > summary { list-style: none; cursor: pointer; }
+.idiomas > summary::-webkit-details-marker { display: none; }
+.idiomas[open] > summary { background: var(--superficie-hundida); color: var(--tinta); }
+.idiomas__lista {
+position: absolute;
+top: calc(100% + 6px);
+right: 0;
+z-index: 5;
+min-width: 168px;
+padding: 6px;
+background: var(--superficie);
+border-radius: var(--radio-tarjeta, 16px);
+box-shadow: var(--sombra-flotante);
+}
+.idiomas__opcion {
+display: flex;
+align-items: center;
+min-height: var(--toque-minimo);
+padding: 0 14px;
+border-radius: var(--radio-pildora);
+color: var(--tinta);
+font-size: 15px;
+font-weight: 600;
+text-decoration: none;
+white-space: nowrap;
+}
+.idiomas__opcion:hover { background: var(--superficie-hundida); }
+.idiomas__opcion[aria-current="true"] { background: var(--primario-suave); color: var(--primario-texto); }
+.menu__idiomas { display: flex; flex-wrap: wrap; gap: 4px var(--e-s); flex-basis: 100%; }
+.menu__idiomas .menu__idioma[aria-current="true"] { color: var(--primario-texto); }
 .encabezado__descargar { margin-left: var(--e-s); }
 .menu > summary {
 display: grid;
@@ -346,7 +377,7 @@ text-decoration: none;
 .menu__idioma .icono { width: 20px; height: 20px; }
 .menu__pie .boton { flex: 1 1 160px; }
 @media (max-width: 899px) {
-.nav, .idioma { display: none; }
+.nav, .idioma, .idiomas { display: none; }
 .encabezado__descargar { margin-left: 0; }
 }
 @media (max-width: 359px) {
