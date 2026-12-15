@@ -758,6 +758,184 @@
     return r;
   }
 
+  // ── Lote 14 (15/12/2026): seis calculadoras más (herramientas-c.cjs) ──
+
+  /**
+   * El modelo único de interés compuesto de la app (proyectarInversion de contrato.ts): capitalización mensual con
+   * la tasa mensual equivalente i = (1 + tasa)^(1/12) − 1 y aportes iguales a fin de cada mes. Sin aportes da lo
+   * mismo que capitalizar una vez por año. Devuelve { total, aportado, interes }.
+   */
+  function proyectar(capital, aporte, tasaPct, anios) {
+    var c = positivo(capital) ? capital : 0;
+    var a = positivo(aporte) ? aporte : 0;
+    var r = esNumero(tasaPct) && tasaPct > 0 ? tasaPct / 100 : 0;
+    var meses = Math.max(0, Math.min(MAX_ANIOS * 12, Math.round((esNumero(anios) ? anios : 0) * 12)));
+    var i = Math.pow(1 + r, 1 / 12) - 1;
+    var crecimiento = Math.pow(1 + r, meses / 12);
+    var parteCapital = c > 0 ? c * crecimiento : 0;
+    var parteAportes = a > 0 && meses > 0 ? (i > 0 ? (a * (crecimiento - 1)) / i : a * meses) : 0;
+    var total = saturar(parteCapital + parteAportes);
+    var aportado = saturar(c + a * meses);
+    return { total: total, aportado: aportado, interes: Math.max(0, saturar(total - aportado)) };
+  }
+
+  /** F.12 · Interés compuesto. e = { capital, aporte (por mes), tasa (% anual, 0 a 100), anios (1 a 100) }. */
+  function interesCompuesto(e) {
+    var capital = positivo(e.capital) ? e.capital : 0;
+    var aporte = positivo(e.aporte) ? e.aporte : 0;
+    if (!capital && !aporte) return null;
+    var anios = esNumero(e.anios) ? Math.min(MAX_ANIOS, Math.max(1, Math.round(e.anios))) : ANIOS_INICIAL;
+    var tasa = esNumero(e.tasa) && e.tasa >= 0 ? Math.min(100, e.tasa) : TASA_INICIAL;
+    var p = proyectar(capital, aporte, tasa, anios);
+    var plazos = [10, 20, 30, 40];
+    var tabla = [];
+    for (var k = 0; k < plazos.length; k += 1) tabla.push({ anios: plazos[k], valor: proyectar(capital, aporte, tasa, plazos[k]).total });
+    return {
+      capital: capital,
+      aporte: aporte,
+      anios: anios,
+      tasa: tasa,
+      total: p.total,
+      aportado: p.aportado,
+      interes: p.interes,
+      parteInteres: p.total > 0 ? saturar((p.interes / p.total) * 100) : 0,
+      tabla: tabla,
+    };
+  }
+
+  /**
+   * F.13 · De sueldo a valor hora. e = { sueldo, cada: 'anio'|'mes', horas (por semana), viaje? (horas por semana) }.
+   * Año de 52 semanas: con 40 horas son 2.080 horas, y por mes da lo mismo que la app (sueldo / 173,33).
+   */
+  function sueldoHora(e) {
+    if (!positivo(e.sueldo) || !positivo(e.horas)) return null;
+    var horas = Math.min(168, e.horas);
+    var viaje = positivo(e.viaje) ? Math.min(168, e.viaje) : 0;
+    var cada = e.cada === 'mes' ? 'mes' : 'anio';
+    var anual = saturar(cada === 'mes' ? e.sueldo * 12 : e.sueldo);
+    var porHora = saturar(anual / (horas * 52));
+    var real = viaje > 0 ? saturar(anual / ((horas + viaje) * 52)) : null;
+    return {
+      cada: cada,
+      horas: horas,
+      viaje: viaje,
+      porHora: porHora,
+      porSemana: saturar(anual / 52),
+      porMes: saturar(anual / 12),
+      porAnio: anual,
+      horasAnio: horas * 52,
+      real: real,
+      menos: real === null ? null : saturar(porHora - real),
+    };
+  }
+
+  /**
+   * F.14 · ¿Cuánto alquiler? La regla del 30 % (la medida federal de EE. UU.: pagar más del 30 % del ingreso es
+   * «cost burdened» y más del 50 %, «severely»). e = { ingreso (por mes), alquiler?, deposito (meses, 0 a 3), otros? }.
+   */
+  function alquiler(e) {
+    if (!positivo(e.ingreso)) return null;
+    var ingreso = e.ingreso;
+    var renta = positivo(e.alquiler) ? e.alquiler : null;
+    var deposito = esNumero(e.deposito) ? Math.min(3, Math.max(0, Math.round(e.deposito))) : 1;
+    var otros = positivo(e.otros) ? e.otros : 0;
+    var base = renta === null ? saturar(ingreso * 0.3) : renta;
+    var pct = renta === null ? null : saturar((renta / ingreso) * 100);
+    return {
+      tope: saturar(ingreso * 0.3),
+      desde: saturar(ingreso * 0.25),
+      hasta: saturar(ingreso * 0.35),
+      alquiler: renta,
+      pct: pct,
+      nivel: pct === null ? null : pct <= 30 + 1e-9 ? 'dentro' : pct <= 50 + 1e-9 ? 'carga' : 'severa',
+      deposito: deposito,
+      otros: otros,
+      mudanza: saturar(base + base * deposito + otros),
+    };
+  }
+
+  /** Las filas fijas de la calculadora de patrimonio neto (son también las claves de sus etiquetas). */
+  var ACTIVOS = ['aEfectivo', 'aAhorro', 'aInversiones', 'aCasa', 'aAuto', 'aOtros'];
+  var PASIVOS = ['dHipoteca', 'dAuto', 'dPrestamos', 'dTarjetas', 'dOtras'];
+
+  function sumaPositivos(lista) {
+    var total = 0;
+    var alguno = false;
+    for (var i = 0; i < (lista || []).length; i += 1) {
+      if (positivo(lista[i])) {
+        total += lista[i];
+        alguno = true;
+      }
+    }
+    return { total: saturar(total), alguno: alguno };
+  }
+
+  /** F.15 · Patrimonio neto: lo que tenés menos lo que debés. e = { activos: [números], deudas: [números] }. */
+  function patrimonioNeto(e) {
+    var a = sumaPositivos(e && e.activos);
+    var d = sumaPositivos(e && e.deudas);
+    if (!a.alguno && !d.alguno) return null;
+    var neto = saturar(a.total - d.total);
+    return {
+      activos: a.total,
+      deudas: d.total,
+      neto: neto,
+      negativo: neto < -CERO,
+      deudaSobreActivos: a.total > 0 && d.total > 0 ? saturar((d.total / a.total) * 100) : null,
+    };
+  }
+
+  /** F.16 · Tasa de ahorro. e = { ingreso (por mes, después de impuestos), ahorro (lo que separás por mes), objetivo (%) }. */
+  function tasaAhorro(e) {
+    if (!positivo(e.ingreso) || !esNumero(e.ahorro) || e.ahorro < 0) return null;
+    var objetivo = esNumero(e.objetivo) && e.objetivo > 0 ? Math.min(100, e.objetivo) : 20;
+    var necesario = saturar((e.ingreso * objetivo) / 100);
+    return {
+      tasa: saturar((e.ahorro / e.ingreso) * 100),
+      objetivo: objetivo,
+      necesario: necesario,
+      falta: Math.max(0, saturar(necesario - e.ahorro)),
+      sobra: Math.max(0, saturar(e.ahorro - necesario)),
+      porAnio: saturar(e.ahorro * 12),
+    };
+  }
+
+  /** Las categorías fijas del presupuesto mensual, con su parte de la regla 50/30/20 (las claves son también las etiquetas). */
+  var CATEGORIAS_PRESUPUESTO = {
+    necesidades: ['cVivienda', 'cServicios', 'cSuper', 'cTransporte', 'cSeguros', 'cDeudas'],
+    gustos: ['cSalidas', 'cSuscripciones', 'cCompras', 'cOtros'],
+    ahorro: ['cAhorro'],
+  };
+  var PARTES_PRESUPUESTO = ['necesidades', 'gustos', 'ahorro'];
+  var REFERENCIA_503020 = { necesidades: 50, gustos: 30, ahorro: 20 };
+
+  /** F.17 · Presupuesto mensual. e = { ingreso, gastos: { cVivienda: n, … } }. */
+  function presupuestoMensual(e) {
+    if (!positivo(e.ingreso)) return null;
+    var gastos = (e && e.gastos) || {};
+    var partes = {};
+    var total = 0;
+    for (var p = 0; p < PARTES_PRESUPUESTO.length; p += 1) {
+      var parte = PARTES_PRESUPUESTO[p];
+      var claves = CATEGORIAS_PRESUPUESTO[parte];
+      var suma = 0;
+      for (var k = 0; k < claves.length; k += 1) if (positivo(gastos[claves[k]])) suma += gastos[claves[k]];
+      suma = saturar(suma);
+      total += suma;
+      partes[parte] = { monto: suma, pct: saturar((suma / e.ingreso) * 100), referencia: saturar((e.ingreso * REFERENCIA_503020[parte]) / 100), pctReferencia: REFERENCIA_503020[parte] };
+    }
+    total = saturar(total);
+    var resto = saturar(e.ingreso - total);
+    return {
+      ingreso: e.ingreso,
+      total: total,
+      pctTotal: saturar((total / e.ingreso) * 100),
+      resto: resto,
+      estado: Math.abs(resto) < CERO ? 'justo' : resto > 0 ? 'sobra' : 'falta',
+      partes: partes,
+    };
+  }
+
   /** F.9 · Las reglas del reto de no comprar, como renglones de texto. */
   function reglasLineas(e, T, F, hoy) {
     var L = [];
@@ -845,6 +1023,136 @@
         }
       }
       html += linea('nota', esc(T.esenciales));
+      return html;
+    },
+  };
+
+  DEF.interesCompuesto = {
+    estado: function (v, F) {
+      var tasa = F.leer(v.tasa);
+      return { capital: F.leer(v.capital), aporte: F.leer(v.aporte), tasa: esNumero(tasa) ? tasa : TASA_INICIAL, anios: F.leer(v.anios) };
+    },
+    calcular: interesCompuesto,
+    vista: function (e, T, F) {
+      var r = interesCompuesto(e);
+      if (!r) return vacio(T);
+      var html = linea('principal', frase(r.anios === 1 && T.rTotalUno ? T.rTotalUno : T.rTotal, { anios: F.numero(r.anios), monto: F.monto(r.total) }));
+      html += linea('', frase(T.rAportado, { monto: F.monto(r.aportado) }));
+      html += linea('', frase(T.rInteres, { monto: F.monto(r.interes), n: F.numero(r.parteInteres) }));
+      html += linea('titulo', esc(T.tablaTitulo));
+      for (var i = 0; i < r.tabla.length; i += 1) html += linea('item', frase(T.fila, { anios: F.numero(r.tabla[i].anios), monto: F.monto(r.tabla[i].valor) }));
+      html += linea('nota', frase(T.supuesto, { tasa: F.numero(r.tasa, 2) }) + ' ' + esc(T.mensual));
+      return html;
+    },
+  };
+
+  DEF.sueldoHora = {
+    estado: function (v, F) {
+      return { sueldo: F.leer(v.sueldo), cada: v.cada === 'mes' ? 'mes' : 'anio', horas: F.leer(v.horasSemana), viaje: F.leer(v.viaje) };
+    },
+    calcular: sueldoHora,
+    vista: function (e, T, F) {
+      var r = sueldoHora(e);
+      if (!r) return vacio(T);
+      var html = linea('principal', frase(T.rHora, { monto: F.monto(r.porHora) }));
+      html += linea('', frase(T.rSemana, { monto: F.monto(r.porSemana) }));
+      html += linea('', frase(r.cada === 'mes' ? T.rAnio : T.rMes, { monto: F.monto(r.cada === 'mes' ? r.porAnio : r.porMes) }));
+      if (r.real !== null) {
+        html += linea('', frase(T.rReal, { horas: F.numero(r.viaje, 1), monto: F.monto(r.real) }));
+        html += linea('', frase(T.rMenos, { monto: F.monto(r.menos) }));
+      }
+      html += linea('nota', frase(T.supuestoHoras, { horas: F.numero(r.horasAnio) }));
+      return html;
+    },
+  };
+
+  DEF.alquiler = {
+    estado: function (v, F) {
+      var deposito = Number(v.deposito);
+      return { ingreso: F.leer(v.ingreso), alquiler: F.leer(v.alquiler), deposito: [0, 1, 2, 3].indexOf(deposito) >= 0 ? deposito : 1, otros: F.leer(v.otros) };
+    },
+    calcular: alquiler,
+    vista: function (e, T, F) {
+      var r = alquiler(e);
+      if (!r) return vacio(T);
+      var html = linea('principal', frase(T.rTope, { monto: F.monto(r.tope) }));
+      html += linea('', frase(T.rRango, { desde: F.monto(r.desde), hasta: F.monto(r.hasta) }));
+      if (r.alquiler !== null) {
+        var datos = { monto: F.monto(r.alquiler), n: F.numero(r.pct, 1) };
+        if (r.nivel === 'dentro') html += linea('bien', frase(T.rDentro, datos));
+        else html += linea('', frase(r.nivel === 'carga' ? T.rCarga : T.rSevera, datos));
+      }
+      html += linea('', frase(r.alquiler !== null ? T.rMudanza : T.rMudanzaTope, { monto: F.monto(r.mudanza) }));
+      html += linea('nota', esc(T.bruto));
+      return html;
+    },
+  };
+
+  DEF.patrimonioNeto = {
+    estado: function (v, F) {
+      var activos = [];
+      var deudas = [];
+      for (var i = 0; i < ACTIVOS.length; i += 1) activos.push(F.leer(v[ACTIVOS[i]]));
+      for (var k = 0; k < PASIVOS.length; k += 1) deudas.push(F.leer(v[PASIVOS[k]]));
+      return { activos: activos, deudas: deudas };
+    },
+    calcular: patrimonioNeto,
+    vista: function (e, T, F) {
+      var r = patrimonioNeto(e);
+      if (!r) return vacio(T);
+      var html = r.negativo ? linea('principal', frase(T.rNegativo, { monto: F.monto(Math.abs(r.neto)) })) : linea('principal', frase(T.rNeto, { monto: F.monto(Math.max(0, r.neto)) }));
+      html += linea('', frase(T.rTenes, { monto: F.monto(r.activos) }));
+      html += linea('', frase(T.rDebes, { monto: F.monto(r.deudas) }));
+      if (r.deudaSobreActivos !== null) html += linea('', frase(T.rRelacion, { n: F.numero(r.deudaSobreActivos) }));
+      html += linea('nota', esc(T.valores));
+      return html;
+    },
+  };
+
+  DEF.tasaAhorro = {
+    estado: function (v, F) {
+      var objetivo = Number(v.objetivo);
+      return { ingreso: F.leer(v.ingreso), ahorro: F.leer(v.ahorro), objetivo: [10, 15, 20, 25].indexOf(objetivo) >= 0 ? objetivo : 20 };
+    },
+    calcular: tasaAhorro,
+    vista: function (e, T, F) {
+      var r = tasaAhorro(e);
+      if (!r) return vacio(T);
+      var html = linea('principal', frase(T.rTasa, { n: F.numero(r.tasa, 1) }));
+      html += linea('', frase(T.rObjetivo, { n: F.numero(r.objetivo), monto: F.monto(r.necesario) }));
+      if (r.falta >= CERO) html += linea('', frase(T.rFalta, { monto: F.monto(r.falta) }));
+      else if (r.sobra >= CERO) html += linea('bien', frase(T.rSobra, { monto: F.monto(r.sobra) }));
+      else html += linea('bien', esc(T.rJusto));
+      html += linea('', frase(T.rAnio, { monto: F.monto(r.porAnio) }));
+      html += linea('nota', esc(T.queCuenta));
+      return html;
+    },
+  };
+
+  DEF.presupuestoMensual = {
+    estado: function (v, F) {
+      var gastos = {};
+      for (var p = 0; p < PARTES_PRESUPUESTO.length; p += 1) {
+        var claves = CATEGORIAS_PRESUPUESTO[PARTES_PRESUPUESTO[p]];
+        for (var k = 0; k < claves.length; k += 1) gastos[claves[k]] = F.leer(v[claves[k]]);
+      }
+      return { ingreso: F.leer(v.ingreso), gastos: gastos };
+    },
+    calcular: presupuestoMensual,
+    vista: function (e, T, F) {
+      var r = presupuestoMensual(e);
+      if (!r) return vacio(T);
+      var html;
+      if (r.estado === 'justo') html = linea('principal', esc(T.rJusto));
+      else html = linea('principal', frase(r.estado === 'sobra' ? T.rSobra : T.rFalta, { monto: F.monto(Math.abs(r.resto)) }));
+      html += linea('', frase(T.rTotal, { monto: F.monto(r.total), n: F.numero(r.pctTotal) }));
+      html += linea('titulo', esc(T.tituloReparto));
+      var nombres = { necesidades: T.gNecesidades, gustos: T.gGustos, ahorro: T.gAhorro };
+      for (var p = 0; p < PARTES_PRESUPUESTO.length; p += 1) {
+        var parte = r.partes[PARTES_PRESUPUESTO[p]];
+        html += linea('item', frase(T.rParte, { nombre: nombres[PARTES_PRESUPUESTO[p]], monto: F.monto(parte.monto), n: F.numero(parte.pct), ref: F.monto(parte.referencia) }));
+      }
+      html += linea('nota', esc(r.estado === 'falta' ? T.guiaFalta : T.guiaSobra));
       return html;
     },
   };
@@ -1026,6 +1334,50 @@
       de: { gastos: 2000, meses: 6, ahorrado: 1000, porMes: 300 },
       ja: { gastos: 200000, meses: 6, ahorrado: 100000, porMes: 30000 },
     },
+    // Lote 14 (herramientas-c.cjs). Portugués, alemán y japonés: montos locales razonables; los porcentajes de
+    // cada ejemplo son los del inglés salvo donde lo dice (el depósito del alquiler sigue la costumbre del país).
+    interesCompuesto: {
+      en: { capital: 1000, aporte: 100, tasa: 7, anios: 20 },
+      es: { capital: 1000000, aporte: 100000, tasa: 7, anios: 20 },
+      pt: { capital: 5000, aporte: 500, tasa: 7, anios: 20 },
+      de: { capital: 1000, aporte: 100, tasa: 7, anios: 20 },
+      ja: { capital: 150000, aporte: 15000, tasa: 7, anios: 20 },
+    },
+    sueldoHora: {
+      en: { sueldo: 52000, cada: 'anio', horas: 40, viaje: 5 },
+      es: { sueldo: 1560000, cada: 'mes', horas: 40, viaje: 10 },
+      pt: { sueldo: 4160, cada: 'mes', horas: 40, viaje: 5 },
+      de: { sueldo: 52000, cada: 'anio', horas: 40, viaje: 5 },
+      ja: { sueldo: 7800000, cada: 'anio', horas: 40, viaje: 5 },
+    },
+    alquiler: {
+      en: { ingreso: 5000, alquiler: 1400, deposito: 1, otros: 600 },
+      es: { ingreso: 2000000, alquiler: 550000, deposito: 1, otros: 400000 },
+      pt: { ingreso: 8000, alquiler: 2240, deposito: 3, otros: 1000 },
+      de: { ingreso: 4000, alquiler: 1120, deposito: 3, otros: 500 },
+      ja: { ingreso: 400000, alquiler: 112000, deposito: 1, otros: 224000 },
+    },
+    patrimonioNeto: {
+      en: { aEfectivo: 2500, aAhorro: 8000, aInversiones: 15000, aAuto: 9000, dAuto: 6000, dPrestamos: 18000, dTarjetas: 1200 },
+      es: { aEfectivo: 800000, aAhorro: 3500000, aAuto: 12000000, dPrestamos: 1800000, dTarjetas: 450000 },
+      pt: { aEfectivo: 12500, aAhorro: 40000, aInversiones: 75000, aAuto: 45000, dAuto: 30000, dPrestamos: 90000, dTarjetas: 6000 },
+      de: { aEfectivo: 2500, aAhorro: 8000, aInversiones: 15000, aAuto: 9000, dAuto: 6000, dPrestamos: 18000, dTarjetas: 1200 },
+      ja: { aEfectivo: 375000, aAhorro: 1200000, aInversiones: 2250000, aAuto: 1350000, dAuto: 900000, dPrestamos: 2700000, dTarjetas: 180000 },
+    },
+    tasaAhorro: {
+      en: { ingreso: 4000, ahorro: 400, objetivo: 20 },
+      es: { ingreso: 1500000, ahorro: 150000, objetivo: 20 },
+      pt: { ingreso: 5000, ahorro: 500, objetivo: 20 },
+      de: { ingreso: 3000, ahorro: 300, objetivo: 20 },
+      ja: { ingreso: 300000, ahorro: 30000, objetivo: 20 },
+    },
+    presupuestoMensual: {
+      en: { ingreso: 4000, gastos: { cVivienda: 1200, cServicios: 150, cSuper: 450, cTransporte: 200, cSeguros: 100, cDeudas: 100, cSalidas: 300, cSuscripciones: 100, cCompras: 250, cOtros: 150, cAhorro: 600 } },
+      es: { ingreso: 1500000, gastos: { cVivienda: 450000, cServicios: 55000, cSuper: 200000, cTransporte: 40000, cSeguros: 50000, cDeudas: 30000, cSalidas: 120000, cSuscripciones: 30000, cCompras: 100000, cOtros: 50000, cAhorro: 225000 } },
+      pt: { ingreso: 5000, gastos: { cVivienda: 1500, cServicios: 200, cSuper: 550, cTransporte: 250, cSeguros: 120, cDeudas: 130, cSalidas: 375, cSuscripciones: 125, cCompras: 300, cOtros: 200, cAhorro: 750 } },
+      de: { ingreso: 3000, gastos: { cVivienda: 900, cServicios: 120, cSuper: 330, cTransporte: 150, cSeguros: 75, cDeudas: 75, cSalidas: 225, cSuscripciones: 75, cCompras: 190, cOtros: 110, cAhorro: 450 } },
+      ja: { ingreso: 300000, gastos: { cVivienda: 90000, cServicios: 12000, cSuper: 33000, cTransporte: 15000, cSeguros: 7500, cDeudas: 7500, cSalidas: 22500, cSuscripciones: 7500, cCompras: 19000, cOtros: 11000, cAhorro: 45000 } },
+    },
   };
 
   // ───────────────────────────── En el navegador ─────────────────────────────
@@ -1175,7 +1527,7 @@
     TASA_INICIAL: TASA_INICIAL,
     ANIOS_INICIAL: ANIOS_INICIAL,
     TOPE_MESES: TOPE_MESES,
-    IDS: ['horas', 'deudas', 'hormiga', 'oportunidad', 'suscripciones', 'metaAhorro', 'costoUso', 'espera', 'reglasNoComprar', 'regla503020', 'fondoEmergencia'],
+    IDS: ['horas', 'deudas', 'hormiga', 'oportunidad', 'suscripciones', 'metaAhorro', 'costoUso', 'espera', 'reglasNoComprar', 'regla503020', 'fondoEmergencia', 'interesCompuesto', 'sueldoHora', 'alquiler', 'patrimonioNeto', 'tasaAhorro', 'presupuestoMensual'],
     EJEMPLOS: EJEMPLOS,
     DEF: DEF,
     // cuentas puras
@@ -1197,6 +1549,16 @@
     espera: espera,
     regla503020: regla503020,
     fondoEmergencia: fondoEmergencia,
+    proyectar: proyectar,
+    interesCompuesto: interesCompuesto,
+    sueldoHora: sueldoHora,
+    alquiler: alquiler,
+    patrimonioNeto: patrimonioNeto,
+    tasaAhorro: tasaAhorro,
+    presupuestoMensual: presupuestoMensual,
+    ACTIVOS: ACTIVOS,
+    PASIVOS: PASIVOS,
+    CATEGORIAS_PRESUPUESTO: CATEGORIAS_PRESUPUESTO,
     reglasLineas: reglasLineas,
     sumarMeses: sumarMeses,
     sumarDias: sumarDias,
