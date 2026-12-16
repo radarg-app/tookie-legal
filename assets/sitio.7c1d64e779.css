@@ -1455,6 +1455,7 @@ transition: background-color var(--mov-rapido) ease;
 }
 .red:hover { background: var(--superficie-hundida); }
 .red .icono { width: 20px; height: 20px; }
+.pie__insignias { display: flex; margin-top: var(--e-l); }
 .pie__base { margin-top: var(--e-xxxl); font-size: 14px; color: var(--tinta-tenue); }
 .pie__base p { padding-top: var(--e-xl); border-top: 1px solid var(--borde); }
 @media (min-width: 900px) {
@@ -1631,6 +1632,7 @@ button.enlace:hover { text-decoration-thickness: 2px; }
 .insignia-lanzamiento { --alto-insignia: 36px; display: block; flex: none; }
 .insignia-lanzamiento a { display: block; padding-block: 4px; }
 .insignia-lanzamiento img { display: block; width: auto; max-width: none; height: var(--alto-insignia); }
+.insignia-lanzamiento--producthunt img { aspect-ratio: 250 / 54; }
 .insignia-lanzamiento--digivated img { aspect-ratio: 250 / 54; }
 .insignia-lanzamiento--roulette img { aspect-ratio: 216 / 56; }
 @media (min-width: 960px) {
@@ -1748,7 +1750,7 @@ transition: transform 150ms ease, visibility 0s linear 150ms;
 .con-barra-fija body { padding-bottom: calc(64px + env(safe-area-inset-bottom)); }
 }
 @media print {
-.barra-fija, .captacion, .llamada, .cierre__insignias, .heroe__prueba { display: none !important; }
+.barra-fija, .captacion, .llamada, .cierre__insignias, .heroe__prueba, .pie__insignias { display: none !important; }
 }
 @keyframes subir { from { opacity: 0; transform: translateY(26px); } }
 @keyframes saltito { 40% { transform: scale(1.08); } }

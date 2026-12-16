@@ -685,7 +685,7 @@ support@tookieapps.com
 
 URL: https://tookieapps.com/privacidad.html#en
 
-Last updated: December 14, 2026
+Last updated: December 16, 2026
 
 This policy explains what data the Tookie app (“the app”) handles, what it is used for and who it is shared with. The app is developed and operated by Santino Castrataro (“we”, “us”). It also explains what happens when you visit this website (section 14). If you have any questions, write to us at support@tookieapps.com.
 
@@ -859,7 +859,7 @@ The app is not directed at children under 13, and we do not knowingly collect da
 
 ## 14. This website
 
-This website does not use cookies or any third-party analytics or advertising tools, and it does not load anything from other websites except two images: the “Featured on Digivated” and “Find us on Launch Roulette” badges on the home page, next to the App Store button, which are requested from digivated.com and launchroulette.io, so those sites can see your visit (IP address and browser) under their own policies. The fonts, all other images and Nara’s animations are served from the site itself. Whatever you type in the calculator on the home page is worked out in your browser and is not sent anywhere.
+This website does not use cookies or any third-party analytics or advertising tools, and it does not load anything from other websites except three images: the “Find us on Product Hunt”, “Featured on Digivated” and “Find us on Launch Roulette” badges next to the App Store button (the Product Hunt one also at the bottom of every page), which are requested from producthunt.com, digivated.com and launchroulette.io, so those sites can see your visit (IP address and browser) under their own policies. The fonts, all other images and Nara’s animations are served from the site itself. Whatever you type in the calculator on the home page is worked out in your browser and is not sent anywhere.
 
 To know how many people visit the site, each visit sends a notice to our server (Supabase) with the page you opened, its language, your browser’s time zone (for example, “America/New_York”), whether you came from a phone or a computer, and the website you came from (only its address, for example “linkedin.com”). We do not store your IP address or anything that identifies you, and it is not linked to your app account. So the same visit is not counted twice, your browser keeps a marker that is deleted automatically when you close the tab. If you tap the App Store button, the same kind of notice is sent, also saying which part of the page the button was on; we don’t know whether you then download the app.
 
@@ -884,7 +884,7 @@ support@tookieapps.com
 
 Dirección: https://tookieapps.com/privacidad.html#es
 
-Última actualización: 14 de diciembre de 2026
+Última actualización: 16 de diciembre de 2026
 
 Esta política explica qué datos maneja la aplicación Tookie (“la app”), para qué los usa y con quién se comparten. La app la desarrolla y opera Santino Castrataro (“nosotros”). También explica qué pasa cuando visitás este sitio web (sección 14). Si tenés dudas, escribinos a support@tookieapps.com.
 
@@ -1058,7 +1058,7 @@ La app no está dirigida a menores de 13 años y no recopilamos deliberadamente 
 
 ## 14. Este sitio web
 
-Este sitio no usa cookies ni herramientas de analítica o de publicidad de otras empresas, y no carga nada de otros sitios, salvo dos imágenes: las insignias «Featured on Digivated» y «Find us on Launch Roulette» de la página de inicio, junto al botón de la App Store, que se piden a digivated.com y a launchroulette.io, por lo que esos sitios pueden ver tu visita (dirección IP y navegador) según sus propias políticas. Las fuentes, las demás imágenes y las animaciones de Nara se sirven desde el propio sitio. Lo que escribís en la calculadora de la página de inicio se calcula en tu navegador y no se envía a ningún lado.
+Este sitio no usa cookies ni herramientas de analítica o de publicidad de otras empresas, y no carga nada de otros sitios, salvo tres imágenes: las insignias «Find us on Product Hunt», «Featured on Digivated» y «Find us on Launch Roulette», junto al botón de la App Store (la de Product Hunt, además, al pie de todas las páginas), que se piden a producthunt.com, a digivated.com y a launchroulette.io, por lo que esos sitios pueden ver tu visita (dirección IP y navegador) según sus propias políticas. Las fuentes, las demás imágenes y las animaciones de Nara se sirven desde el propio sitio. Lo que escribís en la calculadora de la página de inicio se calcula en tu navegador y no se envía a ningún lado.
 
 Para saber cuánta gente visita el sitio, cada visita manda un aviso a nuestro servidor (Supabase) con la página que abriste, su idioma, la zona horaria de tu navegador (por ejemplo, “America/Buenos_Aires”), si entraste desde un celular o una computadora y el sitio desde el que llegaste (solo su dirección, por ejemplo “linkedin.com”). No guardamos tu dirección IP ni nada que te identifique, y no se cruza con tu cuenta de la app. Para no contar dos veces la misma visita, tu navegador guarda una marca que se borra sola al cerrar la pestaña. Si tocás el botón de la App Store, se manda un aviso igual, que además dice en qué parte de la página estaba el botón; no sabemos si después bajás la app.
 
@@ -2374,7 +2374,7 @@ Profile → Delete account erases your account and your data. It is permanent. O
 ### This website
 
 - No cookies, and no third-party analytics or ads.
-- Two external images. The only things loaded from other sites are the two launch badges, from Digivated and Launch Roulette. Those sites can see that the page was visited.
+- Three external images. The only things loaded from other sites are the three launch badges, from Product Hunt, Digivated and Launch Roulette. Those sites can see that the page was visited.
 - Each visit sends an anonymous notice to Tookie’s server: the page, the language, the time zone, whether it was a phone or a computer and the referring site. Tapping the App Store button sends the same kind of notice. No IP address is stored.
 - The launch waitlist stored your email, the page language and the referring site. The email is used only to tell you Tookie is out, it is not shared, and it is deleted afterwards.
 - The calculators run in your browser and send nothing.
@@ -17420,7 +17420,7 @@ Perfil → Eliminar cuenta borra tu cuenta y tus datos. Es definitivo. Algo para
 ### Este sitio web
 
 - Sin cookies, y sin herramientas de medición ni publicidad de terceros.
-- Dos imágenes externas. Lo único que se carga desde otros sitios son las dos insignias de lanzamiento, de Digivated y de Launch Roulette. Esos sitios pueden ver que la página fue visitada.
+- Tres imágenes externas. Lo único que se carga desde otros sitios son las tres insignias de lanzamiento, de Product Hunt, de Digivated y de Launch Roulette. Esos sitios pueden ver que la página fue visitada.
 - Cada visita envía un aviso anónimo al servidor de Tookie: la página, el idioma, la zona horaria, si fue desde un teléfono o una computadora y el sitio desde el que llegaste. Tocar el botón del App Store envía un aviso igual. No se guarda la dirección IP.
 - La lista de espera del lanzamiento guardó tu correo, el idioma de la página y el sitio desde el que llegaste. El correo se usa solo para avisarte que Tookie salió, no se comparte y después se borra.
 - Las calculadoras funcionan en tu navegador y no envían nada.
