@@ -14,6 +14,8 @@
 //  10. Barra fija del teléfono (solo la portada).
 //  11. El eco de la calculadora: el cierre y la barra repiten el número de horas de la persona.
 //  12. Aviso al tocar el botón del App Store (14/12/2026): una señal a la función `visita-web`.
+//  13. Aviso de lo que hace la gente (16/12/2026): pasar a otra página, usar una calculadora, abrir una pregunta,
+//      llegar al final, cambiar de idioma o abrir un link; una señal a la función `visita-web` por cada cosa.
 //      Con "Reducir movimiento" (o sin IntersectionObserver) no se anima nada: todo se ve de entrada.
 (function () {
   'use strict';
@@ -135,7 +137,11 @@
     // unidades pegadas ("4時間16分").
     var sufijo = dato('sufijo', '');
     var enteros = dato('enteros', '') === '1';
-    var esp = dato('junto', '') === '1' ? '' : ' ';
+    // data-junto="1": todo pegado ("4時間16分"); "2": la unidad pegada a la cifra y un espacio entre las horas y los
+    // minutos ("4시간 16분").
+    var junto = dato('junto', '');
+    var esp = junto === '1' || junto === '2' ? '' : ' ';
+    var entre = junto === '1' ? '' : ' ';
     var uHora = dato('u-hora', 'h');
     var uMinuto = dato('u-minuto', 'min');
     var uMenos = dato('u-menos', '< 1 ' + uMinuto);
@@ -189,7 +195,7 @@
         h += 1;
         min = 0;
       }
-      return min > 0 ? entero.format(h) + esp + uHora + esp + min + esp + uMinuto : entero.format(h) + esp + uHora;
+      return min > 0 ? entero.format(h) + esp + uHora + entre + min + esp + uMinuto : entero.format(h) + esp + uHora;
     };
 
     var monto = function (valor) {
@@ -515,7 +521,7 @@
         }
         var datos = {
           pagina: location.pathname,
-          idioma: (raiz.lang || '').indexOf('es') === 0 ? 'es' : 'en',
+          idioma: (raiz.lang || 'en').slice(0, 2).toLowerCase(),
           zona: zona,
           celular: /Mobi|iPhone|iPad|Android/i.test(navigator.userAgent),
           origen: origen,
@@ -940,7 +946,7 @@
           var datos = {
             evento: 'app-store',
             pagina: location.pathname,
-            idioma: (raiz.lang || '').indexOf('es') === 0 ? 'es' : 'en',
+            idioma: (raiz.lang || 'en').slice(0, 2).toLowerCase(),
             zona: zona,
             celular: /Mobi|iPhone|iPad|Android/i.test(navigator.userAgent),
             origen: origen,
@@ -950,6 +956,120 @@
         } catch (error) {
           /* sin aviso, el link abre el App Store igual */
         }
+      },
+      true,
+    );
+  })();
+  // 13. Aviso de lo que hace la gente (16/12/2026, pedido de Santi; docs/AVISO_VISITAS_WEB.md) -------------
+  // Santi pidió que la web le avise «cuando alguien entra o hace algo». Entrar lo avisa el §7 y el botón del
+  // App Store el §12; esto manda, a la misma función `visita-web` y con los mismos datos que una visita
+  // (`evento: 'accion'`), cada una de estas cosas, una vez por página:
+  //   pagina       pasó a otra página de la web en la misma pestaña (detalle: la página de antes)
+  //   calculadora  tocó un campo de una calculadora (detalle: cuál; NUNCA lo que escribió)
+  //   pregunta     abrió una pregunta frecuente de la portada (detalle: la pregunta)
+  //   final        llegó al final de la página
+  //   idioma       eligió otro idioma (detalle: el código)
+  //   enlace       abrió un link a otro sitio, como un estudio (detalle: solo el dominio)
+  // Solo en tookieapps.com y no con ?no-contar=1. Los avisos le llegan a Santi agrupados.
+  (function () {
+    var destino = raiz.getAttribute('data-visitas');
+    var host = location.hostname;
+    if (!destino || (host !== 'tookieapps.com' && host !== 'www.tookieapps.com')) return;
+    if (navigator.webdriver || !navigator.sendBeacon) return;
+    var anterior = '';
+    try {
+      if (localStorage.getItem('tookie-no-contar') === '1') return;
+      anterior = sessionStorage.getItem('tookie-pagina') || '';
+      sessionStorage.setItem('tookie-pagina', location.pathname);
+    } catch (error) {
+      return;
+    }
+    var hechas = {};
+    var avisar = function (accion, detalle) {
+      var clave = accion + '|' + (detalle || '');
+      if (hechas[clave]) return;
+      hechas[clave] = true;
+      try {
+        var zona = '';
+        try {
+          zona = Intl.DateTimeFormat().resolvedOptions().timeZone || '';
+        } catch (error) {
+          zona = '';
+        }
+        var datos = {
+          evento: 'accion',
+          accion: accion,
+          detalle: detalle || '',
+          pagina: location.pathname,
+          idioma: (raiz.lang || 'en').slice(0, 2).toLowerCase(),
+          zona: zona,
+          celular: /Mobi|iPhone|iPad|Android/i.test(navigator.userAgent),
+          origen: sessionStorage.getItem('tookie-origen') || '',
+        };
+        navigator.sendBeacon(destino, new Blob([JSON.stringify(datos)], { type: 'text/plain' }));
+      } catch (error) {
+        /* sin aviso, la página sigue igual */
+      }
+    };
+    // Pasó a otra página de la web en la misma pestaña (la primera ya la avisó el §7). Recargar no cuenta.
+    if (anterior && anterior !== location.pathname) {
+      var alVerla = function () {
+        if (document.visibilityState !== 'visible') return;
+        document.removeEventListener('visibilitychange', alVerla);
+        avisar('pagina', anterior);
+      };
+      if (document.visibilityState === 'visible') alVerla();
+      else document.addEventListener('visibilitychange', alVerla);
+    }
+    // Usó una calculadora: el primer campo que toca en cada una. Lo que escribe no sale del navegador.
+    var alUsar = function (e) {
+      var form = e.target && e.target.closest ? e.target.closest('form[data-herramienta], form[data-calculadora]') : null;
+      if (!form) return;
+      avisar('calculadora', form.getAttribute('data-herramienta') || 'loCompro');
+    };
+    document.addEventListener('input', alUsar, true);
+    document.addEventListener('change', alUsar, true);
+    // Abrió una pregunta frecuente de la portada (en las subpáginas las respuestas ya están abiertas).
+    lista('details.pregunta').forEach(function (d) {
+      d.addEventListener('toggle', function () {
+        if (!d.open) return;
+        var s = d.querySelector('summary');
+        avisar('pregunta', s ? (s.textContent || '').replace(/\s+/g, ' ').trim().slice(0, 120) : '');
+      });
+    });
+    // Llegó al final de la página: el pie se ve en pantalla.
+    var pie = document.querySelector('footer');
+    if (pie && 'IntersectionObserver' in window) {
+      var mirar = new IntersectionObserver(function (entradas) {
+        entradas.forEach(function (en) {
+          if (!en.isIntersecting) return;
+          mirar.disconnect();
+          avisar('final', '');
+        });
+      });
+      mirar.observe(pie);
+    }
+    // Eligió otro idioma o abrió un link a otro sitio (el App Store lo avisa el §12).
+    document.addEventListener(
+      'click',
+      function (e) {
+        var a = e.target && e.target.closest ? e.target.closest('a[href]') : null;
+        if (!a) return;
+        if (a.closest('.idiomas__lista, .menu__idiomas') || a.classList.contains('idioma') || a.classList.contains('menu__idioma')) {
+          var lang = a.getAttribute('hreflang') || a.getAttribute('lang') || '';
+          if (lang && a.getAttribute('aria-current') !== 'true') avisar('idioma', lang.slice(0, 2).toLowerCase());
+          return;
+        }
+        var url;
+        try {
+          url = new URL(a.href, location.href);
+        } catch (error) {
+          return;
+        }
+        if (!/^https?:$/.test(url.protocol)) return;
+        var dominio = url.hostname.replace(/^www\./, '');
+        if (!dominio || /(^|\.)tookieapps\.com$/.test(dominio) || dominio === 'apps.apple.com') return;
+        avisar('enlace', dominio);
       },
       true,
     );

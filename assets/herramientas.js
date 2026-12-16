@@ -389,7 +389,8 @@
    * Leer y escribir números como la calculadora del inicio (js/sitio.js §3).
    * o = { locale: 'en-US' | 'es-AR' | 'pt-BR' | 'de-DE' | 'ja-JP', simbolo: '$', separador: '' | ' ',
    *       sufijo: '' | ' €' | '円' (si hay, el monto va con el sufijo detrás y sin símbolo adelante),
-   *       enteros: true (montos siempre sin decimales: yenes), junto: true (unidades pegadas: 4時間16分) }
+   *       enteros: true (montos siempre sin decimales: yenes, wones),
+   *       junto: '1' o true (unidades pegadas: 4時間16分) | '2' (pegadas al número, con espacio entre las dos: 4시간 16분) }
    */
   function crearFormato(o) {
     o = o || {};
@@ -399,6 +400,7 @@
     var sufijo = o.sufijo || '';
     var enteros = !!o.enteros;
     var esp = o.junto ? '' : ' ';
+    var entre = o.junto && o.junto !== '2' ? '' : ' ';
     var nf = function (opciones) {
       try {
         return new Intl.NumberFormat(locale, opciones);
@@ -474,7 +476,7 @@
         minutos = 0;
       }
       var horasTexto = entero.format(horasEnt);
-      return minutos > 0 ? horasTexto + esp + h + esp + minutos + esp + min : horasTexto + esp + h;
+      return minutos > 0 ? horasTexto + esp + h + entre + minutos + esp + min : horasTexto + esp + h;
     };
     /** "33 months" / "1 mes". u = { mes, meses }. */
     F.meses = function (n, u) {
@@ -936,6 +938,308 @@
     };
   }
 
+  // ── Lote 12 (16/12/2026): ocho calculadoras más (herramientas-d.cjs) ──
+
+  /** La cuota fija de un préstamo de `capital` a `n` meses con tasa mensual r (sistema francés). */
+  function cuotaFija(capital, r, n) {
+    if (!positivo(capital) || !(n > 0)) return 0;
+    return saturar(r > 0 ? (capital * r) / (1 - Math.pow(1 + r, -n)) : capital / n);
+  }
+  /** Lo que vale hoy una serie de `n` pagos iguales, el primero dentro de un mes, con tasa mensual r. */
+  function valorHoyCuotas(pago, r, n) {
+    if (!positivo(pago) || !(n > 0)) return 0;
+    return saturar(r > 0 ? (pago * (1 - Math.pow(1 + r, -n))) / r : pago * n);
+  }
+  /**
+   * Meses hasta juntar `meta` con el modelo de proyectar(): tasa mensual equivalente y aportes a fin de mes.
+   * Sale de capital·g^m + aporte·(g^m − 1)/i = meta, con g = 1 + i. null si no se llega nunca.
+   */
+  function mesesParaMeta(meta, capital, aporte, tasaPct) {
+    var c = positivo(capital) ? capital : 0;
+    var a = positivo(aporte) ? aporte : 0;
+    if (c >= meta) return 0;
+    var r = esNumero(tasaPct) && tasaPct > 0 ? tasaPct / 100 : 0;
+    var i = Math.pow(1 + r, 1 / 12) - 1;
+    if (!(i > 0)) return a > 0 ? Math.ceil((meta - c) / a - 1e-9) : null;
+    var den = c * i + a;
+    if (!(den > 0)) return null;
+    var m = Math.log((meta * i + a) / den) / Math.log(1 + i);
+    return isFinite(m) ? Math.max(1, Math.ceil(m - 1e-9)) : null;
+  }
+
+  /**
+   * F.18 · ¿Cuánto puedo gastar por día? Lo que queda del mes ÷ los días que faltan.
+   * e = { ingreso, fijos?, ahorro?, gastado?, dias (los que faltan, hoy incluido: 1 a 62) }.
+   */
+  function gastoDiario(e) {
+    if (!positivo(e.ingreso) || !esNumero(e.dias) || e.dias < 0.5) return null;
+    var dias = Math.min(62, Math.max(1, Math.round(e.dias)));
+    var fijos = positivo(e.fijos) ? e.fijos : 0;
+    var ahorro = positivo(e.ahorro) ? e.ahorro : 0;
+    var gastado = positivo(e.gastado) ? e.gastado : 0;
+    var disponible = saturar(e.ingreso - fijos - ahorro - gastado);
+    var estado = disponible >= CERO ? 'sobra' : disponible > -CERO ? 'cero' : 'falta';
+    var porDia = estado === 'sobra' ? saturar(disponible / dias) : 0;
+    return {
+      dias: dias,
+      disponible: disponible,
+      estado: estado,
+      porDia: porDia,
+      porSemana: saturar(porDia * 7),
+      falta: estado === 'falta' ? saturar(-disponible) : 0,
+    };
+  }
+
+  /**
+   * F.19 · Dividir los gastos comunes según los ingresos (proporcional) contra mitad y mitad.
+   * e = { nombreA?, ingresoA, nombreB?, ingresoB, gastos (comunes, por mes) }. Un ingreso puede ser 0.
+   */
+  function dividirGastos(e) {
+    var a = positivo(e.ingresoA) ? e.ingresoA : 0;
+    var b = positivo(e.ingresoB) ? e.ingresoB : 0;
+    var total = saturar(a + b);
+    if (!(total > 0) || !positivo(e.gastos)) return null;
+    var g = e.gastos;
+    var parteA = a / total;
+    var pagaA = saturar(g * parteA);
+    var pagaB = saturar(g - pagaA);
+    var mitad = saturar(g / 2);
+    return {
+      a: a,
+      b: b,
+      gastos: g,
+      pct: saturar((g / total) * 100),
+      parteA: saturar(parteA * 100),
+      parteB: saturar(100 - parteA * 100),
+      pagaA: pagaA,
+      pagaB: pagaB,
+      mitad: mitad,
+      pctMitadA: a > 0 ? saturar((mitad / a) * 100) : null,
+      pctMitadB: b > 0 ? saturar((mitad / b) * 100) : null,
+      quedaA: saturar(a - pagaA),
+      quedaB: saturar(b - pagaB),
+      menor: a < b ? 'a' : b < a ? 'b' : null,
+      diferencia: saturar(Math.abs(pagaA - mitad)),
+      alcanza: g <= total + CERO,
+    };
+  }
+
+  /**
+   * F.20 · Inflación: cuánto costará lo de hoy y cuánto compra tu dinero, con la tasa que pone la persona.
+   * e = { monto, tasa (%), cada: 'anio'|'mes', anios (1 a 100) }. Sin datos oficiales escritos acá.
+   */
+  function inflacion(e) {
+    if (!positivo(e.monto) || !esNumero(e.tasa) || e.tasa < 0 || !esNumero(e.anios) || e.anios < 0.5) return null;
+    var cada = e.cada === 'mes' ? 'mes' : 'anio';
+    var tasa = Math.min(cada === 'mes' ? 100 : 1000, e.tasa);
+    var anios = Math.min(MAX_ANIOS, Math.max(1, Math.round(e.anios)));
+    var anual = cada === 'mes' ? Math.pow(1 + tasa / 100, 12) - 1 : tasa / 100;
+    var factor = saturar(Math.pow(1 + anual, anios));
+    return {
+      monto: e.monto,
+      cada: cada,
+      tasa: tasa,
+      anios: anios,
+      anual: saturar(anual * 100),
+      costara: saturar(e.monto * factor),
+      vale: saturar(e.monto / factor),
+      suba: saturar((factor - 1) * 100),
+      perdida: saturar((1 - 1 / factor) * 100),
+      duplica: anual > 0 ? saturar(Math.log(2) / Math.log(1 + anual)) : null,
+    };
+  }
+
+  /**
+   * F.21 · FIRE: el número (gastos del año ÷ tasa de retiro) y cuánto se tarda con el modelo de proyectar().
+   * e = { gastos (por año), retiro? (% por año, 4 si falta), ahorrado?, aporte? (por mes), tasa? (% real por año, 5 si falta) }.
+   */
+  function fire(e) {
+    if (!positivo(e.gastos)) return null;
+    var retiro = esNumero(e.retiro) && e.retiro > 0 ? Math.min(100, e.retiro) : 4;
+    var tasa = esNumero(e.tasa) && e.tasa >= 0 ? Math.min(100, e.tasa) : 5;
+    var ahorrado = positivo(e.ahorrado) ? e.ahorrado : 0;
+    var aporte = positivo(e.aporte) ? e.aporte : 0;
+    var numero = saturar(e.gastos / (retiro / 100));
+    var falta = Math.max(0, saturar(numero - ahorrado));
+    var listo = falta <= CERO;
+    return {
+      numero: numero,
+      retiro: retiro,
+      tasa: tasa,
+      ahorrado: ahorrado,
+      aporte: aporte,
+      falta: falta,
+      listo: listo,
+      meses: listo ? 0 : mesesParaMeta(numero, ahorrado, aporte, tasa),
+      veces: saturar(100 / retiro),
+      avance: saturar(Math.min(100, (ahorrado / numero) * 100)),
+    };
+  }
+
+  /**
+   * F.22 · Deuda de tarjeta con un pago fijo por mes: cada mes suma el interés (tasa anual ÷ 12) y resta el pago.
+   * e = { saldo, tasa (% anual), pago (por mes) }. Sin compras nuevas. Tope de 600 meses, como el plan de deudas.
+   */
+  function deudaTarjeta(e) {
+    if (!positivo(e.saldo) || !esNumero(e.tasa) || e.tasa < 0 || !positivo(e.pago)) return null;
+    var tasa = Math.min(1000, e.tasa);
+    var r = tasa / 100 / 12;
+    var primerInteres = saturar(e.saldo * r);
+    var nunca = r > 0 && e.pago <= primerInteres + CERO;
+    var lejos = false;
+    var saldo = e.saldo;
+    var meses = 0;
+    var intereses = 0;
+    if (!nunca) {
+      while (saldo > CERO && meses < TOPE_MESES) {
+        var interes = saldo * r;
+        intereses += interes;
+        saldo += interes - Math.min(e.pago, saldo + interes);
+        meses += 1;
+      }
+      lejos = saldo > CERO;
+    }
+    var plazos = [];
+    var opciones = [12, 24, 36];
+    for (var k = 0; k < opciones.length; k += 1) {
+      var p = cuotaFija(e.saldo, r, opciones[k]);
+      plazos.push({ meses: opciones[k], pago: p, intereses: Math.max(0, saturar(p * opciones[k] - e.saldo)) });
+    }
+    return {
+      saldo: e.saldo,
+      tasa: tasa,
+      pago: e.pago,
+      primerInteres: primerInteres,
+      nunca: nunca,
+      lejos: lejos,
+      meses: nunca || lejos ? null : meses,
+      intereses: nunca || lejos ? null : saturar(intereses),
+      total: nunca || lejos ? null : saturar(e.saldo + intereses),
+      plazos: plazos,
+    };
+  }
+
+  /** La inflación mensual (en %, de 0 a 100) con la que n cuotas valen hoy lo mismo que el contado. null si no hay. */
+  function tasaDeEquilibrio(contado, cuota, n) {
+    if (cuota * n <= contado + CERO) return 0;
+    if (valorHoyCuotas(cuota, 1, n) > contado) return null;
+    var bajo = 0;
+    var alto = 1;
+    for (var k = 0; k < 80; k += 1) {
+      var medio = (bajo + alto) / 2;
+      if (valorHoyCuotas(cuota, medio, n) > contado) bajo = medio;
+      else alto = medio;
+    }
+    return saturar(((bajo + alto) / 2) * 100);
+  }
+
+  /**
+   * F.23 · ¿Cuotas o contado? El valor de hoy de las cuotas (la primera dentro de un mes) con la inflación que pone
+   * la persona, contra el precio de contado. e = { contado, cuotas (1 a 120), cuota, tasa (%), cada: 'mes'|'anio' }.
+   */
+  function cuotasContado(e) {
+    if (!positivo(e.contado) || !positivo(e.cuota) || !esNumero(e.cuotas) || e.cuotas < 0.5) return null;
+    var n = Math.min(120, Math.max(1, Math.round(e.cuotas)));
+    var cada = e.cada === 'anio' ? 'anio' : 'mes';
+    var tasa = esNumero(e.tasa) && e.tasa >= 0 ? Math.min(cada === 'mes' ? 100 : 1000, e.tasa) : 0;
+    var mensual = cada === 'anio' ? Math.pow(1 + tasa / 100, 1 / 12) - 1 : tasa / 100;
+    var total = saturar(e.cuota * n);
+    var valorHoy = valorHoyCuotas(e.cuota, mensual, n);
+    var diferencia = saturar(valorHoy - e.contado);
+    var equilibrio = tasaDeEquilibrio(e.contado, e.cuota, n);
+    return {
+      contado: e.contado,
+      cuota: e.cuota,
+      cuotas: n,
+      cada: cada,
+      tasa: tasa,
+      mensual: saturar(mensual * 100),
+      total: total,
+      recargo: saturar((total / e.contado - 1) * 100),
+      valorHoy: valorHoy,
+      diferencia: diferencia,
+      gana: diferencia >= 0.5 ? 'contado' : diferencia <= -0.5 ? 'cuotas' : 'igual',
+      sinRecargo: total <= e.contado + CERO,
+      equilibrio: equilibrio,
+      equilibrioAnual: equilibrio === null ? null : saturar((Math.pow(1 + equilibrio / 100, 12) - 1) * 100),
+    };
+  }
+
+  /**
+   * F.24 · ¿Cuánto auto puedo comprar? La regla 20/4/10 como referencia: 20 % de entrada, préstamo de hasta 4 años y
+   * todo lo del auto (cuota, seguro, combustible, mantenimiento) en el 10 % del ingreso bruto por mes.
+   * e = { ingreso (bruto, por mes), entrada?, tasa? (% anual), plazo (36|48|60|72 meses), otros? (seguro y demás, por mes) }.
+   */
+  var PLAZOS_AUTO = [36, 48, 60, 72];
+  function autoAccesible(e) {
+    if (!positivo(e.ingreso)) return null;
+    var plazo = PLAZOS_AUTO.indexOf(e.plazo) >= 0 ? e.plazo : 48;
+    var tasa = esNumero(e.tasa) && e.tasa >= 0 ? Math.min(100, e.tasa) : 0;
+    var r = tasa / 100 / 12;
+    var entrada = positivo(e.entrada) ? e.entrada : 0;
+    var otros = positivo(e.otros) ? e.otros : 0;
+    var tope = saturar(e.ingreso * 0.1);
+    var cuotaMax = Math.max(0, saturar(tope - otros));
+    var prestamoMax = valorHoyCuotas(cuotaMax, r, plazo);
+    var porCuota = saturar(prestamoMax + entrada);
+    var porEntrada = saturar(entrada / 0.2);
+    var limita = porEntrada < porCuota - CERO ? 'entrada' : 'cuota';
+    var precio = Math.min(porCuota, porEntrada);
+    var prestamo = Math.max(0, saturar(precio - entrada));
+    var cuota = cuotaFija(prestamo, r, plazo);
+    var costoMes = saturar(cuota + otros);
+    return {
+      tope: tope,
+      otros: otros,
+      cuotaMax: cuotaMax,
+      entrada: entrada,
+      plazo: plazo,
+      tasa: tasa,
+      limita: limita,
+      precio: precio,
+      prestamo: prestamo,
+      cuota: cuota,
+      intereses: Math.max(0, saturar(cuota * plazo - prestamo)),
+      costoMes: costoMes,
+      pct: saturar((costoMes / e.ingreso) * 100),
+      // Para usar toda la cuota posible hace falta una entrada de un cuarto del préstamo (20 % del precio).
+      precioIdeal: saturar(prestamoMax * 1.25),
+      entradaIdeal: saturar(prestamoMax * 0.25),
+      sinMargen: cuotaMax <= CERO,
+      largo: plazo > 48,
+    };
+  }
+
+  /**
+   * F.25 · Sinking funds: para cada gasto que se ve venir, lo que falta ÷ los meses que quedan.
+   * e = { filas: [{ nombre, monto, meses (hasta que lo necesitás), ahorrado? }] } (hasta 8).
+   */
+  function sinkingFunds(e) {
+    var filas = [];
+    var lista = (e && e.filas) || [];
+    for (var i = 0; i < lista.length && filas.length < 8; i += 1) {
+      var f = lista[i];
+      if (!f || !positivo(f.monto) || !esNumero(f.meses) || f.meses < 0.5) continue;
+      var meses = Math.min(MAX_ANIOS * 12, Math.max(1, Math.round(f.meses)));
+      var ahorrado = positivo(f.ahorrado) ? Math.min(f.ahorrado, f.monto) : 0;
+      var falta = saturar(f.monto - ahorrado);
+      filas.push({ n: i + 1, nombre: f.nombre || '', monto: f.monto, meses: meses, ahorrado: ahorrado, falta: falta, porMes: saturar(falta / meses), listo: falta <= CERO });
+    }
+    if (!filas.length) return null;
+    var porMes = 0;
+    var meta = 0;
+    var faltaTotal = 0;
+    var proximo = null;
+    for (var k = 0; k < filas.length; k += 1) {
+      porMes += filas[k].porMes;
+      meta += filas[k].monto;
+      faltaTotal += filas[k].falta;
+      if (!filas[k].listo && (!proximo || filas[k].meses < proximo.meses)) proximo = filas[k];
+    }
+    porMes = saturar(porMes);
+    return { filas: filas, porMes: porMes, porSemana: saturar((porMes * 12) / 52), meta: saturar(meta), falta: saturar(faltaTotal), proximo: proximo, listo: porMes < CERO };
+  }
+
   /** F.9 · Las reglas del reto de no comprar, como renglones de texto. */
   function reglasLineas(e, T, F, hoy) {
     var L = [];
@@ -1153,6 +1457,206 @@
         html += linea('item', frase(T.rParte, { nombre: nombres[PARTES_PRESUPUESTO[p]], monto: F.monto(parte.monto), n: F.numero(parte.pct), ref: F.monto(parte.referencia) }));
       }
       html += linea('nota', esc(r.estado === 'falta' ? T.guiaFalta : T.guiaSobra));
+      return html;
+    },
+  };
+
+  // ── Lote 12 (16/12/2026) ──
+
+  DEF.gastoDiario = {
+    estado: function (v, F) {
+      return { ingreso: F.leer(v.ingreso), fijos: F.leer(v.fijos), ahorro: F.leer(v.ahorro), gastado: F.leer(v.gastado), dias: F.leer(v.dias) };
+    },
+    calcular: gastoDiario,
+    vista: function (e, T, F) {
+      var r = gastoDiario(e);
+      if (!r) return vacio(T);
+      var html;
+      if (r.estado === 'sobra') {
+        html = linea('principal', frase(r.dias === 1 ? T.rHoy : T.rPorDia, { monto: F.monto(r.porDia), dias: F.numero(r.dias) }));
+        if (r.dias >= 7) html += linea('', frase(T.rSemana, { monto: F.monto(r.porSemana) }));
+        html += linea('', frase(T.rQueda, { monto: F.monto(r.disponible) }));
+      } else if (r.estado === 'cero') {
+        html = linea('principal', esc(T.rCero));
+      } else {
+        html = linea('principal', frase(T.rFalta, { monto: F.monto(r.falta) }));
+      }
+      html += linea('nota', esc(r.estado === 'sobra' ? T.guia : T.guiaFalta));
+      return html;
+    },
+  };
+
+  DEF.dividirGastos = {
+    estado: function (v, F) {
+      return {
+        nombreA: String(v.nombreA || '').trim(),
+        ingresoA: F.leer(v.ingresoA),
+        nombreB: String(v.nombreB || '').trim(),
+        ingresoB: F.leer(v.ingresoB),
+        gastos: F.leer(v.gastos),
+      };
+    },
+    calcular: dividirGastos,
+    vista: function (e, T, F) {
+      var r = dividirGastos(e);
+      if (!r) return vacio(T);
+      var nA = e.nombreA || T.personaA;
+      var nB = e.nombreB || T.personaB;
+      var mitad = function (nombre, pct) {
+        return pct === null ? frase(T.rMitadSinIngreso, { nombre: nombre, monto: F.monto(r.mitad) }) : frase(T.rMitad, { nombre: nombre, monto: F.monto(r.mitad), n: F.numero(pct, 1) });
+      };
+      var html = linea('principal', frase(T.rCadaUno, { n: F.numero(r.pct, 1) }));
+      html += linea('item', frase(T.rPaga, { nombre: nA, monto: F.monto(r.pagaA), n: F.numero(r.parteA, 1) }));
+      html += linea('item', frase(T.rPaga, { nombre: nB, monto: F.monto(r.pagaB), n: F.numero(r.parteB, 1) }));
+      html += linea('titulo', esc(T.tituloMitad));
+      html += linea('item', mitad(nA, r.pctMitadA));
+      html += linea('item', mitad(nB, r.pctMitadB));
+      if (r.menor) html += linea('', frase(T.rDiferencia, { nombre: r.menor === 'a' ? nA : nB, monto: F.monto(r.diferencia) }));
+      else html += linea('', esc(T.rIgual));
+      if (!r.alcanza) html += linea('', esc(T.rNoAlcanza));
+      html += linea('nota', esc(T.guia));
+      return html;
+    },
+  };
+
+  DEF.inflacion = {
+    estado: function (v, F) {
+      return { monto: F.leer(v.monto), tasa: F.leer(v.tasa), cada: v.cada === 'mes' ? 'mes' : 'anio', anios: F.leer(v.anios) };
+    },
+    calcular: inflacion,
+    vista: function (e, T, F) {
+      var r = inflacion(e);
+      if (!r) return vacio(T);
+      var html = linea('principal', frase(r.anios === 1 ? T.rCostaraUno : T.rCostara, { desde: F.monto(r.monto), monto: F.monto(r.costara), anios: F.numero(r.anios) }));
+      html += linea('', frase(T.rVale, { desde: F.monto(r.monto), monto: F.monto(r.vale) }));
+      html += linea('', frase(T.rSuba, { n: F.numero(r.suba, 1) }));
+      html += linea('', frase(T.rPerdida, { n: F.numero(r.perdida, 1) }));
+      if (r.cada === 'mes') html += linea('', frase(T.rAnual, { tasa: F.numero(r.tasa, 2), n: F.numero(r.anual, 1) }));
+      if (r.duplica !== null && r.duplica <= MAX_ANIOS) html += linea('', frase(T.rDuplica, { anios: F.numero(r.duplica, 1) }));
+      html += linea('nota', frase(T.supuestoInflacion, { tasa: F.numero(r.anual, 2) }));
+      return html;
+    },
+  };
+
+  DEF.fire = {
+    estado: function (v, F) {
+      return { gastos: F.leer(v.gastos), retiro: F.leer(v.retiro), ahorrado: F.leer(v.ahorrado), aporte: F.leer(v.aporte), tasa: F.leer(v.tasa) };
+    },
+    calcular: fire,
+    vista: function (e, T, F, hoy) {
+      var r = fire(e);
+      if (!r) return vacio(T);
+      var html = linea('principal', frase(T.rNumero, { monto: F.monto(r.numero) }));
+      html += linea('', frase(T.rVeces, { n: F.numero(r.veces, 1), tasa: F.numero(r.retiro, 2) }));
+      if (r.listo) {
+        html += linea('bien', esc(T.listo));
+      } else {
+        if (r.ahorrado > 0) html += linea('', frase(T.rAvance, { n: F.numero(r.avance, 1), monto: F.monto(r.falta) }));
+        if (r.meses === null) html += linea('', esc(T.rSinRitmo));
+        else if (r.meses > MAX_ANIOS * 12) html += linea('', esc(T.rLejos));
+        else html += linea('', frase(T.rAnios, { anios: F.numero(r.meses / 12, 1), fecha: F.fechaMes(sumarMeses(hoy || new Date(), r.meses)) }));
+      }
+      html += linea('nota', frase(T.supuestoFire, { tasa: F.numero(r.tasa, 2) }));
+      return html;
+    },
+  };
+
+  DEF.deudaTarjeta = {
+    estado: function (v, F) {
+      return { saldo: F.leer(v.saldo), tasa: F.leer(v.tasa), pago: F.leer(v.pago) };
+    },
+    calcular: deudaTarjeta,
+    vista: function (e, T, F, hoy) {
+      var r = deudaTarjeta(e);
+      if (!r) return vacio(T);
+      var html;
+      if (r.nunca) {
+        html = linea('principal', frase(T.rNunca, { monto: F.monto(r.pago), desde: F.monto(r.primerInteres) }));
+      } else if (r.lejos) {
+        html = linea('principal', esc(T.rLejos));
+      } else {
+        html = linea('principal', r.meses === 1 ? esc(T.rUnMes) : frase(T.rMeses, { meses: F.meses(r.meses, T), fecha: F.fechaMes(sumarMeses(hoy || new Date(), r.meses)) }));
+        html += linea('', frase(T.rIntereses, { monto: F.monto(r.intereses) }));
+        html += linea('', frase(T.rTotal, { monto: F.monto(r.total) }));
+      }
+      html += linea('titulo', esc(T.tituloPlazos));
+      for (var i = 0; i < r.plazos.length; i += 1) {
+        var p = r.plazos[i];
+        html += linea('item', frase(T.rPlazo, { meses: F.meses(p.meses, T), monto: F.monto(p.pago), desde: F.monto(p.intereses) }));
+      }
+      html += linea('nota', esc(T.guia));
+      return html;
+    },
+  };
+
+  DEF.cuotasContado = {
+    estado: function (v, F) {
+      return { contado: F.leer(v.contado), cuotas: F.leer(v.cuotas), cuota: F.leer(v.cuota), tasa: F.leer(v.tasa), cada: v.cada === 'anio' ? 'anio' : 'mes' };
+    },
+    calcular: cuotasContado,
+    vista: function (e, T, F) {
+      var r = cuotasContado(e);
+      if (!r) return vacio(T);
+      var html = linea('principal', frase(T.rValorHoy, { n: F.numero(r.cuotas), monto: F.monto(r.valorHoy) }));
+      if (r.gana === 'contado') html += linea('', frase(T.rGanaContado, { monto: F.monto(r.diferencia) }));
+      else if (r.gana === 'cuotas') html += linea('bien', frase(T.rGanaCuotas, { monto: F.monto(-r.diferencia) }));
+      else html += linea('', esc(T.rIgual));
+      var recargo = Math.abs(r.recargo) < 0.05 ? T.rTotalIgual : r.recargo > 0 ? T.rTotalMas : T.rTotalMenos;
+      html += linea('', frase(recargo, { monto: F.monto(r.total), n: F.numero(Math.abs(r.recargo), 1) }));
+      if (r.sinRecargo) html += linea('', esc(T.rSiempre));
+      else if (r.equilibrio !== null) html += linea('', frase(T.rEquilibrio, { n: F.numero(r.equilibrio, 1), tasa: F.numero(r.equilibrioAnual, 1) }));
+      html += linea('nota', esc(T.guia));
+      return html;
+    },
+  };
+
+  DEF.autoAccesible = {
+    estado: function (v, F) {
+      return { ingreso: F.leer(v.ingreso), entrada: F.leer(v.entrada), tasa: F.leer(v.tasa), plazo: Number(v.plazo), otros: F.leer(v.otros) };
+    },
+    calcular: autoAccesible,
+    vista: function (e, T, F) {
+      var r = autoAccesible(e);
+      if (!r) return vacio(T);
+      if (r.sinMargen) return linea('principal', frase(T.rSinMargen, { monto: F.monto(r.tope) })) + linea('nota', esc(T.guia));
+      var html = linea('principal', r.entrada > 0 ? frase(T.rPrecio, { monto: F.monto(r.precio) }) : esc(T.rSinEntrada));
+      if (r.limita === 'entrada') html += linea('', frase(T.rLimitaEntrada, { monto: F.monto(r.precioIdeal), desde: F.monto(r.entradaIdeal) }));
+      if (r.prestamo > 0) {
+        html += linea('', frase(T.rPrestamo, { monto: F.monto(r.prestamo), meses: F.meses(r.plazo, T), desde: F.monto(r.cuota) }));
+        html += linea('', frase(T.rIntereses, { monto: F.monto(r.intereses) }));
+      }
+      html += linea('', frase(T.rCostoMes, { monto: F.monto(r.costoMes), n: F.numero(r.pct, 1) }));
+      if (r.largo) html += linea('', esc(T.rLargo));
+      html += linea('nota', esc(T.guia));
+      return html;
+    },
+  };
+
+  DEF.sinkingFunds = {
+    filas: 8,
+    estado: function (v, F) {
+      var filas = [];
+      for (var i = 1; i <= 8; i += 1) {
+        filas.push({ nombre: String(v['f' + i + '-nombre'] || '').trim(), monto: F.leer(v['f' + i + '-monto']), meses: F.leer(v['f' + i + '-meses']), ahorrado: F.leer(v['f' + i + '-ahorrado']) });
+      }
+      return { filas: filas };
+    },
+    calcular: sinkingFunds,
+    vista: function (e, T, F, hoy) {
+      var r = sinkingFunds(e);
+      if (!r) return vacio(T);
+      var nombre = function (f) {
+        return f.nombre || fraseTexto(T.sinNombre, { n: f.n });
+      };
+      var html = r.listo ? linea('principal', esc(T.rListo)) : linea('principal', frase(T.rTotal, { monto: F.monto(r.porMes) }));
+      if (!r.listo) html += linea('', frase(T.rSemana, { monto: F.monto(r.porSemana) }));
+      html += linea('titulo', esc(T.tituloFilas));
+      for (var i = 0; i < r.filas.length; i += 1) {
+        var f = r.filas[i];
+        html += linea('item', f.listo ? frase(T.rFilaLista, { nombre: nombre(f) }) : frase(T.rFila, { nombre: nombre(f), monto: F.monto(f.porMes), fecha: F.fechaMes(sumarMeses(hoy || new Date(), f.meses)) }));
+      }
+      if (r.proximo) html += linea('', frase(T.rProximo, { nombre: nombre(r.proximo), meses: F.meses(r.proximo.meses, T), monto: F.monto(r.proximo.falta) }));
+      html += linea('nota', esc(T.guia));
       return html;
     },
   };
@@ -1378,7 +1882,145 @@
       de: { ingreso: 3000, gastos: { cVivienda: 900, cServicios: 120, cSuper: 330, cTransporte: 150, cSeguros: 75, cDeudas: 75, cSalidas: 225, cSuscripciones: 75, cCompras: 190, cOtros: 110, cAhorro: 450 } },
       ja: { ingreso: 300000, gastos: { cVivienda: 90000, cServicios: 12000, cSuper: 33000, cTransporte: 15000, cSeguros: 7500, cDeudas: 7500, cSalidas: 22500, cSuscripciones: 7500, cCompras: 19000, cOtros: 11000, cAhorro: 45000 } },
     },
+    // Lote 12 (herramientas-d.cjs, 16/12/2026), en los ocho idiomas de la web: inglés en dólares, español en pesos,
+    // portugués × 5 (reales), alemán, francés e italiano × 1 (euros), japonés × 150 (yenes) y coreano × 1.400 (wones).
+    // Los porcentajes son los del inglés, salvo el español, que usa ejemplos en pesos con inflación por mes.
+    gastoDiario: {
+      en: { ingreso: 4000, fijos: 1900, ahorro: 400, gastado: 700, dias: 16 },
+      es: { ingreso: 1500000, fijos: 700000, ahorro: 150000, gastado: 330000, dias: 16 },
+      pt: { ingreso: 20000, fijos: 9500, ahorro: 2000, gastado: 3500, dias: 16 },
+      de: { ingreso: 4000, fijos: 1900, ahorro: 400, gastado: 700, dias: 16 },
+      ja: { ingreso: 600000, fijos: 285000, ahorro: 60000, gastado: 105000, dias: 16 },
+      fr: { ingreso: 4000, fijos: 1900, ahorro: 400, gastado: 700, dias: 16 },
+      it: { ingreso: 4000, fijos: 1900, ahorro: 400, gastado: 700, dias: 16 },
+      ko: { ingreso: 5600000, fijos: 2660000, ahorro: 560000, gastado: 980000, dias: 16 },
+    },
+    dividirGastos: {
+      en: { nombreA: 'Alex', ingresoA: 6000, nombreB: 'Jordan', ingresoB: 4000, gastos: 3000 },
+      es: { nombreA: 'Sofi', ingresoA: 2100000, nombreB: 'Martín', ingresoB: 1400000, gastos: 1050000 },
+      pt: { nombreA: 'Ana', ingresoA: 30000, nombreB: 'Pedro', ingresoB: 20000, gastos: 15000 },
+      de: { nombreA: 'Lena', ingresoA: 6000, nombreB: 'Jonas', ingresoB: 4000, gastos: 3000 },
+      ja: { nombreA: 'ユイ', ingresoA: 900000, nombreB: 'レン', ingresoB: 600000, gastos: 450000 },
+      fr: { nombreA: 'Camille', ingresoA: 6000, nombreB: 'Lucas', ingresoB: 4000, gastos: 3000 },
+      it: { nombreA: 'Giulia', ingresoA: 6000, nombreB: 'Marco', ingresoB: 4000, gastos: 3000 },
+      ko: { nombreA: '지민', ingresoA: 8400000, nombreB: '민준', ingresoB: 5600000, gastos: 4200000 },
+    },
+    inflacion: {
+      en: { monto: 1000, tasa: 3, cada: 'anio', anios: 10 },
+      es: { monto: 100000, tasa: 2, cada: 'mes', anios: 3 },
+      pt: { monto: 5000, tasa: 3, cada: 'anio', anios: 10 },
+      de: { monto: 1000, tasa: 3, cada: 'anio', anios: 10 },
+      ja: { monto: 150000, tasa: 3, cada: 'anio', anios: 10 },
+      fr: { monto: 1000, tasa: 3, cada: 'anio', anios: 10 },
+      it: { monto: 1000, tasa: 3, cada: 'anio', anios: 10 },
+      ko: { monto: 1400000, tasa: 3, cada: 'anio', anios: 10 },
+    },
+    fire: {
+      en: { gastos: 40000, retiro: 4, ahorrado: 50000, aporte: 1500, tasa: 5 },
+      es: { gastos: 18000000, retiro: 4, ahorrado: 10000000, aporte: 400000, tasa: 4 },
+      pt: { gastos: 200000, retiro: 4, ahorrado: 250000, aporte: 7500, tasa: 5 },
+      de: { gastos: 40000, retiro: 4, ahorrado: 50000, aporte: 1500, tasa: 5 },
+      ja: { gastos: 6000000, retiro: 4, ahorrado: 7500000, aporte: 225000, tasa: 5 },
+      fr: { gastos: 40000, retiro: 4, ahorrado: 50000, aporte: 1500, tasa: 5 },
+      it: { gastos: 40000, retiro: 4, ahorrado: 50000, aporte: 1500, tasa: 5 },
+      ko: { gastos: 56000000, retiro: 4, ahorrado: 70000000, aporte: 2100000, tasa: 5 },
+    },
+    deudaTarjeta: {
+      en: { saldo: 5000, tasa: 22, pago: 200 },
+      es: { saldo: 1200000, tasa: 80, pago: 120000 },
+      pt: { saldo: 25000, tasa: 22, pago: 1000 },
+      de: { saldo: 5000, tasa: 22, pago: 200 },
+      ja: { saldo: 750000, tasa: 22, pago: 30000 },
+      fr: { saldo: 5000, tasa: 22, pago: 200 },
+      it: { saldo: 5000, tasa: 22, pago: 200 },
+      ko: { saldo: 7000000, tasa: 22, pago: 280000 },
+    },
+    cuotasContado: {
+      en: { contado: 1140, cuotas: 12, cuota: 100, tasa: 3, cada: 'anio' },
+      es: { contado: 540000, cuotas: 6, cuota: 100000, tasa: 2, cada: 'mes' },
+      pt: { contado: 5700, cuotas: 12, cuota: 500, tasa: 3, cada: 'anio' },
+      de: { contado: 1140, cuotas: 12, cuota: 100, tasa: 3, cada: 'anio' },
+      ja: { contado: 171000, cuotas: 12, cuota: 15000, tasa: 3, cada: 'anio' },
+      fr: { contado: 1140, cuotas: 12, cuota: 100, tasa: 3, cada: 'anio' },
+      it: { contado: 1140, cuotas: 12, cuota: 100, tasa: 3, cada: 'anio' },
+      ko: { contado: 1596000, cuotas: 12, cuota: 140000, tasa: 3, cada: 'anio' },
+    },
+    autoAccesible: {
+      en: { ingreso: 6000, entrada: 4000, tasa: 7, plazo: 48, otros: 250 },
+      es: { ingreso: 4000000, entrada: 3000000, tasa: 30, plazo: 48, otros: 150000 },
+      pt: { ingreso: 30000, entrada: 20000, tasa: 7, plazo: 48, otros: 1250 },
+      de: { ingreso: 6000, entrada: 4000, tasa: 7, plazo: 48, otros: 250 },
+      ja: { ingreso: 900000, entrada: 600000, tasa: 7, plazo: 48, otros: 37500 },
+      fr: { ingreso: 6000, entrada: 4000, tasa: 7, plazo: 48, otros: 250 },
+      it: { ingreso: 6000, entrada: 4000, tasa: 7, plazo: 48, otros: 250 },
+      ko: { ingreso: 8400000, entrada: 5600000, tasa: 7, plazo: 48, otros: 350000 },
+    },
+    sinkingFunds: {
+      en: { filas: [{ nombre: 'Car insurance', monto: 1200, meses: 6 }, { nombre: 'Holiday gifts', monto: 600, meses: 12 }, { nombre: 'Vacation', monto: 2400, meses: 8, ahorrado: 400 }, { nombre: 'Car repairs', monto: 800, meses: 12 }] },
+      es: { filas: [{ nombre: 'Vacaciones', monto: 1200000, meses: 8, ahorrado: 200000 }, { nombre: 'Regalos de fin de año', monto: 300000, meses: 12 }, { nombre: 'Patente del auto', monto: 240000, meses: 4 }, { nombre: 'Service del auto', monto: 360000, meses: 9 }] },
+      pt: { filas: [{ nombre: 'Seguro do carro', monto: 6000, meses: 6 }, { nombre: 'Presentes de fim de ano', monto: 3000, meses: 12 }, { nombre: 'Férias', monto: 12000, meses: 8, ahorrado: 2000 }, { nombre: 'Manutenção do carro', monto: 4000, meses: 12 }] },
+      de: { filas: [{ nombre: 'Kfz-Versicherung', monto: 1200, meses: 6 }, { nombre: 'Weihnachtsgeschenke', monto: 600, meses: 12 }, { nombre: 'Urlaub', monto: 2400, meses: 8, ahorrado: 400 }, { nombre: 'Autoreparaturen', monto: 800, meses: 12 }] },
+      ja: { filas: [{ nombre: '自動車保険', monto: 180000, meses: 6 }, { nombre: '年末のプレゼント', monto: 90000, meses: 12 }, { nombre: '旅行', monto: 360000, meses: 8, ahorrado: 60000 }, { nombre: '車の整備', monto: 120000, meses: 12 }] },
+      fr: { filas: [{ nombre: 'Assurance auto', monto: 1200, meses: 6 }, { nombre: 'Cadeaux de fin d’année', monto: 600, meses: 12 }, { nombre: 'Vacances', monto: 2400, meses: 8, ahorrado: 400 }, { nombre: 'Entretien de la voiture', monto: 800, meses: 12 }] },
+      it: { filas: [{ nombre: 'Assicurazione auto', monto: 1200, meses: 6 }, { nombre: 'Regali di Natale', monto: 600, meses: 12 }, { nombre: 'Vacanze', monto: 2400, meses: 8, ahorrado: 400 }, { nombre: 'Manutenzione auto', monto: 800, meses: 12 }] },
+      ko: { filas: [{ nombre: '자동차 보험', monto: 1680000, meses: 6 }, { nombre: '연말 선물', monto: 840000, meses: 12 }, { nombre: '여행', monto: 3360000, meses: 8, ahorrado: 560000 }, { nombre: '차량 정비', monto: 1120000, meses: 12 }] },
+    },
   };
+
+  // Francés, italiano y coreano (16/12/2026) en las calculadoras de antes del lote 12: francés e italiano con los
+  // números del alemán (euros) y los nombres traducidos; coreano con los del inglés × 1.400 (wones), redondeados a
+  // tres cifras, solo en los montos (39.382 → 39.400). Los arma un programa; las páginas traducidas usan estos números.
+  EJEMPLOS.horas.fr = { precio: 120, pago: 28.13, modo: 'hora' };
+  EJEMPLOS.horas.it = { precio: 120, pago: 28.13, modo: 'hora' };
+  EJEMPLOS.horas.ko = { precio: 168000, pago: 39400, modo: 'hora' };
+  EJEMPLOS.deudas.fr = { deudas: [{ nombre: 'Carte de crédit', saldo: 4800, tasaAnual: 24.99, pagoMinimo: 144 }, { nombre: 'Carte de magasin', saldo: 900, tasaAnual: 19.99, pagoMinimo: 35 }, { nombre: 'Crédit auto', saldo: 9500, tasaAnual: 7.9, pagoMinimo: 285 }], extra: 100, orden: 'avalancha' };
+  EJEMPLOS.deudas.it = { deudas: [{ nombre: 'Carta di credito', saldo: 4800, tasaAnual: 24.99, pagoMinimo: 144 }, { nombre: 'Carta del negozio', saldo: 900, tasaAnual: 19.99, pagoMinimo: 35 }, { nombre: 'Prestito auto', saldo: 9500, tasaAnual: 7.9, pagoMinimo: 285 }], extra: 100, orden: 'avalancha' };
+  EJEMPLOS.deudas.ko = { deudas: [{ nombre: '신용카드', saldo: 6720000, tasaAnual: 24.99, pagoMinimo: 202000 }, { nombre: '백화점 카드', saldo: 1260000, tasaAnual: 19.99, pagoMinimo: 49000 }, { nombre: '자동차 대출', saldo: 13300000, tasaAnual: 7.9, pagoMinimo: 399000 }], extra: 140000, orden: 'avalancha' };
+  EJEMPLOS.hormiga.fr = { monto: 6.5, veces: 5, pago: 28.13, modo: 'hora', anios: 10, tasa: 10 };
+  EJEMPLOS.hormiga.it = { monto: 6.5, veces: 5, pago: 28.13, modo: 'hora', anios: 10, tasa: 10 };
+  EJEMPLOS.hormiga.ko = { monto: 9000, veces: 5, pago: 39400, modo: 'hora', anios: 10, tasa: 10 };
+  EJEMPLOS.oportunidad.fr = { precio: 120, anios: 20, tasa: 10 };
+  EJEMPLOS.oportunidad.it = { precio: 120, anios: 20, tasa: 10 };
+  EJEMPLOS.oportunidad.ko = { precio: 168000, anios: 20, tasa: 10 };
+  EJEMPLOS.suscripciones.fr = { filas: [{ nombre: 'Vidéo', precio: 15.49, cada: 'mes' }, { nombre: 'Musique', precio: 11.99, cada: 'mes' }, { nombre: 'Stockage cloud', precio: 2.99, cada: 'mes' }, { nombre: 'Salle de sport', precio: 35, cada: 'mes' }, { nombre: 'Une appli', precio: 59.99, cada: 'anio' }], pago: 28.13, modo: 'hora' };
+  EJEMPLOS.suscripciones.it = { filas: [{ nombre: 'Video', precio: 15.49, cada: 'mes' }, { nombre: 'Musica', precio: 11.99, cada: 'mes' }, { nombre: 'Spazio cloud', precio: 2.99, cada: 'mes' }, { nombre: 'Palestra', precio: 35, cada: 'mes' }, { nombre: 'Un’app', precio: 59.99, cada: 'anio' }], pago: 28.13, modo: 'hora' };
+  EJEMPLOS.suscripciones.ko = { filas: [{ nombre: '동영상', precio: 22000, cada: 'mes' }, { nombre: '음악', precio: 17000, cada: 'mes' }, { nombre: '클라우드', precio: 4000, cada: 'mes' }, { nombre: '헬스장', precio: 49000, cada: 'mes' }, { nombre: '앱', precio: 84000, cada: 'anio' }], pago: 39400, modo: 'hora' };
+  EJEMPLOS.metaAhorro.fr = { meta: 2400, ahorrado: 300, modo: 'fecha', meses: 10, porMes: 210, saltear: 12 };
+  EJEMPLOS.metaAhorro.it = { meta: 2400, ahorrado: 300, modo: 'fecha', meses: 10, porMes: 210, saltear: 12 };
+  EJEMPLOS.metaAhorro.ko = { meta: 3360000, ahorrado: 420000, modo: 'fecha', meses: 10, porMes: 294000, saltear: 17000 };
+  EJEMPLOS.costoUso.fr = { a: { precio: 180, usos: 90 }, b: { precio: 60, usos: 12 } };
+  EJEMPLOS.costoUso.it = { a: { precio: 180, usos: 90 }, b: { precio: 60, usos: 12 } };
+  EJEMPLOS.costoUso.ko = { a: { precio: 252000, usos: 90 }, b: { precio: 84000, usos: 12 } };
+  EJEMPLOS.espera.fr = { precio: 120, pago: 28.13, modo: 'hora' };
+  EJEMPLOS.espera.it = { precio: 120, pago: 28.13, modo: 'hora' };
+  EJEMPLOS.espera.ko = { precio: 168000, pago: 39400, modo: 'hora' };
+  EJEMPLOS.reglasNoComprar.fr = { duracion: 'mes', puedo: [0, 1, 2, 3, 4], pausa: [0, 1, 3], pases: 1, tentacion: 0, destino: 'Mon fonds voyage' };
+  EJEMPLOS.reglasNoComprar.it = { duracion: 'mes', puedo: [0, 1, 2, 3, 4], pausa: [0, 1, 3], pases: 1, tentacion: 0, destino: 'Il mio fondo viaggi' };
+  EJEMPLOS.reglasNoComprar.ko = { duracion: 'mes', puedo: [0, 1, 2, 3, 4], pausa: [0, 1, 3], pases: 1, tentacion: 0, destino: '내 여행 자금' };
+  EJEMPLOS.regla503020.fr = { ingreso: 3000, reparto: '50-30-20' };
+  EJEMPLOS.regla503020.it = { ingreso: 3000, reparto: '50-30-20' };
+  EJEMPLOS.regla503020.ko = { ingreso: 5600000, reparto: '50-30-20' };
+  EJEMPLOS.fondoEmergencia.fr = { gastos: 2000, meses: 6, ahorrado: 1000, porMes: 300 };
+  EJEMPLOS.fondoEmergencia.it = { gastos: 2000, meses: 6, ahorrado: 1000, porMes: 300 };
+  EJEMPLOS.fondoEmergencia.ko = { gastos: 3500000, meses: 6, ahorrado: 1400000, porMes: 420000 };
+  EJEMPLOS.interesCompuesto.fr = { capital: 1000, aporte: 100, tasa: 7, anios: 20 };
+  EJEMPLOS.interesCompuesto.it = { capital: 1000, aporte: 100, tasa: 7, anios: 20 };
+  EJEMPLOS.interesCompuesto.ko = { capital: 1400000, aporte: 140000, tasa: 7, anios: 20 };
+  EJEMPLOS.sueldoHora.fr = { sueldo: 52000, cada: 'anio', horas: 40, viaje: 5 };
+  EJEMPLOS.sueldoHora.it = { sueldo: 52000, cada: 'anio', horas: 40, viaje: 5 };
+  EJEMPLOS.sueldoHora.ko = { sueldo: 72800000, cada: 'anio', horas: 40, viaje: 5 };
+  EJEMPLOS.alquiler.fr = { ingreso: 4000, alquiler: 1120, deposito: 3, otros: 500 };
+  EJEMPLOS.alquiler.it = { ingreso: 4000, alquiler: 1120, deposito: 3, otros: 500 };
+  EJEMPLOS.alquiler.ko = { ingreso: 7000000, alquiler: 1960000, deposito: 1, otros: 840000 };
+  EJEMPLOS.patrimonioNeto.fr = { aEfectivo: 2500, aAhorro: 8000, aInversiones: 15000, aAuto: 9000, dAuto: 6000, dPrestamos: 18000, dTarjetas: 1200 };
+  EJEMPLOS.patrimonioNeto.it = { aEfectivo: 2500, aAhorro: 8000, aInversiones: 15000, aAuto: 9000, dAuto: 6000, dPrestamos: 18000, dTarjetas: 1200 };
+  EJEMPLOS.patrimonioNeto.ko = { aEfectivo: 3500000, aAhorro: 11200000, aInversiones: 21000000, aAuto: 12600000, dAuto: 8400000, dPrestamos: 25200000, dTarjetas: 1680000 };
+  EJEMPLOS.tasaAhorro.fr = { ingreso: 3000, ahorro: 300, objetivo: 20 };
+  EJEMPLOS.tasaAhorro.it = { ingreso: 3000, ahorro: 300, objetivo: 20 };
+  EJEMPLOS.tasaAhorro.ko = { ingreso: 5600000, ahorro: 560000, objetivo: 20 };
+  EJEMPLOS.presupuestoMensual.fr = { ingreso: 3000, gastos: { cVivienda: 900, cServicios: 120, cSuper: 330, cTransporte: 150, cSeguros: 75, cDeudas: 75, cSalidas: 225, cSuscripciones: 75, cCompras: 190, cOtros: 110, cAhorro: 450 } };
+  EJEMPLOS.presupuestoMensual.it = { ingreso: 3000, gastos: { cVivienda: 900, cServicios: 120, cSuper: 330, cTransporte: 150, cSeguros: 75, cDeudas: 75, cSalidas: 225, cSuscripciones: 75, cCompras: 190, cOtros: 110, cAhorro: 450 } };
+  EJEMPLOS.presupuestoMensual.ko = { ingreso: 5600000, gastos: { cVivienda: 1680000, cServicios: 210000, cSuper: 630000, cTransporte: 280000, cSeguros: 140000, cDeudas: 140000, cSalidas: 420000, cSuscripciones: 140000, cCompras: 350000, cOtros: 210000, cAhorro: 840000 } };
 
   // ───────────────────────────── En el navegador ─────────────────────────────
 
@@ -1414,7 +2056,7 @@
       separador: separador === null ? '' : separador,
       sufijo: form.getAttribute('data-sufijo') || '',
       enteros: form.getAttribute('data-enteros') === '1',
-      junto: form.getAttribute('data-junto') === '1',
+      junto: form.getAttribute('data-junto') || '',
     });
     var sugerencias = form.querySelector('[data-sugerencias]');
     var ejemplo = form.querySelector('[data-ejemplo]');
@@ -1527,7 +2169,7 @@
     TASA_INICIAL: TASA_INICIAL,
     ANIOS_INICIAL: ANIOS_INICIAL,
     TOPE_MESES: TOPE_MESES,
-    IDS: ['horas', 'deudas', 'hormiga', 'oportunidad', 'suscripciones', 'metaAhorro', 'costoUso', 'espera', 'reglasNoComprar', 'regla503020', 'fondoEmergencia', 'interesCompuesto', 'sueldoHora', 'alquiler', 'patrimonioNeto', 'tasaAhorro', 'presupuestoMensual'],
+    IDS: ['horas', 'deudas', 'hormiga', 'oportunidad', 'suscripciones', 'metaAhorro', 'costoUso', 'espera', 'reglasNoComprar', 'regla503020', 'fondoEmergencia', 'interesCompuesto', 'sueldoHora', 'alquiler', 'patrimonioNeto', 'tasaAhorro', 'presupuestoMensual', 'gastoDiario', 'dividirGastos', 'inflacion', 'fire', 'deudaTarjeta', 'cuotasContado', 'autoAccesible', 'sinkingFunds'],
     EJEMPLOS: EJEMPLOS,
     DEF: DEF,
     // cuentas puras
@@ -1556,6 +2198,19 @@
     patrimonioNeto: patrimonioNeto,
     tasaAhorro: tasaAhorro,
     presupuestoMensual: presupuestoMensual,
+    cuotaFija: cuotaFija,
+    valorHoyCuotas: valorHoyCuotas,
+    mesesParaMeta: mesesParaMeta,
+    gastoDiario: gastoDiario,
+    dividirGastos: dividirGastos,
+    inflacion: inflacion,
+    fire: fire,
+    deudaTarjeta: deudaTarjeta,
+    tasaDeEquilibrio: tasaDeEquilibrio,
+    cuotasContado: cuotasContado,
+    autoAccesible: autoAccesible,
+    PLAZOS_AUTO: PLAZOS_AUTO,
+    sinkingFunds: sinkingFunds,
     ACTIVOS: ACTIVOS,
     PASIVOS: PASIVOS,
     CATEGORIAS_PRESUPUESTO: CATEGORIAS_PRESUPUESTO,
