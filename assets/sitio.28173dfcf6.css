@@ -1636,6 +1636,7 @@ button.enlace:hover { text-decoration-thickness: 2px; }
 .insignia-lanzamiento--producthunt img { aspect-ratio: 250 / 54; }
 .insignia-lanzamiento--digivated img { aspect-ratio: 250 / 54; }
 .insignia-lanzamiento--roulette img { aspect-ratio: 216 / 56; }
+.insignia-lanzamiento--paycalc img { aspect-ratio: 200 / 40; }
 @media (min-width: 960px) {
 .insignia-lanzamiento { --alto-insignia: 40px; }
 }
