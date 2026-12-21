@@ -1323,6 +1323,63 @@
     return r;
   }
 
+  // ── Lote 3 de la tanda del 21/12/2026 (herramientas-f.cjs) ──
+
+  /**
+   * F.28 · Descuento: precio × (1 − %) y, si hay un segundo descuento encima, × (1 − %2): 20 % + 10 % = 28 %, no 30 %.
+   * También las promos de dos unidades: 2x1 (pagás 1 de 2) y la segunda al 50 % (pagás 1,5 de 2). El impuesto que se
+   * suma al pagar (sales tax de EE. UU.) va sobre el precio con descuento. Con lo que se gana, el precio en horas.
+   * e = { precio (por unidad), tipo? ('porcentaje' | '2x1' | 'segunda50'), pct1?, pct2? (% de 0 a 100),
+   *       impuesto? (% de 0 a 100), pago?, modo? ('hora' | 'mes') }.
+   */
+  var TIPOS_DESCUENTO = ['porcentaje', '2x1', 'segunda50'];
+  function descuento(e) {
+    if (!positivo(e.precio)) return null;
+    var tipo = TIPOS_DESCUENTO.indexOf(e.tipo) >= 0 ? e.tipo : 'porcentaje';
+    var unidades = tipo === 'porcentaje' ? 1 : 2;
+    var original = saturar(e.precio * unidades);
+    var pct1 = 0;
+    var pct2 = 0;
+    var final;
+    if (tipo === 'porcentaje') {
+      pct1 = esNumero(e.pct1) && e.pct1 > 0 ? Math.min(100, e.pct1) : 0;
+      pct2 = esNumero(e.pct2) && e.pct2 > 0 ? Math.min(100, e.pct2) : 0;
+      if (!pct1 && !pct2) return null;
+      if (!pct1) {
+        pct1 = pct2;
+        pct2 = 0;
+      }
+      final = saturar(e.precio * (1 - pct1 / 100) * (1 - pct2 / 100));
+    } else final = tipo === '2x1' ? e.precio : saturar(e.precio * 1.5);
+    if (final < CERO) final = 0;
+    var ahorro = saturar(original - final);
+    var pctReal = saturar((ahorro / original) * 100);
+    var impuesto = esNumero(e.impuesto) && e.impuesto > 0 ? Math.min(100, e.impuesto) : 0;
+    var montoImpuesto = saturar((final * impuesto) / 100);
+    var total = saturar(final + montoImpuesto);
+    var vh = valorHora(e.pago, e.modo);
+    var conHoras = positivo(vh);
+    return {
+      tipo: tipo,
+      unidades: unidades,
+      original: original,
+      pct1: pct1,
+      pct2: pct2,
+      dosDescuentos: pct1 > 0 && pct2 > 0,
+      suma: Math.min(100, pct1 + pct2),
+      final: final,
+      porUnidad: saturar(final / unidades),
+      ahorro: ahorro,
+      pctReal: pctReal,
+      impuesto: impuesto,
+      montoImpuesto: montoImpuesto,
+      total: total,
+      valorHora: conHoras ? vh : null,
+      horas: conHoras ? saturar(total / vh) : null,
+      horasAhorro: conHoras ? saturar(ahorro / vh) : null,
+    };
+  }
+
   /** F.9 · Las reglas del reto de no comprar, como renglones de texto. */
   function reglasLineas(e, T, F, hoy) {
     var L = [];
@@ -1810,6 +1867,44 @@
     },
   };
 
+  // ── Lote 3 de la tanda del 21/12/2026 ──
+
+  DEF.descuento = {
+    estado: function (v, F) {
+      var p = pagoDe(v, F);
+      return {
+        precio: F.leer(v.precio),
+        tipo: TIPOS_DESCUENTO.indexOf(v.tipo) >= 0 ? v.tipo : 'porcentaje',
+        pct1: F.leer(v.pct1),
+        pct2: F.leer(v.pct2),
+        impuesto: F.leer(v.impuesto),
+        pago: p.pago,
+        modo: p.modo,
+      };
+    },
+    calcular: descuento,
+    vista: function (e, T, F) {
+      var r = descuento(e);
+      if (!r) return vacio(T);
+      var html = linea('principal', frase(r.impuesto > 0 ? T.rTotalImpuesto : T.rFinal, { monto: F.monto(r.total) }));
+      html += linea('', frase(T.rAhorro, { monto: F.monto(r.ahorro), n: F.numero(r.pctReal, 1) }));
+      if (r.dosDescuentos) html += linea('', frase(T.rCombinado, { tasa: F.numero(r.pct1, 2), veces: F.numero(r.pct2, 2), n: F.numero(r.pctReal, 2), hasta: F.numero(r.suma, 2) }));
+      if (r.unidades === 2) html += linea('', frase(T.rPorUnidad, { monto: F.monto(r.porUnidad) }));
+      if (r.horas !== null) {
+        html += linea('', frase(T.rHoras, { horas: F.duracion(r.horas, T) }));
+        if (r.horasAhorro > CERO) html += linea('', frase(T.rHorasAhorro, { horas: F.duracion(r.horasAhorro, T) }));
+      }
+      html += linea('titulo', esc(T.tituloPartes));
+      html += linea('item', frase(r.unidades === 2 ? T.rOriginalDos : T.rOriginal, { monto: F.monto(r.original) }));
+      if (r.impuesto > 0) {
+        html += linea('item', frase(T.rAntesImpuesto, { monto: F.monto(r.final) }));
+        html += linea('item', frase(T.rImpuesto, { monto: F.monto(r.montoImpuesto), n: F.numero(r.impuesto, 2) }));
+      }
+      html += linea('nota', esc(T.guia));
+      return html;
+    },
+  };
+
   // ───────────────────────────── Los ejemplos de la spec (los imprime el servidor y los revisa la prueba) ─────────────────────────────
   // Portugués, alemán y japonés (15/12/2026): los montos del inglés pasados a reales (× 5), euros (× 1) y yenes
   // (× 150, redondeado a yenes enteros). Los textos de las páginas traducidas usan estos mismos números.
@@ -2136,6 +2231,19 @@
       it: { ahorros: 12000, gastos: 3200, ingresos: 800, recorte: 400 },
       ko: { ahorros: 16800000, gastos: 4480000, ingresos: 1120000, recorte: 560000 },
     },
+    // Lote 3 de la tanda del 21/12/2026 (herramientas-f.cjs): 20 % y después 10 % más, con lo que se gana por hora
+    // (los de PAGO). Solo el inglés suma un impuesto al pagar (sales tax de EE. UU., 8 %): en los demás países el precio
+    // exhibido ya lo incluye. Portugués × 5, alemán, francés e italiano × 1, japonés × 150 y coreano × 1.400.
+    descuento: {
+      en: { precio: 120, tipo: 'porcentaje', pct1: 20, pct2: 10, impuesto: 8, pago: 28.13, modo: 'hora' },
+      es: { precio: 120000, tipo: 'porcentaje', pct1: 20, pct2: 10, pago: 9000, modo: 'hora' },
+      pt: { precio: 600, tipo: 'porcentaje', pct1: 20, pct2: 10, pago: 140.65, modo: 'hora' },
+      de: { precio: 120, tipo: 'porcentaje', pct1: 20, pct2: 10, pago: 28.13, modo: 'hora' },
+      ja: { precio: 18000, tipo: 'porcentaje', pct1: 20, pct2: 10, pago: 4220, modo: 'hora' },
+      fr: { precio: 120, tipo: 'porcentaje', pct1: 20, pct2: 10, pago: 28.13, modo: 'hora' },
+      it: { precio: 120, tipo: 'porcentaje', pct1: 20, pct2: 10, pago: 28.13, modo: 'hora' },
+      ko: { precio: 168000, tipo: 'porcentaje', pct1: 20, pct2: 10, pago: 39400, modo: 'hora' },
+    },
   };
 
   // Francés, italiano y coreano (16/12/2026) en las calculadoras de antes del lote 12: francés e italiano con los
@@ -2340,7 +2448,7 @@
     TASA_INICIAL: TASA_INICIAL,
     ANIOS_INICIAL: ANIOS_INICIAL,
     TOPE_MESES: TOPE_MESES,
-    IDS: ['horas', 'deudas', 'hormiga', 'oportunidad', 'suscripciones', 'metaAhorro', 'costoUso', 'espera', 'reglasNoComprar', 'regla503020', 'fondoEmergencia', 'interesCompuesto', 'sueldoHora', 'alquiler', 'patrimonioNeto', 'tasaAhorro', 'presupuestoMensual', 'gastoDiario', 'dividirGastos', 'inflacion', 'fire', 'deudaTarjeta', 'cuotasContado', 'autoAccesible', 'sinkingFunds', 'presupuestoViaje', 'duracionAhorros'],
+    IDS: ['horas', 'deudas', 'hormiga', 'oportunidad', 'suscripciones', 'metaAhorro', 'costoUso', 'espera', 'reglasNoComprar', 'regla503020', 'fondoEmergencia', 'interesCompuesto', 'sueldoHora', 'alquiler', 'patrimonioNeto', 'tasaAhorro', 'presupuestoMensual', 'gastoDiario', 'dividirGastos', 'inflacion', 'fire', 'deudaTarjeta', 'cuotasContado', 'autoAccesible', 'sinkingFunds', 'presupuestoViaje', 'duracionAhorros', 'descuento'],
     EJEMPLOS: EJEMPLOS,
     DEF: DEF,
     // cuentas puras
@@ -2384,6 +2492,8 @@
     sinkingFunds: sinkingFunds,
     presupuestoViaje: presupuestoViaje,
     duracionAhorros: duracionAhorros,
+    descuento: descuento,
+    TIPOS_DESCUENTO: TIPOS_DESCUENTO,
     ACTIVOS: ACTIVOS,
     PASIVOS: PASIVOS,
     CATEGORIAS_PRESUPUESTO: CATEGORIAS_PRESUPUESTO,

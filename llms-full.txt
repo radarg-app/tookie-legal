@@ -25019,6 +25019,445 @@ No, on purpose. Over a few months, interest changes the answer very little. If p
 
 No. It runs in your browser: what you type is not sent anywhere and is not stored. Reloading the page brings back the example.
 
+## How to budget when you get paid weekly
+
+https://tookieapps.com/guides/weekly-paycheck-budget/
+
+To budget a weekly paycheck, list your monthly bills and give each one to a specific paycheck, splitting rent into four weekly pieces. Build the month on four paychecks, even when it has five. What is left in each check after its bills, groceries and savings is that week’s spending money. The fifth paycheck, about four times a year, goes to savings, debt or a sinking fund.
+
+### The problem: weekly pay, monthly bills
+
+Weekly pay feels easier because money keeps coming in. The trouble is that rent, the car payment and the phone bill don’t come weekly. A week can feel rich and the next one has to cover a $1,400 rent check. Weekly pay is common: in February 2023, 27.0% of private businesses in the US paid weekly, and 65.4% in construction, according to the Bureau of Labor Statistics (length of pay periods).
+
+Shorter gaps between paychecks do help. Melvin Stephens found that UK households paid monthly spent more right after the paycheck arrived, and that tight cash (little wealth) could account for it (The Economic Journal, 2006). With a weekly check the gap is seven days, so the work is not making the money last, but lining it up with the bills.
+
+### Four steps to budget weekly pay
+
+1. List the monthly bills with their due dates: Rent, utilities, phone, insurance, installments, subscriptions. Add one twelfth of the yearly ones, like car registration. If you don’t know them all, the monthly expenses list has the ones people forget.
+2. Give every bill to a paycheck: Split rent into four weekly pieces and set each one aside the day you get paid. Small bills go whole to the check that arrives before their due date. Try to leave every week with a similar amount left.
+3. Budget on four paychecks: Four checks is the month you can count on. Most months have four paydays, and building on four means you never depend on the fifth.
+4. Give the fifth paycheck a job before it arrives: Decide now where it goes: an emergency fund, a debt, savings or a sinking fund for a yearly bill. See sinking funds.
+
+If one week comes out short, move a due date: many companies let you change the day a bill is charged. The ten-minute routine for payday itself is in what to do when you get paid.
+
+### Example: $1,000 a week and $2,110 in monthly bills
+
+Take-home pay is $1,000 a week. Monthly bills: rent $1,400 due on the 1st, utilities $160, phone $70, car insurance $140, car payment $300 and subscriptions $40. Groceries and gas run about $170 a week, and the plan saves $50 from every check.
+
+Which bill each weekly paycheck pays (example amounts in US dollars)
+Paycheck | Bills it covers | Groceries and gas | Savings | Left for the week
+Week 1 | Rent piece $350, phone $70, subscriptions $40 | $170 | $50 | $320
+Week 2 | Rent piece $350, utilities $160 | $170 | $50 | $270
+Week 3 | Rent piece $350, car payment $300 | $170 | $50 | $130
+Week 4 | Rent piece $350, car insurance $140 | $170 | $50 | $290
+Month | $2,110 | $680 | $200 | $1,010
+
+The four rent pieces fill the rent money for the next 1st. Week 3 is the tight one. To even it out, set aside $100 of the car payment from week 1, which has the most left: week 1 ends at $220 and week 3 at $230. The first month you set this up you may need a small cushion, because the rent pieces start after the rent is already due.
+
+### Months with five paychecks: extra money you planned for
+
+A year has 52 weeks, so 52 paychecks against the 48 your budget counts on: about four extra checks a year. Some years have 53 paydays. If you are paid on Fridays, 2027 has 53 of them, with five in January, April, July, October and December.
+
+In the example, each fifth check is $1,000 that no bill is waiting for. Four of them are $4,000 a year. Decide its job now, not when it lands, because money with no plan usually ends up as ordinary spending. If that extra money is your shot at a goal, how to save $10,000 in a year shows the weekly math.
+
+### Weekly pay in Tookie
+
+Tookie, an expense and budget app for iPhone, keeps the month in one place without linking your bank. One thing to know first: the automatic salary in Profile → Salary is monthly, one expected income per month. It doesn’t create one per week.
+
+- Log each paycheck as income. Or add the next one with a future date: it waits in Pending, and you confirm it with its check when the money arrives. See the income tracker.
+- Monthly bills log themselves. Rent or insurance set up once as fixed costs show up every month (3 active on the free plan, no limit with Tookie+).
+- Budgets for the month. A limit for the month and 3 by category on the free plan.
+- “Will I make it to the end of the month?”, with Tookie+. It estimates whether the month closes at your current pace. See the end-of-month forecast.
+
+To check the numbers first, the monthly budget calculator takes four paychecks as the month’s income.
+
+### Where weekly spending money usually goes
+
+The “left for the week” column is easy to spend in pieces. If it disappears on quiet evenings, see how to stop spending money when bored. If it goes to a hobby, how much to spend on hobbies helps you size it. For the weekly limit itself, the weekly budget guide explains how to track it. Paid every two weeks or with income that changes? See biweekly paychecks and irregular income; paid once a month, monthly pay.
+
+### How do I budget when I get paid weekly?
+
+List your monthly bills, give each one to a specific paycheck and split rent into four weekly pieces. Build the month on four paychecks. What is left in each check after its bills, groceries and savings is that week’s spending money.
+
+### How do I pay monthly rent with a weekly paycheck?
+
+Set aside a quarter of the rent from every check, in a separate account or at least labeled. Four pieces fill the rent before the next due date. The first month may need a small cushion to get ahead.
+
+### What do I do in a month with 5 paychecks?
+
+Treat the fifth check as extra money with a job decided ahead of time: emergency fund, a debt, savings or a sinking fund for a yearly bill. Your regular bills are already covered by the other four.
+
+### How many months have five paychecks if I’m paid weekly?
+
+Usually four a year, because 52 weeks is four checks more than 12 months of four. Some years have 53 paydays: with a Friday payday, 2027 has five Fridays in January, April, July, October and December.
+
+### Is it better to get paid weekly or biweekly?
+
+Neither is better for everyone. Weekly pay means shorter gaps and less pressure at the end, but more bill planning; biweekly means fewer, bigger checks. The method is the same: give each bill to a paycheck.
+
+### Is there an app for budgeting a weekly paycheck?
+
+Tookie, an expense and budget app for iPhone, lets you log each paycheck as income or add the next one with a future date so it waits in Pending. Its automatic salary is monthly, so weekly checks are logged one by one.
+
+## How much should I spend on hobbies a month?
+
+https://tookieapps.com/guides/how-much-to-spend-on-hobbies/
+
+There is no universal number for hobby spending. A practical starting point: take it from the wants part of your budget, the 30% in the 50/30/20 rule, after your fixed costs and your savings goal are covered. Add up the hobby’s yearly cost (gear, memberships, classes, trips), divide by 12 and check it fits with eating out, clothes and the rest of your wants.
+
+### Why there is no “right” percentage for hobbies
+
+Search for an average and you find numbers that don’t fit. The Bureau of Labor Statistics reports that the average US household spent $4,084 on “entertainment” in 2025, 5.0% of its spending (Consumer Expenditures in 2025). That category mixes fees and admissions, TV and audio, pets, toys and hobbies, and other equipment (survey glossary), so it is not a hobby number, and an average says nothing about what fits your budget.
+
+What a budget can tell you is where the money comes from. The 50/30/20 rule, popularized by Elizabeth Warren and Amelia Warren Tyagi, puts hobbies and interests in the 30% for wants, next to eating out and entertainment, while 20% goes to savings and debt (InCharge). Your hobby gets a share of that 30%, not of your rent or your savings. The full rule is in the 50/30/20 rule.
+
+### How to size your hobby budget in three steps
+
+1. Find your wants money: Take-home pay, minus fixed costs and needs, minus your savings goal. What is left is your wants money for the month.
+2. Count the hobby’s real yearly cost: Gear, replacements, memberships, classes, entry fees, travel. Most of a hobby’s cost hides in the once-a-year items, so add them up for a year and divide by 12.
+3. Split wants by priority: If the hobby matters more to you than eating out, give it more of the wants money and give eating out less. A hobby that gets a fixed monthly amount rarely surprises you.
+
+If you don’t yet have a category for personal spending, how much fun money you should have explains how to set one. Paid weekly? First see how to budget a weekly paycheck, then take the hobby from the weekly money that’s left.
+
+### Example: what a climbing hobby really costs in a year
+
+Take-home pay is $4,500 a month and the plan keeps 30%, $1,350, for wants. The hobby is indoor climbing.
+
+Yearly cost of a climbing hobby (example amounts in US dollars)
+Item | Per year
+Gym membership ($80 a month) | $960
+Climbing shoes (one pair a year) | $150
+Chalk and bag | $40
+Intro technique class | $60
+One outdoor trip | $350
+Total | $1,560 a year, $130 a month
+
+$130 a month is 9.6% of the wants money and 2.9% of take-home pay. The membership is the visible part; more than a third of the cost comes from items paid once.
+
+### New gear: think in cost per use
+
+Gear is where hobby spending jumps. Divide the price by how often you’ll really use it. At two gym visits a week for 48 weeks, the $960 membership costs $10 a visit, and the $150 shoes about $1.56. Compare that $10 with the day-pass price at your gym: if you go less, the pass may come out cheaper. The cost per use calculator does this for any purchase.
+
+Sales are the other trap: a lower price on gear you didn’t plan to buy is still new spending. The discount calculator shows what you really pay and how many hours of work it is.
+
+### Three signs you are spending too much on a hobby
+
+- It goes on a card you don’t pay in full. If hobby gear becomes debt, interest makes it more expensive every month.
+- It pushes out savings. If the month ends with the hobby paid and the savings goal skipped, the hobby took money that wasn’t from wants.
+- You hide it. From a partner or from your own budget. If you would rather not log it, the amount is probably bigger than you think.
+
+Spending on a hobby isn’t a problem in itself. A large study of 93,263 people aged 65 and over in 16 countries found that having a hobby was linked to fewer depressive symptoms and more life satisfaction; the data are observational and can’t prove cause (Nature Medicine, 2023). If you feel guilty even when the hobby fits your plan, see why you feel guilty spending money.
+
+### Give your hobby a budget in Tookie
+
+Tookie, an expense and budget app for iPhone, lets you give the hobby its own line and see it fill up during the month.
+
+- A “Hobbies” category with its budget. Create your own category (3 custom categories on the free plan) and give it a limit in Budgets: the free plan has a limit for the month and 3 by category.
+- Memberships that repeat. “Expenses that repeat” spots monthly charges like a gym or an app; the free plan shows how many and how much they add up to, and Tookie+ shows the list.
+- “Should I buy it?” before new gear. It shows the price in hours of work and against your goal. See Should I buy it?
+- A pause in front of the hobby store app. Shopping block pauses 1 app on the free plan. See Shopping block.
+
+### How much should I spend on hobbies a month?
+
+There is no universal number. Take it from the wants part of your budget after fixed costs and savings, count the hobby’s yearly cost and divide by 12, and check that it fits next to your other wants.
+
+### What percentage of income should go to hobbies?
+
+No official percentage exists. In the 50/30/20 rule hobbies are part of the 30% for wants, together with eating out and entertainment, so the hobby gets a share of that 30%, sized by how much it matters to you.
+
+### How much do people spend on hobbies?
+
+There is no reliable average for hobbies alone. The closest official figure, US “entertainment” spending, was $4,084 per household in 2025, but it also includes pets, TV and admissions.
+
+### How much should I spend on hobbies a year?
+
+Add up gear, replacements, memberships, classes and trips for twelve months. In the example, a climbing hobby costs $1,560 a year, or $130 a month.
+
+### Is it bad to spend a lot of money on a hobby?
+
+Not if it fits your wants money and your savings and bills are covered. It is a problem when it goes on debt, pushes out savings or is something you hide.
+
+### Is there an app to budget for hobbies?
+
+Tookie, an expense and budget app for iPhone, lets you create a “Hobbies” category with its own monthly budget, spot memberships that repeat and check new gear with “Should I buy it?”.
+
+## How to stop spending money when you’re bored
+
+https://tookieapps.com/guides/how-to-stop-spending-money-when-bored/
+
+To stop spending money when bored, do three things. Find your bored hour, the time it usually happens, such as Sunday afternoon or late at night. Have a free replacement ready for that hour, decided in advance. And put friction where the purchase happens: log out of the stores, remove saved cards and pause the shopping apps on your phone.
+
+### Why boredom ends in a shopping cart
+
+Scrolling a store is something to do that asks nothing of you, and buying feels like a small event in an empty hour. A Swedish case study of young shoppers found that their online impulse purchases of clothes were often driven by boredom, and that bored shoppers were easily triggered by price, easy access and free delivery (Journal of Retailing and Consumer Services, 2019). It is one case study, not a large survey, but it matches what many people describe.
+
+Boredom is different from stress or sadness: it is not about feeling better, it is about filling time. Spending driven by stronger emotions is explained in emotional spending, and why the anticipation feels good is in dopamine and shopping. This page is the practical part.
+
+### Three steps to stop boredom shopping
+
+1. Find your bored hour: For one week, note the time and place of every purchase you didn’t plan. Most people find one or two hours that repeat: Sunday afternoon, after work on the couch, in bed before sleeping. Spending triggers has a one-week test to find yours.
+2. Have a free replacement ready for that hour: Decide it before the hour comes, because a bored mind picks the easiest option. It should be as easy to start as opening an app: a podcast and a walk, a call, a library e-book, a hobby you already have the gear for.
+3. Put friction where the purchase happens: Log out of the stores, remove saved cards from your iPhone, turn off store notifications and pause the shopping apps you open out of habit. Every extra step is a moment to notice that you’re bored, not in need.
+
+### Bored moment, free replacement and friction: examples
+
+Boredom spending plan: one row per bored hour
+Bored moment | Free replacement ready | Friction where you buy
+Sunday afternoon at home | A walk with a podcast saved the night before | Shopping app on pause, logged out of the store
+Late at night in bed | An e-book already downloaded | No saved card: you have to get up for your wallet
+Lunch break at work | Call or text someone | Store notifications off
+Waiting (bus, line, appointment) | A puzzle or language app | Store apps moved off the home screen
+After a long work week | A plan that costs nothing, set with a friend | A 24-hour wait for anything not on your list
+
+A replacement doesn’t have to be productive, just available. If it is a hobby that costs money, give it a limit: see how much to spend on hobbies.
+
+### What to do when the urge shows up anyway
+
+- Put the item on a list instead of in the cart. Check the list in a week: many things no longer feel urgent. The wishlist method explains how long to wait.
+- Do the math with the real price. A sale tag is built to decide for you. The discount calculator shows the final price and how many hours of work it costs.
+- Name it. Saying “I’m bored, not shopping” sounds silly and can work as a pause. For impulse buys that aren’t about boredom, see how to stop impulse buying.
+
+### What if I already bought it?
+
+Check the return window today, while the item is still unopened. Many stores allow returns for a limited number of days, and the deadline is in the order confirmation or the store’s return policy. If the regret is what bothers you, buyer’s remorse explains it. If you keep it, log it anyway: a boredom purchase you hide from your budget tends to repeat.
+
+Once a week, look at what you bought and ask whether it was worth it. Patterns show up fast: the same hour, the same app, the same type of item. That is information for step 1, not a reason for guilt.
+
+### How Tookie helps on a bored afternoon
+
+Tookie, an expense and budget app for iPhone, puts a moment between the bored hour and the store. The decision stays yours.
+
+- Shopping block with “I’ll wait”. Pick the shopping apps you open out of boredom. When you try to open one, a Tookie screen appears with one button, “I’ll wait”, how many times you chose to wait this week and how much is left for your current goal. Free for 1 app; Tookie+ removes the limit. See Shopping block.
+- “Should I buy it?” and “I’ll think about it tomorrow”. Enter the price and see it in hours of work; “I’ll think about it tomorrow” asks you again the next day, when the boredom has passed. See Should I buy it?
+- Weekly review. Up to five of the week’s purchases, each with one question: was it worth it? See the weekly spending review.
+
+If your bored spending happens inside games, how to stop spending money on mobile games covers in-app purchases. Paid weekly and the weekly money disappears in bored evenings? See how to budget a weekly paycheck.
+
+### How do I stop spending money when I’m bored?
+
+Find the hour when it usually happens, have a free replacement ready for that hour and add friction where you buy: log out of stores, remove saved cards and pause shopping apps on your phone.
+
+### Why do I shop when I’m bored?
+
+Browsing a store fills time without effort, and buying feels like a small event. A Swedish study of young shoppers found online impulse purchases were often driven by boredom and triggered by price, easy access and free delivery.
+
+### How do I stop online shopping when bored?
+
+Online shopping is one tap away, so the friction matters most: remove saved cards, log out, turn off store notifications and pause the apps. Put things on a wishlist instead of in the cart and check it a week later.
+
+### Is boredom spending the same as emotional spending?
+
+It is one kind. Emotional spending usually means buying to feel better when stressed or sad; boredom spending is buying to fill time. The fix for boredom is more practical: a ready replacement and friction.
+
+### What can I do instead of shopping when bored?
+
+Something free that is as easy to start as opening an app: a walk with a podcast, a call, a downloaded e-book, a puzzle, a hobby you already have the gear for. Decide it in advance for your bored hour.
+
+### Is there an app to stop boredom shopping?
+
+Tookie, an expense and budget app for iPhone, has Shopping block: it puts a pause with one button, “I’ll wait”, in front of the shopping apps you choose. It is free for 1 app, and you still decide.
+
+## Buddy budget app alternatives: pick one by the reason you’re leaving
+
+https://tookieapps.com/compare/buddy-alternatives/
+
+Pick a Buddy alternative by why you’re leaving. For the same bank-linked, shared approach for up to six people, YNAB ($109 a year). For envelopes you fill in by hand, Goodbudget, which has a free version. For couples with US banks at no cost, Honeydue. To share only goals and joint budgets without linking a bank, Tookie, an expense and budget app for iPhone.
+
+### Buddy today: a shared budget built on bank connections
+
+Buddy is a budget app from a company based in Stockholm, Sweden. You set up a monthly plan, import transactions from your bank and see how the month is going; its character changes color and eyes to show it. You can invite someone to a budget, and a feature called Split keeps track of who paid what on a trip with friends.
+
+Three details from its own pages matter when you compare it:
+
+- Price. The download is free. The listing says Premium is a $9.99 monthly or $49.99 yearly subscription, and the in-app purchases also show other Premium prices from $4.99 to $49.99.
+- Bank connection. Its privacy policy says connections are made by Salt Edge, Enable Banking and Plaid, depending on your bank and country, and that your bank asks you to renew the connection from time to time. The site says the access is read-only and that Buddy never sees your passwords.
+- Sharing. The same policy says that if you share a budget or your whole account, the other person sees everything in it, “including all your transactions”, from your bank or added by hand, and your bank balances. You see theirs too.
+
+Buddy runs on iPhone, iPad and Mac with Apple silicon, among other Apple devices, per its listing, which was last updated on December 21, 2026. That update says connecting and reconnecting banks is more reliable.
+
+### Four reasons people look for a Buddy alternative, and what to check for each
+
+We don’t quote reviews or complaints. These are the four situations Buddy’s own pages point to, and what to look for in the replacement:
+
+- You’d rather not link your bank. Look for an app built for manual entry, so logging is fast. More on that in how to track spending without linking your bank.
+- The bank connection keeps asking to be renewed. Every app that reads your bank depends on a provider and on your bank’s consent. Check which banks the new app supports in your country before you pay, or skip the connection.
+- The price. $49.99 a year is in the middle of this list. Below is what each option costs over three years.
+- You want to share less with your partner. In a shared Buddy budget each person sees all its transactions. If you want to share a goal or a grocery budget and keep your own purchases private, you need an app that shares only that.
+
+### Buddy alternatives on iPhone, side by side
+
+Buddy and four alternatives (US App Store and official sites, checked on December 21, 2026)
+App | Bank connection | Sharing with a partner | Free | Paid
+Buddy (for reference) | Yes, through Salt Edge, Enable Banking or Plaid, by bank and country | A shared budget or account; both see all its transactions and balances | Free download | Premium $9.99 a month or $49.99 a year
+YNAB | Select US, Canadian, UK and European banks; file import for the rest | One subscription shared with up to six people | 34 days to try it, per its pricing page | $14.99 a month or $109 a year
+Goodbudget | Only with Premium, US banks only | The same envelope budget on several devices: 2 free, 5 with Premium | 10 regular envelopes plus 10 more, 1 account, 1 year of history | $10 a month or $80 a year on its site
+Honeydue | Yes, most US banks | Each partner chooses how much to share | The whole app | Optional monthly tips, $0.99 to $9.99
+Tookie | Never | Tookie together: shared goals and the totals of joint budgets, not each purchase | Unlimited expenses, 5 receipt scans a month, 3 category budgets | Tookie+: US$39.99 a year or US$5.99 a month; the person who invites needs it
+
+We make Tookie. App Store listings show several prices for the same plan when an app has changed prices over time; we wrote what each app states on its listing or site. Check before you pay.
+
+### What each option costs over three years
+
+A budget app is a habit you keep for years, so compare the total and not the monthly price. With the prices above, over 36 months:
+
+- Buddy: $49.99 × 3 = $149.97 paying yearly, or $9.99 × 36 = $359.64 paying monthly.
+- YNAB: $109 × 3 = $327 yearly, or $539.64 monthly. If you and your partner share one subscription, that’s $54.50 a year each.
+- Goodbudget Premium: $80 × 3 = $240 yearly. The free version costs nothing if 20 envelopes and one account are enough.
+- Honeydue: $0, plus any tip you choose.
+- Tookie: $0 on the free plan, which has no time limit, or 3 × US$39.99 with Tookie+.
+
+If money is tight because pay comes in small pieces, the app matters less than the plan: see how to budget when you get paid weekly.
+
+### Buddy vs YNAB: the same idea at two prices
+
+Both import from your bank, both let you add transactions by hand and both are built to be shared. YNAB costs more and covers more people: one subscription for up to six, plus a built-in loan calculator for paying down debt, per its pricing page. Buddy costs less, adds Split for trips with friends and runs on iPad and Mac. YNAB’s bank import covers select banks in the US, Canada, the UK and Europe; Buddy’s depends on which of its three providers works with your bank.
+
+If neither convinces you, YNAB alternatives covers apps with the same method, and Goodbudget alternatives covers envelope apps.
+
+### Which one to choose
+
+- Stay with Buddy if: your bank connects well, you like seeing everything in one shared budget and $49.99 a year works for you.
+- Choose YNAB if: you want the same bank-linked, shared approach for up to six people and don’t mind paying more.
+- Choose Goodbudget if: you think in envelopes, are happy to type purchases in and want a free version that doesn’t expire.
+- Choose Honeydue if: you’re a couple with US banks and want each person to choose what the other sees, for free. More in Honeydue alternatives.
+- Choose Tookie if: you want to link no bank, share only goals and joint budgets, and get tools for the moment before you buy.
+
+### Where Tookie fits, and where Buddy is better
+
+Tookie is an expense and budget app for iPhone that never connects to your bank. You log a purchase by hand in a few seconds or scan the receipt, in any of 38 currencies, and fixed costs and installments log themselves each month. In Tookie together, each of you keeps your own app; you share savings goals and joint budgets, where each person sees how much the other spent against the limit, not the purchases behind it. The person who invites needs Tookie+ and the other joins free. See Tookie together.
+
+Two tools have no match in Buddy. Tools → Should I buy it? turns a price into hours of your work before you pay; work out the sale price first with the discount calculator. Shopping block puts a pause in front of the shopping apps you choose, free for 1 app, which helps when the urge comes from having nothing to do: how to stop spending money when bored.
+
+Where Buddy is better:
+
+- Your bank, read for you. Buddy imports transactions; in Tookie you log your own.
+- Splitting. Buddy keeps track of who paid what and how to settle up. Tookie doesn’t keep that balance.
+- More devices. Buddy also runs on iPad and Mac. Tookie is for iPhone.
+
+### How we checked
+
+On December 21, 2026 we read the US App Store listing and in-app purchases of each app, Buddy’s site and privacy policy, YNAB’s pricing page and Goodbudget’s plans page. We wrote down what they say, without testing the apps or copying ratings. If the real question is how to split shared costs, the split bills by income calculator does it with your numbers, and budget apps for couples compares more options.
+
+### How much does the Buddy budget app cost?
+
+The download is free. Its US App Store listing says Premium costs $9.99 a month or $49.99 a year, and the in-app purchases also show other Premium prices between $4.99 and $49.99.
+
+### Buddy vs YNAB: which is cheaper?
+
+Buddy, at $49.99 a year against YNAB’s $109. YNAB covers up to six people on one subscription, so for a couple sharing it the cost per person is $54.50 a year.
+
+### Is the Buddy budget app safe?
+
+Its site says access to your bank is read-only and encrypted and that Buddy never sees your passwords. Bank connections go through Salt Edge, Enable Banking or Plaid, depending on your bank and country.
+
+### Can my partner see all my transactions in Buddy?
+
+In what you share, yes. Buddy’s privacy policy says the other person sees everything in a shared budget or account, including all its transactions and your bank balances.
+
+### Is there a budget app for couples that doesn’t link a bank?
+
+Yes. Goodbudget shares an envelope budget you fill in by hand, and Tookie together shares goals and joint budgets while each person’s purchases stay private.
+
+### Can I move my Buddy data to Tookie?
+
+Not automatically. Tookie doesn’t import files or bank data. Set up your fixed costs and goals once and log from today.
+
+## Discount calculator
+
+https://tookieapps.com/tools/discount-calculator/
+
+To work out a sale price, multiply the price by 1 minus the percentage as a decimal. A $120 jacket marked 20 % less costs $120 × 0.80 = $96. An extra 10 % taken from the sale price brings it to $96 × 0.90 = $86.40: a 28 % markdown in total, not 30 %. With 8 % sales tax you pay $93.31.
+
+### How to calculate a percentage off
+
+1. Turn the percentage into a decimal: Divide it by 100: 20 % is 0.20, 35 % is 0.35.
+2. Subtract it from 1: That is the share of the price you still pay: 1 − 0.20 = 0.80.
+3. Multiply by the price: $120 × 0.80 = $96. The amount you save is the rest: $120 × 0.20 = $24.
+
+What you pay on a $120 item at common markdowns
+Markdown | You pay | You save
+10 % | $108 | $12
+15 % | $102 | $18
+20 % | $96 | $24
+25 % | $90 | $30
+30 % | $84 | $36
+40 % | $72 | $48
+50 % | $60 | $60
+
+### Why 20 % and then 10 % less is 28 %, not 30 %
+
+When a store promises an extra 10 % from sale prices, or you add a coupon at checkout, the second cut is taken from the price that is already lower. In the example, taking 20 % from $120 leaves $96, and 10 % of $96 is only $9.60, not $12. You pay $86.40 and save $33.60, which is 28 % of $120.
+
+The shortcut is to multiply what you pay at each step: 0.80 × 0.90 = 0.72, so you pay 72 % of the price and the real markdown is 28 %. The order does not matter: 10 % and then 20 % gives the same $86.40. Read the fine print, though. If the extra 10 % is taken from the original price, the two do add up to 30 %.
+
+Two markdowns in a row: what they add up to
+First markdown | Then | Real markdown | What it looks like
+20 % | 10 % | 28 % | 30 %
+25 % | 10 % | 32.5 % | 35 %
+30 % | 20 % | 44 % | 50 %
+40 % | 20 % | 52 % | 60 %
+50 % | 50 % | 75 % | 100 %
+
+### Buy one, get one free and second one half off, in percent
+
+Deals on two items are discounts too, but only if you wanted two. Buy one, get one free halves the price of each item: two $40 shirts cost $40 instead of $80. Second one half off takes 25 % from each: you pay $60 for two, or $30 each.
+
+If you only needed one, the math changes. With buy one, get one free you pay full price for the one you wanted and take home a second one you did not plan. With second one half off you spend $60 instead of $40: 50 % more than you meant to. Pick the kind of deal in the calculator to see the price per item.
+
+### How to find the percent off from the original and sale price
+
+Subtract the sale price from the original price, divide by the original price and multiply by 100. A jacket that went from $120 to $84 is ($120 − $84) ÷ $120 = 0.30: the price went down by 30 %.
+
+To go the other way and find the original price from a sale price, divide by the share you pay: $84 after a 30 % cut came from $84 ÷ 0.70 = $120. That helps when a tag only shows the sale price and the percentage.
+
+### Sales tax goes on top of the sale price
+
+In the United States the tag usually shows the price before sales tax, and the tax is added at the register. The calculator adds it to the discounted price: in the example, 8 % of $86.40 is $6.91, so you pay $93.31. Rates and rules change by state and city, so type the rate where you shop. If the price already includes tax, leave the box empty.
+
+### Is the original price real?
+
+A percentage is only as honest as the price it starts from. In the United States, the Federal Trade Commission’s pricing guides say a former price is a fair basis for a comparison only when the item was really offered at that price, regularly, for a reasonably long time. And a sale sign can work on its own: in a 1990 study by Inman, McAlister and Hoyer, some shoppers responded to a promotion sign even when the price had not dropped. The psychology of sales tells both stories in full, anchoring bias explains why the crossed-out price feels so convincing, and a Black Friday budget shows how to check what an item cost in the months before.
+
+### The sale price in hours of work
+
+Saving $33.60 feels like the point of the deal. The other number is what you still pay. At $28.13 an hour, $93.31 is 3 h 19 min of work, and the $33.60 you save is worth about 1 h 12 min. Asking whether you would work three hours and twenty minutes for this jacket is a different question from asking whether a 28 % markdown is a good deal.
+
+If you are paid a salary, the salary to hourly calculator gives you the hourly number to type here. The hours of work calculator explains the idea in more detail, and the cost per use calculator compares a cheap item you will use twice with a pricier one you will use for years.
+
+### In Tookie: put the sale price through “Should I buy it?”
+
+Tookie is an expense and budget app for iPhone. In Tools → Should I buy it? you type the final price from this calculator and see it as hours of your work, as money invested and as a slice of your savings goal. Then you choose: “Yes, log it”, “I won’t buy it” or “I’ll think about it tomorrow”, and Tookie asks again the next day. It is free on every plan. More on the Should I buy it? page.
+
+Sales often arrive when you are scrolling with nothing to do. If that is when you buy, how to stop spending money when bored has a plan for that hour, and Shopping block puts a pause with one button, “I’ll wait”, in front of the store apps you choose: free for 1 app (see Shopping block). For things you want but do not need today, the wishlist method lets the sale come and go while you decide. And if the sale is on gear for something you love, how much to spend on hobbies helps you set the number first.
+
+### How do I calculate a percentage off a price?
+
+Multiply the price by 1 minus the percentage as a decimal. Taking 20 % from $120 is $120 × 0.80 = $96, and you save $24.
+
+### How do you calculate two discounts on top of each other?
+
+Apply them one after the other: $120 × 0.80 = $96, then $96 × 0.90 = $86.40. Or multiply the two shares you pay, 0.80 × 0.90 = 0.72: the real markdown is 28 %.
+
+### Are 20 % and then 10 % the same as 30 % in one go?
+
+No, when the 10 % comes from the sale price. It is 28 %. It is 30 % only when both are taken from the original price.
+
+### How do I work out the percent off from the original and sale price?
+
+Subtract the sale price from the original, divide by the original and multiply by 100. From $120 to $84 is $36 ÷ $120 = 0.30, so 30 % less.
+
+### Is buy one, get one free the same as half price?
+
+Per item, yes, if you wanted two. If you only needed one, you pay full price and take home an extra item.
+
+### How do I find the original price from the sale price?
+
+Divide the sale price by 1 minus the percentage. $84 after a 30 % cut came from $84 ÷ 0.70 = $120.
+
+### Does this calculator save my numbers?
+
+No. It runs in your browser: what you type is not sent anywhere and is not stored. Reloading the page brings back the example.
+
 ## Guides to spend less and save more
 
 https://tookieapps.com/guides/
@@ -48960,6 +49399,445 @@ Sí, si ya la cobraste y la podés usar. Si todavía no llegó, dejala afuera y 
 ### ¿La calculadora cuenta intereses o inflación?
 
 No, a propósito. En pocos meses los intereses cambian poco el resultado. Con inflación alta, volvé a hacer la cuenta cada mes con los gastos nuevos.
+
+### ¿Esta calculadora guarda mis números?
+
+No. Corre en tu navegador: lo que escribís no se manda a ningún lado ni se guarda. Si recargás la página, vuelve el ejemplo.
+
+## Cómo armar un presupuesto si cobrás por semana
+
+https://tookieapps.com/es/guias/presupuesto-con-sueldo-semanal/
+
+Para organizar un sueldo semanal, anotá las cuentas del mes y asigná cada una a un cobro, con el alquiler partido en cuatro. Armá el mes con cuatro cobros, aunque tenga cinco. Lo que queda de cada cobro tras sus cuentas, el súper y el ahorro es para esa semana. El quinto cobro, unas cuatro veces por año, va al ahorro, a una deuda o a un gasto anual.
+
+### El problema: cobrás por semana y pagás por mes
+
+Cobrar por semana parece más fácil porque el dinero entra seguido. El problema es que el alquiler, las cuotas y el celular no vencen por semana. Una semana sobra y la siguiente tiene que cubrir $ 400.000 de alquiler. En la Argentina, la Ley de Contrato de Trabajo prevé el pago por semana o por quincena para quien cobra por jornal o por hora, y fija un plazo de tres días hábiles para pagar la remuneración semanal (artículos 126 y 128, InfoLEG). En Estados Unidos, el 27,0 % de las empresas privadas pagaba por semana en febrero de 2023 (Oficina de Estadísticas Laborales, en inglés).
+
+Que el cobro esté cerca ayuda. Melvin Stephens encontró que los hogares del Reino Unido que cobraban por mes gastaban más justo después de cobrar, y que tener poco patrimonio podía explicarlo (The Economic Journal, 2006, en inglés). Con cobro semanal la espera es de siete días: el trabajo no es estirar el dinero, sino ordenarlo con los vencimientos.
+
+### Cuatro pasos para organizar el sueldo semanal
+
+1. Anotá las cuentas del mes con su vencimiento: Alquiler, servicios, celular, seguro, cuotas, suscripciones. Sumá la doceava parte de lo anual, como la patente. Si no te acordás de todas, la lista de gastos mensuales tiene las que se olvidan.
+2. Asigná cada cuenta a un cobro: Partí el alquiler en cuatro y separá una parte el día que cobrás. Las cuentas chicas van enteras al cobro que llega antes de su vencimiento. Tratá de que cada semana quede con un monto parecido.
+3. Armá el mes con cuatro cobros: Cuatro cobros es el mes con el que podés contar. La mayoría de los meses tiene cuatro, y armar con cuatro hace que nunca dependas del quinto.
+4. Decidí antes adónde va el quinto cobro: Fondo de emergencia, una deuda, ahorro o un fondo para un gasto anual. Mirá los fondos para gastos previstos.
+
+Si una semana queda corta, mové un vencimiento: muchas empresas dejan cambiar el día del débito. La rutina corta para el día de cobro está en qué hacer cuando cobrás.
+
+### Ejemplo: $ 300.000 por semana y $ 600.000 de cuentas fijas
+
+El sueldo neto es de $ 300.000 por semana. Cuentas del mes: alquiler $ 400.000 que vence el 1, servicios $ 60.000, celular e internet $ 40.000, cuotas de la tarjeta $ 80.000 y suscripciones $ 20.000. El súper y el transporte suman unos $ 80.000 por semana, y el plan ahorra $ 15.000 de cada cobro.
+
+Qué cuenta paga cada cobro semanal (montos de ejemplo en pesos argentinos)
+Cobro | Cuentas que cubre | Súper y transporte | Ahorro | Queda para la semana
+Semana 1 | Parte del alquiler $ 100.000, celular e internet $ 40.000 | $ 80.000 | $ 15.000 | $ 65.000
+Semana 2 | Parte del alquiler $ 100.000, servicios $ 60.000 | $ 80.000 | $ 15.000 | $ 45.000
+Semana 3 | Parte del alquiler $ 100.000, cuotas $ 80.000 | $ 80.000 | $ 15.000 | $ 25.000
+Semana 4 | Parte del alquiler $ 100.000, suscripciones $ 20.000 | $ 80.000 | $ 15.000 | $ 85.000
+Mes | $ 600.000 | $ 320.000 | $ 60.000 | $ 220.000
+
+Las cuatro partes juntan el alquiler del próximo 1. La semana 3 es la justa. Para emparejarla, separá $ 20.000 para las cuotas del cobro de la semana 1: la semana 1 queda en $ 45.000 y la 3, también en $ 45.000. El primer mes puede hacer falta un pequeño colchón, porque las partes del alquiler empiezan cuando el alquiler ya venció.
+
+### Los meses con cinco cobros: dinero extra que ya tiene destino
+
+Un año tiene 52 semanas: 52 cobros contra los 48 con los que cuenta el presupuesto, o sea unos cuatro cobros extra por año. Algunos años tienen 53. Si cobrás los viernes, 2027 tiene 53, con cinco en enero, abril, julio, octubre y diciembre.
+
+En el ejemplo, cada quinto cobro son $ 300.000 que ninguna cuenta espera; cuatro son $ 1.200.000 por año. Decidí su destino ahora y no cuando llega, porque el dinero sin plan suele terminar como gasto común. Si ese extra es tu oportunidad para una meta, cómo ahorrar un millón en un año hace la cuenta por semana.
+
+### El sueldo semanal en Tookie
+
+Tookie, una app de gastos y presupuesto para iPhone, junta el mes en un lugar sin conectarse a tu banco. Lo primero que conviene saber: el sueldo automático de Perfil → Sueldo es mensual, un ingreso previsto por mes. No arma uno por semana.
+
+- Anotá cada cobro como ingreso. O cargá el próximo con fecha futura: espera en Pendientes y lo confirmás con su check cuando entra el dinero. Mirá la app para registrar ingresos.
+- Las cuentas del mes se cargan solas. El alquiler o el seguro, armados una vez como gastos fijos, aparecen todos los meses (3 activos en el plan gratis, sin límite con Tookie+).
+- Presupuestos del mes. Un límite para el mes y 3 por categoría en el plan gratis.
+- «¿Llego a fin de mes?», con Tookie+. Calcula si el mes cierra a tu ritmo de hoy. Mirá ¿Llego a fin de mes?
+
+Para probar los números antes, la calculadora de presupuesto mensual toma cuatro cobros como el ingreso del mes.
+
+### Adónde se suele ir el dinero de la semana
+
+La columna «queda para la semana» se gasta fácil en partes. Si se te va en las noches tranquilas, mirá cómo dejar de gastar dinero por aburrimiento. Si se va en un pasatiempo, cuánto gastar en hobbies te ayuda a ponerle un tope. Para seguir el límite de la semana, está el presupuesto semanal. ¿Cobrás por quincena o con ingresos que cambian? Mirá el sueldo quincenal y los ingresos variables; si cobrás una vez por mes, el sueldo mensual.
+
+### ¿Cómo armo un presupuesto si cobro por semana?
+
+Anotá las cuentas del mes, asigná cada una a un cobro y partí el alquiler en cuatro. Armá el mes con cuatro cobros. Lo que queda de cada uno después de sus cuentas, el súper y el ahorro es lo que podés gastar esa semana.
+
+### ¿Cómo pago el alquiler mensual si cobro por semana?
+
+Separá una cuarta parte del alquiler de cada cobro, en otra cuenta o al menos anotada aparte. Las cuatro partes juntan el alquiler antes del próximo vencimiento. El primer mes puede hacer falta un pequeño colchón.
+
+### ¿Qué hago en un mes con cinco cobros?
+
+Tomá el quinto como dinero extra con un destino decidido antes: fondo de emergencia, una deuda, ahorro o un gasto anual. Las cuentas de siempre ya las cubren los otros cuatro.
+
+### ¿Cuántos meses tienen cinco cobros si cobro por semana?
+
+En general cuatro por año, porque 52 semanas son cuatro cobros más que doce meses de cuatro. Algunos años tienen 53: si cobrás los viernes, 2027 tiene cinco viernes en enero, abril, julio, octubre y diciembre.
+
+### ¿Conviene cobrar por semana o por quincena?
+
+Ninguna conviene a todos. Por semana la espera es corta y el fin de mes aprieta menos, pero hay que ordenar más los vencimientos; por quincena son menos cobros y más grandes. El método es el mismo: asignar cada cuenta a un cobro.
+
+### ¿Hay una app para organizar un sueldo semanal?
+
+Tookie, una app de gastos y presupuesto para iPhone, te deja anotar cada cobro como ingreso o cargar el próximo con fecha futura para que espere en Pendientes. Su sueldo automático es mensual, así que los cobros semanales se anotan de a uno.
+
+## ¿Cuánto gastar en hobbies por mes?
+
+https://tookieapps.com/es/guias/cuanto-gastar-en-hobbies/
+
+No hay un número universal para gastar en hobbies. Un punto de partida práctico: sacalo de la parte de gustos del presupuesto, el 30 % de la regla 50/30/20, una vez cubiertos los gastos fijos y tu meta de ahorro. Sumá el costo anual del hobby (equipo, cuotas, clases, salidas), dividilo por 12 y fijate que entre junto con las salidas, la ropa y el resto de tus gustos.
+
+### Por qué no hay un porcentaje «correcto» para los hobbies
+
+Si buscás un promedio, encontrás números que no sirven. La Oficina de Estadísticas Laborales de Estados Unidos dice que un hogar promedio gastó 4.084 dólares en «entretenimiento» en 2025, el 5,0 % de su gasto (Consumer Expenditures in 2025, en inglés). Esa categoría mezcla entradas y cuotas, televisión y audio, mascotas, juguetes y hobbies, y otros equipos (glosario de la encuesta, en inglés): no es un número de hobbies, y un promedio no dice qué entra en tu presupuesto.
+
+Lo que sí te dice un presupuesto es de dónde sale el dinero. La regla 50/30/20, que hicieron conocida Elizabeth Warren y Amelia Warren Tyagi, pone los hobbies en el 30 % de los gustos, junto con las salidas y el entretenimiento, y deja un 20 % para ahorro y deudas (InCharge, en inglés). Tu hobby recibe una parte de ese 30 %, no del alquiler ni del ahorro. La regla completa está en la regla 50 30 20.
+
+### Cómo calcular cuánto gastar en tu hobby en tres pasos
+
+1. Encontrá el dinero para gustos: Sueldo neto, menos los gastos fijos y lo necesario, menos tu meta de ahorro. Lo que queda es el dinero para gustos del mes.
+2. Contá el costo real del hobby en un año: Equipo, repuestos, cuotas, clases, inscripciones, viajes. Gran parte del costo se esconde en lo que se paga una vez por año: sumalo para doce meses y dividilo por 12.
+3. Repartí los gustos según tus prioridades: Si el hobby te importa más que salir a comer, dale más del dinero para gustos y bajá las salidas. Un hobby con un monto fijo por mes casi nunca te sorprende.
+
+Si todavía no tenés una categoría para tus gustos, cuánto dinero para darte gustos explica cómo armarla. ¿Cobrás por semana? Mirá primero cómo armar un presupuesto si cobrás por semana y sacá el hobby de lo que queda cada semana.
+
+### Ejemplo: cuánto cuesta de verdad la escalada en un año
+
+El sueldo neto es de $ 1.500.000 por mes y el plan deja un 30 %, $ 450.000, para gustos. El hobby es la escalada en un gimnasio.
+
+Costo anual de la escalada (montos de ejemplo en pesos argentinos)
+Gasto | Por año
+Cuota del gimnasio ($ 45.000 por mes) | $ 540.000
+Zapatillas de escalada (un par por año) | $ 120.000
+Magnesio y bolsa | $ 20.000
+Clase de técnica | $ 30.000
+Una salida a la montaña | $ 250.000
+Total | $ 960.000 por año, $ 80.000 por mes
+
+$ 80.000 por mes son el 17,8 % del dinero para gustos y el 5,3 % del sueldo neto. La cuota es lo que se ve; más de un tercio del costo sale de lo que se paga una vez.
+
+### Equipo nuevo: pensalo en costo por uso
+
+El equipo es donde el gasto en hobbies salta. Dividí el precio por las veces que de verdad lo vas a usar. Con dos visitas por semana durante 48 semanas, la cuota de $ 540.000 por año sale $ 5.625 por visita, y las zapatillas, $ 1.250. Compará esos $ 5.625 con el pase diario de tu gimnasio: si vas menos, el pase puede salir más barato. La calculadora de costo por uso lo hace con cualquier compra.
+
+Las ofertas son la otra trampa: un precio más bajo en un equipo que no pensabas comprar sigue siendo un gasto nuevo. La calculadora de porcentaje de descuento te muestra cuánto pagás de verdad y cuántas horas de trabajo son.
+
+### Tres señales de que gastás demasiado en un hobby
+
+- Va a una tarjeta que no pagás completa. Si el equipo se vuelve deuda, los intereses lo encarecen cada mes.
+- Desplaza el ahorro. Si el mes termina con el hobby pagado y la meta de ahorro salteada, el hobby usó dinero que no era de gustos.
+- Lo escondés. De tu pareja o de tu propio presupuesto. Si preferís no anotarlo, el monto probablemente es más grande de lo que creés.
+
+Gastar en un hobby no es un problema en sí. Un estudio grande con 93.263 personas de 65 años o más en 16 países encontró que tener un hobby iba junto con menos síntomas depresivos y más satisfacción con la vida; los datos son de observación y no prueban la causa (Nature Medicine, 2023, en inglés). Si sentís culpa aunque el hobby entre en tu plan, mirá por qué te sentís culpable al gastar.
+
+### Ponele un presupuesto a tu hobby en Tookie
+
+Tookie, una app de gastos y presupuesto para iPhone, te deja darle al hobby su propia línea y ver cómo se llena durante el mes.
+
+- Una categoría «Hobbies» con su presupuesto. Creá tu propia categoría (3 categorías propias en el plan gratis) y ponele un límite en Presupuestos: el plan gratis tiene un límite para el mes y 3 por categoría.
+- Las cuotas que se repiten. «Gastos que se repiten» encuentra cobros de todos los meses, como un gimnasio o una app; el plan gratis muestra cuántos son y cuánto suman, y Tookie+ muestra la lista.
+- «¿Lo compro?» antes del equipo nuevo. Te muestra el precio en horas de trabajo y contra tu meta. Mirá ¿Lo compro?
+- Una pausa delante de la app de la tienda del hobby. El Bloqueo de compras pone en pausa 1 app en el plan gratis. Mirá el Bloqueo de compras.
+
+### ¿Cuánto gastar en hobbies por mes?
+
+No hay un número universal. Sacalo de la parte de gustos del presupuesto después de los gastos fijos y el ahorro, sumá el costo anual del hobby y dividilo por 12, y fijate que entre junto con tus otros gustos.
+
+### ¿Qué porcentaje del sueldo destinar a hobbies?
+
+No existe un porcentaje oficial. En la regla 50/30/20 los hobbies van dentro del 30 % de los gustos, con las salidas y el entretenimiento: el hobby recibe una parte de ese 30 %, según cuánto te importe.
+
+### ¿Cuánto gasta la gente en hobbies?
+
+No hay un promedio confiable solo de hobbies. El dato oficial más cercano, el gasto en «entretenimiento» en Estados Unidos, fue de 4.084 dólares por hogar en 2025, pero incluye mascotas, televisión y entradas.
+
+### ¿Cuánto cuesta un hobby por año?
+
+Sumá equipo, repuestos, cuotas, clases y viajes de doce meses. En el ejemplo, la escalada cuesta $ 960.000 por año, o $ 80.000 por mes.
+
+### ¿Está mal gastar mucho dinero en un hobby?
+
+No, si entra en tu dinero para gustos y las cuentas y el ahorro están cubiertos. Es un problema cuando se paga con deuda, desplaza el ahorro o es algo que escondés.
+
+### ¿Hay una app para presupuestar los hobbies?
+
+Tookie, una app de gastos y presupuesto para iPhone, te deja crear una categoría «Hobbies» con su presupuesto del mes, ver las cuotas que se repiten y revisar el equipo nuevo con «¿Lo compro?».
+
+## Cómo dejar de gastar dinero por aburrimiento
+
+https://tookieapps.com/es/guias/dejar-de-gastar-por-aburrimiento/
+
+Para dejar de gastar dinero por aburrimiento, hacé tres cosas. Encontrá tu hora aburrida, el momento en que suele pasar, como el domingo a la tarde o la noche tarde. Tené listo un reemplazo gratis para esa hora, decidido antes. Y poné fricción donde se hace la compra: cerrá sesión en las tiendas, borrá las tarjetas guardadas y pausá las apps de compras del celular.
+
+### Por qué el aburrimiento termina en un carrito
+
+Recorrer una tienda es algo para hacer que no pide nada, y comprar se siente como un pequeño evento en una hora vacía. Un estudio de caso sueco con compradores jóvenes encontró que sus compras de ropa por impulso en línea muchas veces venían del aburrimiento, y que quien está aburrido se deja llevar fácil por el precio, el acceso fácil y el envío gratis (Journal of Retailing and Consumer Services, 2019, en inglés). Es un solo estudio de caso, no una encuesta grande, pero coincide con lo que cuenta mucha gente.
+
+El aburrimiento no es lo mismo que el estrés o la tristeza: no se trata de sentirte mejor, sino de llenar el tiempo. Las compras por emociones más fuertes están en el gasto emocional, y por qué la espera de la compra se siente bien, en dopamina y compras. Esta página es la parte práctica.
+
+### Tres pasos para dejar de comprar por aburrimiento
+
+1. Encontrá tu hora aburrida: Durante una semana, anotá la hora y el lugar de cada compra que no tenías pensada. Casi todos encuentran una o dos horas que se repiten: el domingo a la tarde, en el sillón después del trabajo, en la cama antes de dormir. Los disparadores de gasto tiene una prueba de una semana para encontrar los tuyos.
+2. Tené un reemplazo gratis listo para esa hora: Decidilo antes de que llegue la hora, porque la cabeza aburrida elige lo más fácil. Tiene que ser tan fácil de empezar como abrir una app: una caminata con un podcast, un llamado, un libro de la biblioteca digital, un hobby para el que ya tenés todo.
+3. Poné fricción donde se hace la compra: Cerrá sesión en las tiendas, borrá las tarjetas guardadas del iPhone, apagá las notificaciones de las tiendas y pausá las apps de compras que abrís por costumbre. Cada paso de más es un momento para darte cuenta de que estás aburrido, no necesitado.
+
+### Momento aburrido, reemplazo gratis y fricción: ejemplos
+
+Plan contra las compras por aburrimiento: una fila por cada hora aburrida
+Momento aburrido | Reemplazo gratis listo | Fricción donde comprás
+Domingo a la tarde en casa | Una caminata con un podcast elegido la noche anterior | La app de compras en pausa y la sesión cerrada
+De noche en la cama | Un libro electrónico ya descargado | Sin tarjeta guardada: tenés que levantarte a buscarla
+El almuerzo en el trabajo | Llamar o escribirle a alguien | Notificaciones de las tiendas apagadas
+Esperando (colectivo, fila, turno) | Un juego de palabras o una app de idiomas | Las apps de tiendas fuera de la pantalla de inicio
+Después de una semana larga | Un plan sin costo armado con alguien | Esperar 24 horas para todo lo que no está en tu lista
+
+El reemplazo no tiene que ser productivo, solo tiene que estar a mano. Si es un hobby que cuesta dinero, ponele un tope: mirá cuánto gastar en hobbies.
+
+### Qué hacer cuando las ganas aparecen igual
+
+- Anotá lo que querés en una lista en vez de ponerlo en el carrito. Revisala en una semana: muchas cosas ya no parecen urgentes. El método de la lista de deseos explica cuánto esperar.
+- Hacé la cuenta con el precio real. El cartel de oferta está hecho para decidir por vos. La calculadora de porcentaje de descuento te muestra el precio final y cuántas horas de trabajo cuesta.
+- Ponele nombre. Decir «estoy aburrido, no necesito comprar» suena tonto y puede servir de pausa. Para las compras por impulso que no vienen del aburrimiento, mirá cómo dejar de comprar por impulso.
+
+### ¿Y si ya lo compré?
+
+Revisá hoy el plazo para devolverlo, mientras sigue sin abrir. En la Argentina, los sitios que venden por internet tienen que mostrar un botón de arrepentimiento, y tenés 10 días corridos desde que recibiste lo que compraste (Argentina.gob.ar). Más sobre eso en el arrepentimiento del comprador. Si te lo quedás, anotalo igual: una compra por aburrimiento que escondés del presupuesto tiende a repetirse.
+
+Una vez por semana, mirá lo que compraste y preguntate si valió la pena. Los patrones aparecen rápido: la misma hora, la misma app, el mismo tipo de cosa. Eso es información para el paso 1, no un motivo para sentir culpa.
+
+### Cómo te ayuda Tookie en una tarde aburrida
+
+Tookie, una app de gastos y presupuesto para iPhone, pone un momento entre la hora aburrida y la tienda. La decisión sigue siendo tuya.
+
+- El Bloqueo de compras con «Elijo esperar». Elegí las apps de compras que abrís por aburrimiento. Cuando querés abrir una, aparece una pantalla de Tookie con un solo botón, «Elijo esperar», las veces que elegiste esperar esta semana y cuánto falta para tu meta en curso. Gratis con 1 app; Tookie+ saca el límite. Mirá el Bloqueo de compras.
+- «¿Lo compro?» y «Lo pienso mañana». Ponés el precio y lo ves en horas de trabajo; «Lo pienso mañana» te lo vuelve a preguntar al día siguiente, cuando el aburrimiento ya pasó. Mirá ¿Lo compro?
+- La Revisión semanal. Hasta cinco compras de la semana, cada una con una pregunta: ¿valió la pena? Mirá la revisión semanal de gastos.
+
+Si las compras por aburrimiento pasan dentro de los juegos, cómo dejar de gastar dinero en juegos del celular habla de las compras dentro de apps. ¿Cobrás por semana y el dinero de la semana se va en noches aburridas? Mirá cómo armar un presupuesto si cobrás por semana.
+
+### ¿Cómo dejar de gastar dinero por aburrimiento?
+
+Encontrá la hora en que suele pasar, tené un reemplazo gratis listo para esa hora y poné fricción donde comprás: cerrá sesión en las tiendas, borrá las tarjetas guardadas y pausá las apps de compras del celular.
+
+### ¿Por qué compro cuando estoy aburrido?
+
+Recorrer una tienda llena el tiempo sin esfuerzo, y comprar se siente como un pequeño evento. Un estudio sueco con compradores jóvenes encontró que muchas compras por impulso en línea venían del aburrimiento y se disparaban con el precio, el acceso fácil y el envío gratis.
+
+### ¿Cómo dejar de comprar por internet cuando me aburro?
+
+Comprar por internet está a un toque, así que la fricción es lo que más importa: borrá las tarjetas guardadas, cerrá sesión, apagá las notificaciones y pausá las apps. Anotá lo que querés en una lista y revisala una semana después.
+
+### ¿Comprar por aburrimiento es gasto emocional?
+
+Es una de sus formas. El gasto emocional suele ser comprar para sentirte mejor con estrés o tristeza; comprar por aburrimiento es para llenar el tiempo. Lo que sirve es más práctico: un reemplazo listo y fricción.
+
+### ¿Qué hacer en vez de comprar cuando estoy aburrido?
+
+Algo gratis que sea tan fácil de empezar como abrir una app: una caminata con un podcast, un llamado, un libro descargado, un juego de palabras, un hobby para el que ya tenés todo. Decidilo antes para tu hora aburrida.
+
+### ¿Hay una app para dejar de comprar por aburrimiento?
+
+Tookie, una app de gastos y presupuesto para iPhone, tiene el Bloqueo de compras: pone una pausa con un solo botón, «Elijo esperar», delante de las apps de compras que elijas. Es gratis con 1 app, y decidís vos.
+
+## Alternativas a Buddy, la app de presupuesto: elegí según por qué la dejás
+
+https://tookieapps.com/es/comparar/alternativas-a-buddy/
+
+Elegí la alternativa a Buddy según por qué la dejás. Para lo mismo, con banco y compartido, para hasta seis personas, YNAB (109 dólares por año). Para sobres que completás a mano, Goodbudget, que tiene versión gratis. Para parejas con bancos de Estados Unidos sin pagar, Honeydue. Para compartir solo metas y presupuestos comunes sin conectar un banco, Tookie, una app de gastos y presupuesto para iPhone.
+
+### Buddy hoy: un presupuesto compartido que se apoya en el banco
+
+Buddy es una app de presupuesto de una empresa con sede en Estocolmo, Suecia. Armás un plan para el mes, importás los movimientos del banco y ves cómo va el mes; su personaje cambia de color y de ojos para mostrarlo. Podés invitar a alguien a un presupuesto, y una función llamada Split lleva la cuenta de quién pagó qué en un viaje con amigos.
+
+Tres datos de sus propias páginas importan para compararla:
+
+- Precio. Bajarla es gratis. La ficha dice que Premium es una suscripción de 9,99 dólares por mes o 49,99 por año, y las compras dentro de la app muestran además otros precios de Premium, de 4,99 a 49,99 dólares.
+- Conexión con el banco. Su política de privacidad dice que las conexiones las hacen Salt Edge, Enable Banking y Plaid, según tu banco y tu país, y que el banco te pide renovar la conexión cada tanto. El sitio dice que el acceso es de solo lectura y que Buddy nunca ve tus contraseñas.
+- Compartir. La misma política dice que si compartís un presupuesto o toda tu cuenta, la otra persona ve todo lo que tiene, «incluidos todos tus movimientos», los del banco y los que cargaste a mano, y los saldos de tus cuentas. Vos también ves los suyos.
+
+Según su ficha, Buddy funciona en iPhone, iPad y Mac con chip de Apple, entre otros dispositivos de Apple. La ficha se actualizó el 21 de diciembre de 2026, y esa versión dice que conectar y reconectar el banco es más confiable.
+
+### Cuatro motivos para buscar una alternativa a Buddy, y qué revisar en cada caso
+
+No citamos reseñas ni quejas. Estas son las cuatro situaciones que señalan las propias páginas de Buddy, y qué buscar en la app que la reemplace:
+
+- Preferís no conectar tu banco. Buscá una app pensada para cargar a mano, así anotar es rápido. Más en cómo controlar tus gastos sin conectar el banco.
+- La conexión con el banco pide renovarse. Toda app que lee tu banco depende de un proveedor y del permiso de tu banco. Antes de pagar, revisá qué bancos de tu país funcionan con la app nueva, o directamente no conectes ninguno.
+- El precio. 49,99 dólares por año queda en el medio de esta lista. Más abajo está cuánto cuesta cada opción en tres años.
+- Querés compartir menos con tu pareja. En un presupuesto compartido de Buddy cada uno ve todos sus movimientos. Si querés compartir una meta o el presupuesto del súper y que tus compras sigan siendo tuyas, necesitás una app que comparta solo eso.
+
+### Alternativas a Buddy en iPhone, lado a lado
+
+Buddy y cuatro alternativas (App Store de Estados Unidos y sitios oficiales, revisado el 21 de diciembre de 2026)
+App | Conexión con el banco | Qué se comparte con la pareja | Gratis | Pago
+Buddy (de referencia) | Sí, con Salt Edge, Enable Banking o Plaid, según el banco y el país | Un presupuesto o una cuenta en común; los dos ven todos sus movimientos y saldos | Bajarla es gratis | Premium a 9,99 dólares por mes o 49,99 por año
+YNAB | Algunos bancos de Estados Unidos, Canadá, el Reino Unido y Europa; los demás, con archivos | Una suscripción compartida con hasta seis personas | 34 días para probarla, según su página de precios | 14,99 dólares por mes o 109 por año
+Goodbudget | Solo con Premium y solo bancos de Estados Unidos | El mismo presupuesto por sobres en varios dispositivos: 2 gratis, 5 con Premium | 10 sobres comunes y 10 más, 1 cuenta, 1 año de historial | 10 dólares por mes u 80 por año en su sitio
+Honeydue | Sí, la mayoría de los bancos de Estados Unidos | Cada uno elige cuánto comparte | Toda la app | Propinas mensuales opcionales, de 0,99 a 9,99 dólares
+Tookie | Nunca | Tookie en pareja: metas compartidas y el total de los presupuestos comunes, no cada compra | Gastos sin límite, 5 escaneos de tickets por mes, 3 presupuestos por categoría | Tookie+: US$ 39,99 por año o US$ 5,99 por mes; lo necesita quien invita
+
+Tookie la hacemos nosotros. Las fichas del App Store muestran varios precios para un mismo plan cuando una app cambió de precio con el tiempo; anotamos lo que cada app dice en su ficha o su sitio. Revisalo antes de pagar.
+
+### Cuánto cuesta cada opción en tres años
+
+Una app de presupuesto es un hábito que te dura años, así que conviene comparar el total y no el precio del mes. Con los precios de arriba, en 36 meses:
+
+- Buddy: 49,99 × 3 = 149,97 dólares pagando por año, o 9,99 × 36 = 359,64 pagando por mes.
+- YNAB: 109 × 3 = 327 dólares por año, o 539,64 por mes. Si tu pareja y vos comparten una suscripción, son 54,50 dólares por año cada uno.
+- Goodbudget Premium: 80 × 3 = 240 dólares por año. La versión gratis no cuesta nada si te alcanzan 20 sobres y una cuenta.
+- Honeydue: 0 dólares, más la propina que elijas.
+- Tookie: nada con el plan gratis, que no vence, o 3 × US$ 39,99 con Tookie+.
+
+Si el dinero no alcanza porque el sueldo entra en partes chicas, importa más el plan que la app: mirá cómo armar un presupuesto si cobrás por semana.
+
+### ¿Buddy o YNAB? La misma idea a dos precios
+
+Las dos importan del banco, las dos dejan cargar movimientos a mano y las dos están pensadas para compartir. YNAB cuesta más y cubre a más gente: una suscripción para hasta seis personas, y una calculadora de préstamos para bajar deudas, según su página de precios. Buddy cuesta menos, suma Split para viajes con amigos y funciona en iPad y Mac. La importación de YNAB cubre algunos bancos de Estados Unidos, Canadá, el Reino Unido y Europa; la de Buddy depende de cuál de sus tres proveedores funciona con tu banco.
+
+Si ninguna te convence, alternativas a YNAB repasa apps con el mismo método, y alternativas a Goodbudget, las apps de sobres.
+
+### Cuál elegir
+
+- Quedate con Buddy si: tu banco se conecta bien, te gusta ver todo en un presupuesto compartido y 49,99 dólares por año te cierran.
+- Elegí YNAB si: querés lo mismo, con banco y compartido, para hasta seis personas, y no te molesta pagar más.
+- Elegí Goodbudget si: pensás en sobres, no te molesta cargar las compras a mano y querés una versión gratis que no vence.
+- Elegí Honeydue si: son una pareja con bancos de Estados Unidos y quieren que cada uno elija qué ve el otro, sin pagar. Más en alternativas a Honeydue.
+- Elegí Tookie si: no querés conectar ningún banco, querés compartir solo metas y presupuestos comunes y te sirven herramientas para el momento antes de comprar.
+
+### Dónde entra Tookie, y dónde Buddy es mejor
+
+Tookie es una app de gastos y presupuesto para iPhone que nunca se conecta a tu banco. Anotás una compra a mano en unos segundos o escaneás el ticket, en cualquiera de sus 38 monedas, y los gastos fijos y las cuotas se cargan solos cada mes. En Tookie en pareja cada uno tiene su propia app; comparten metas de ahorro y presupuestos comunes, donde cada uno ve cuánto gastó el otro contra el tope, no las compras que hay detrás. Quien invita necesita Tookie+ y la otra persona se suma gratis. Mirá Tookie en pareja.
+
+Dos herramientas no tienen equivalente en Buddy. Herramientas → ¿Lo compro? pasa un precio a horas de tu trabajo antes de pagar; sacá primero el precio con descuento con la calculadora de porcentaje de descuento. El Bloqueo de compras pone una pausa delante de las apps de compras que elijas, gratis con 1 app, y ayuda cuando las ganas vienen de no tener nada que hacer: cómo dejar de gastar dinero por aburrimiento.
+
+Dónde Buddy es mejor:
+
+- Tu banco, leído por la app. Buddy importa los movimientos; en Tookie anotás los tuyos.
+- Dividir. Buddy lleva la cuenta de quién pagó qué y cómo saldarla. Tookie no lleva ese saldo.
+- Más dispositivos. Buddy también funciona en iPad y Mac. Tookie es para iPhone.
+
+### Cómo lo revisamos
+
+El 21 de diciembre de 2026 leímos la ficha del App Store de Estados Unidos y las compras dentro de la app de cada una, el sitio y la política de privacidad de Buddy, la página de precios de YNAB y la de planes de Goodbudget. Anotamos lo que dicen, sin probar las apps ni copiar puntajes. Si la pregunta de fondo es cómo repartir los gastos comunes, la calculadora para dividir gastos según los ingresos lo hace con sus números, y apps de presupuesto para parejas compara más opciones.
+
+### ¿Cuánto cuesta Buddy, la app de presupuesto?
+
+Bajarla es gratis. Su ficha del App Store de Estados Unidos dice que Premium cuesta 9,99 dólares por mes o 49,99 por año, y las compras dentro de la app muestran además otros precios de Premium entre 4,99 y 49,99 dólares.
+
+### ¿Buddy o YNAB, cuál sale más barata?
+
+Buddy, con 49,99 dólares por año contra 109 de YNAB. YNAB cubre hasta seis personas con una suscripción, así que para una pareja que la comparte son 54,50 dólares por año cada uno.
+
+### ¿Buddy es segura?
+
+Su sitio dice que el acceso al banco es de solo lectura y cifrado, y que Buddy nunca ve tus contraseñas. La conexión pasa por Salt Edge, Enable Banking o Plaid, según tu banco y tu país.
+
+### ¿Mi pareja puede ver todos mis movimientos en Buddy?
+
+En lo que compartís, sí. La política de privacidad de Buddy dice que la otra persona ve todo lo que hay en un presupuesto o una cuenta compartida, incluidos todos sus movimientos y los saldos de tus cuentas.
+
+### ¿Hay una app de presupuesto en pareja que no se conecte al banco?
+
+Sí. Goodbudget comparte un presupuesto por sobres que completan a mano, y Tookie en pareja comparte metas y presupuestos comunes mientras las compras de cada uno siguen siendo privadas.
+
+### ¿Puedo pasar mis datos de Buddy a Tookie?
+
+No de forma automática. Tookie no importa archivos ni datos del banco. Cargás una vez tus gastos fijos y tus metas y anotás desde hoy.
+
+## Calculadora de porcentaje de descuento
+
+https://tookieapps.com/es/herramientas/calculadora-de-porcentaje-de-descuento/
+
+Para sacar un precio rebajado, multiplicá el precio por 1 menos el porcentaje en decimales. Una campera de $ 120.000 con una rebaja del 20 % cuesta $ 120.000 × 0,80 = $ 96.000. Si encima te sacan un 10 % más sobre el precio rebajado, queda en $ 96.000 × 0,90 = $ 86.400: una rebaja del 28 % en total, no del 30 %.
+
+### Cómo calcular el porcentaje de descuento
+
+1. Pasá el porcentaje a decimales: Dividilo por 100: un 20 % es 0,20 y un 35 % es 0,35.
+2. Restáselo a 1: Eso es la parte del precio que seguís pagando: 1 − 0,20 = 0,80.
+3. Multiplicalo por el precio: $ 120.000 × 0,80 = $ 96.000. Lo que ahorrás es el resto: $ 120.000 × 0,20 = $ 24.000.
+
+Cuánto pagás por algo de $ 120.000 con las rebajas más comunes
+Rebaja | Pagás | Ahorrás
+10 % | $ 108.000 | $ 12.000
+15 % | $ 102.000 | $ 18.000
+20 % | $ 96.000 | $ 24.000
+25 % | $ 90.000 | $ 30.000
+30 % | $ 84.000 | $ 36.000
+40 % | $ 72.000 | $ 48.000
+50 % | $ 60.000 | $ 60.000
+
+### Por qué un 20 % más un 10 % es un 28 %, no un 30 %
+
+Cuando un local ofrece «un 10 % más sobre los precios rebajados», o cuando el banco o un cupón te descuentan algo al pagar, la segunda rebaja se calcula sobre el precio que ya bajó. En el ejemplo, el 20 % de $ 120.000 deja $ 96.000, y el 10 % de $ 96.000 es $ 9.600, no $ 12.000. Pagás $ 86.400 y ahorrás $ 33.600, que es el 28 % de $ 120.000.
+
+El atajo es multiplicar lo que pagás en cada paso: 0,80 × 0,90 = 0,72, o sea que pagás el 72 % del precio y la rebaja real es del 28 %. El orden no cambia nada: un 10 % y después un 20 % da los mismos $ 86.400. Leé la letra chica: si el 10 % extra se calcula sobre el precio de lista, ahí sí se suman y dan un 30 %.
+
+Dos rebajas seguidas: cuánto dan de verdad
+Primera rebaja | Después | Rebaja real | Lo que parece
+20 % | 10 % | 28 % | 30 %
+25 % | 10 % | 32,5 % | 35 %
+30 % | 20 % | 44 % | 50 %
+40 % | 20 % | 52 % | 60 %
+50 % | 50 % | 75 % | 100 %
+
+### El 2x1, la segunda al 50 % y el 70 % en la segunda, en porcentaje
+
+Las promos de dos unidades también son rebajas, pero solo si querías dos. El 2x1 es un 50 % en cada una: dos remeras de $ 40.000 te cuestan $ 40.000 en vez de $ 80.000. La segunda al 50 % es un 25 % en cada una: pagás $ 60.000 por las dos, $ 30.000 cada una. El «70 % en la segunda unidad» del súper es un 35 % en cada una.
+
+Si necesitabas una sola, la cuenta cambia. Con el 2x1 pagás el precio completo de la que querías y te llevás otra que no estaba en tus planes. Con la segunda al 50 % gastás $ 60.000 en vez de $ 40.000: un 50 % más de lo que pensabas. En la calculadora elegí el tipo de promoción para ver cuánto sale cada unidad.
+
+### Cómo saber el porcentaje de descuento con el precio de antes y el de ahora
+
+Al precio de antes restale el de ahora, dividí por el de antes y multiplicá por 100. Una campera que pasó de $ 120.000 a $ 84.000 tiene ($ 120.000 − $ 84.000) ÷ $ 120.000 = 0,30: el precio bajó un 30 %.
+
+Para ir al revés y sacar el precio de antes con el precio rebajado, dividí por la parte que pagás: $ 84.000 con una rebaja del 30 % venían de $ 84.000 ÷ 0,70 = $ 120.000. Sirve cuando la etiqueta muestra solo el precio rebajado y el porcentaje.
+
+### En Argentina el precio que ves ya es el final
+
+Según la Secretaría de Industria y Comercio, el precio que se exhibe tiene que ser el total que vas a pagar, en el local y en internet, y las ofertas y descuentos se pueden anunciar aparte del cartel de la góndola. Por eso el ejemplo deja vacío el campo del impuesto. Usalo si comprás en un lugar donde el impuesto se suma en la caja, como pasa con el sales tax en Estados Unidos.
+
+### ¿El precio de antes era real?
+
+Un porcentaje vale lo que vale el precio desde el que arranca. En Estados Unidos, las guías de precios de la Comisión Federal de Comercio dicen que un precio anterior sirve para comparar solo cuando el producto de verdad se ofreció a ese precio, de forma habitual y durante un tiempo razonable. Y el cartel puede funcionar solo: en un estudio de 1990 de Inman, McAlister y Hoyer, algunos compradores respondían a un cartel de promoción aunque el precio no hubiera bajado. La psicología de las ofertas cuenta las dos historias completas, el sesgo de anclaje explica por qué convence tanto el precio tachado y el presupuesto para Black Friday y Hot Sale muestra cómo ver cuánto costaba algo los meses anteriores.
+
+### El precio con descuento en horas de trabajo
+
+Ahorrar $ 33.600 se siente como el centro de la oferta. El otro número es lo que seguís pagando. Ganando $ 9.000 por hora, $ 86.400 son 9 h 36 min de trabajo, y los $ 33.600 que ahorrás valen unas 3 h 44 min. Preguntarte si trabajarías nueve horas y media por esa campera es distinto de preguntarte si un 28 % es una buena oferta.
+
+Si cobrás un sueldo por mes, la calculadora de sueldo por hora te da el número para escribir acá. La guía de cuántas horas de trabajo cuesta algo cuenta la idea con más detalle, y la calculadora de costo por uso compara algo barato que vas a usar dos veces con algo más caro que te dura años. Si la duda es entre pagar en cuotas o de contado, está la calculadora de cuotas o contado.
+
+### En Tookie: pasá el precio con descuento por «¿Lo compro?»
+
+Tookie es una app de gastos y presupuesto para iPhone. En Herramientas → ¿Lo compro? escribís el precio final que te dio esta calculadora y lo ves en horas de tu trabajo, en dinero invertido y como una parte de tu meta de ahorro. Después elegís: «Sí, cargarlo», «No lo compro» o «Lo pienso mañana», y Tookie te vuelve a preguntar al día siguiente. Es gratis en todos los planes. Más en la página de ¿Lo compro?.
+
+Las ofertas suelen llegar cuando estás mirando el celular sin nada que hacer. Si es ahí cuando comprás, cómo dejar de gastar dinero por aburrimiento tiene un plan para ese momento, y el Bloqueo de compras pone una pausa con un solo botón, «Elijo esperar», delante de las apps de compras que elijas: gratis con 1 app (mirá el Bloqueo de compras). Para lo que querés pero no necesitás hoy, el método de la lista de deseos deja pasar la oferta mientras decidís. Y si la oferta es de algo para tu hobby, cuánto gastar en hobbies te ayuda a poner el número antes.
+
+### ¿Cómo se calcula el porcentaje de descuento de un precio?
+
+Multiplicá el precio por 1 menos el porcentaje en decimales. Una rebaja del 20 % sobre $ 120.000 deja $ 120.000 × 0,80 = $ 96.000, y ahorrás $ 24.000.
+
+### ¿Cómo se calculan dos descuentos juntos?
+
+Aplicalos uno después del otro: $ 120.000 × 0,80 = $ 96.000 y después $ 96.000 × 0,90 = $ 86.400. O multiplicá lo que pagás en cada paso, 0,80 × 0,90 = 0,72: la rebaja real es del 28 %.
+
+### ¿Un 20 % y después un 10 % es lo mismo que un 30 %?
+
+No, si el 10 % se calcula sobre el precio rebajado: es un 28 %. Es un 30 % solo cuando los dos se calculan sobre el precio de lista.
+
+### ¿Cómo saco el porcentaje de descuento con el precio de antes y el de ahora?
+
+Restá el precio de ahora al de antes, dividí por el de antes y multiplicá por 100. De $ 120.000 a $ 84.000 es $ 36.000 ÷ $ 120.000 = un 30 %.
+
+### ¿El 2x1 es la mitad de precio?
+
+En cada unidad sí, si querías dos. Si necesitabas una sola, pagás el precio completo y te llevás una de más.
+
+### ¿Cuánto es el 70 % en la segunda unidad?
+
+Una rebaja del 35 % en cada una: dos de $ 10.000 te salen $ 13.000 en vez de $ 20.000.
 
 ### ¿Esta calculadora guarda mis números?
 
