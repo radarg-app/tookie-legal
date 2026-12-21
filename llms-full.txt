@@ -24178,6 +24178,847 @@ Move the dates that can move, lower the costs that can be lower, or decide which
 
 No. It runs in your browser: what you type is not sent anywhere and is not stored. Reloading the page brings back the example.
 
+## How much money should I have left over after bills each month?
+
+https://tookieapps.com/guides/how-much-money-left-over-after-bills/
+
+A common reference is the 50/30/20 rule: bills and other needs take about half of your take-home pay, which leaves about 50% for wants and savings, with 20% of your pay going to savings or extra debt payments. So after bills and savings, about 30% left is comfortable, 10% to 20% is tight, and under 10% means the plan needs changes.
+
+### The reference: about half your pay left after needs
+
+There is no official number for “money left over”. The most used reference is the 50/30/20 rule, popularized by Elizabeth Warren and Amelia Warren Tyagi: 50% of take-home pay for needs (housing, utilities, food, insurance, minimum debt payments), 30% for wants and 20% for savings and extra debt payments (InCharge). The details are in the 50/30/20 rule.
+
+Read the other way around, the rule says how much should be left: about 50% after needs, and about 30% after needs and savings. It is a starting point, not a law. Housing alone took 33.9% of the average US household’s spending in 2025, according to the Bureau of Labor Statistics (Consumer Expenditures in 2025), so in many cities needs land above 50%.
+
+You are not alone if the number is small. In the Federal Reserve’s survey for 2025, 41% of adults said they always or often had money left over at the end of the month: 19% of those earning under $25,000 a year and 59% of those earning $100,000 or more (Economic Well-Being of U.S. Households).
+
+### An example: $4,000 take-home pay
+
+Use the money that actually reaches your account, not your gross salary. Then subtract in three layers: bills, the basics you can’t skip, and savings.
+
+What is left of $4,000 a month (example amounts in US dollars)
+Step | Amount | Left | Left as % of pay
+Take-home pay | $4,000 | $4,000 | 100%
+Fixed bills: rent $1,200, utilities $170, phone and internet $100, insurance $130, subscriptions $50 | −$1,650 | $2,350 | 58.8%
+Installments and debt: car payment $280, card minimum $70 | −$350 | $2,000 | 50%
+Basics: groceries $500, gas and transit $160 | −$660 | $1,340 | 33.5%
+Savings (20% of pay) | −$800 | $540 | 13.5%
+
+After bills, 50% is left, which sounds like a lot. After the basics and 20% to savings, $540 (13.5%) remains for everything else in the month: eating out, clothes, gifts, fun. Needs here take 66.5% of pay, above the 50% of the rule, which is common when rent is high.
+
+### How to read your percentage
+
+Take what is left after bills, basics and savings, and divide it by your take-home pay. This reading is a practical guide built on the 20% savings target, not a rule:
+
+What is left after needs and savings, as a share of take-home pay
+Left | What it means | Next step
+30% or more | Room for wants without touching savings | Give the extra a job: see what to do with leftover money
+20% to 30% | Workable | Set a weekly limit for wants
+10% to 20% | Tight: one surprise breaks the month | Lower one fixed cost and save less for a while if needed
+Under 10% or negative | The plan doesn’t close | Follow the steps below this month
+
+If there is money left at the end, what to do with it, in order, is in what to do with leftover money at the end of the month.
+
+### Less than 10% left, or nothing: what to do
+
+1. Check the numbers with a real month: Estimates leave out cash, yearly bills and small charges. Log one full month; where does my money go shows how.
+2. Start with the biggest fixed cost: One change in rent, insurance or a phone plan repeats every month. How to lower fixed expenses lists where to look in one afternoon.
+3. Look at debt payments: If card payments are growing, the minimum payment keeps the balance alive for years; see what happens if you only pay the minimum.
+4. Give wants a weekly limit: A weekly budget is easier to follow than a monthly one, because you see the end of it.
+5. If you lost income: Use the how long will my savings last calculator and see the budget after losing your job.
+
+If you are paid once a month, the money also has to last 30 days or more; how to budget when you get paid monthly shows how to spread it. If the gap comes from shared spending at home, see my partner spends too much money.
+
+### See what is left after bills in Tookie
+
+Tookie, an expense and budget app for iPhone, keeps this math up to date without a spreadsheet. It doesn’t link your bank: you log what you spend, and the rest adds up on its own.
+
+- Bills and installments log themselves. Rent or a subscription is set up once as a fixed cost and appears every month (3 active on the free plan, no limit with Tookie+); a purchase in installments adds one payment per month. See fixed costs.
+- Your pay is on the list before it arrives. In Profile → Salary you enter your pay and payday; each month it waits in Pending as expected income until you mark it as received.
+- The month’s balance. The Expenses card shows income minus expenses and the share of what came in that you already spent.
+- “Will I make it to the end of the month?”, with Tookie+. On Summary, how much you would have left or be short at your current pace. See the end-of-month forecast.
+
+If you would rather do the math once with a chatbot, how to use ChatGPT to make a budget has prompts ready to copy.
+
+### How much money should I have left over after bills each month?
+
+With the 50/30/20 rule as a reference, about half of your take-home pay should be left after bills and other needs. After also saving 20%, about 30% for wants is comfortable. Under 10% is a sign the plan needs changes.
+
+### How much should I have left after bills and savings?
+
+A practical guide is 20% to 30% of take-home pay for everything that isn’t a need or savings. Between 10% and 20% is tight, and under 10% means one surprise breaks the month.
+
+### Is it normal to have no money left after paying bills?
+
+It is common. In the Federal Reserve’s survey for 2025, only 41% of US adults said they always or often had money left at the end of the month. Common doesn’t mean it has to stay that way: start with the biggest fixed cost and your debt payments.
+
+### Should I count groceries as bills?
+
+Count them as needs, together with transportation to work. Bills are what you pay on a schedule; needs are everything you can’t skip. The useful number is what is left after both.
+
+### What percentage of income should go to bills?
+
+The 50/30/20 rule puts all needs, bills included, at about 50% of take-home pay. With high rent it is often more; then the 30% for wants is the part that shrinks first.
+
+### Is there an app that shows what is left after bills?
+
+Tookie, an expense and budget app for iPhone, logs your fixed costs and installments every month and shows the month’s balance. With Tookie+, “Will I make it to the end of the month?” estimates how much you will have left.
+
+## How to budget when you get paid monthly, so the money lasts
+
+https://tookieapps.com/guides/budget-when-paid-monthly/
+
+When you get paid once a month, make your budget run from payday to payday, not from the 1st to the 31st. On payday, set aside every bill due before the next paycheck and your savings. Divide what is left by the days until the next payday and spend it by the week. Plan for the longest gap between paydays, not the average.
+
+### Why a monthly paycheck runs out before the month does
+
+One paycheck has to cover four or five weeks, and the first days feel rich. Research has measured this. Melvin Stephens studied people who receive Social Security once a month and found that both the amount and the chance of spending jump right after the check arrives, with food away from home among the items that rise (American Economic Review, 2003). Jesse Shapiro found that people who received food benefits once a month ate 10% to 15% fewer calories by the end of the benefit month (Journal of Public Economics, 2005).
+
+Neither study looked at salaried workers with a budget, but the pattern is familiar: spending fast at the start, squeezing at the end. A plan for a monthly paycheck has one job, to spread the money evenly. In the US, monthly pay is the least common schedule: 10.3% of private businesses paid monthly in February 2023, against 43.0% every two weeks (Bureau of Labor Statistics). If you are paid every two weeks, see how to budget biweekly paychecks.
+
+### A five-step method for a monthly paycheck
+
+1. Make your month run payday to payday: If you are paid on the 30th, your budget month is the 30th to the 29th. Write down the dates of your next two paydays and count the days in between.
+2. List the bills due before the next payday: Rent, utilities, phone, insurance, installments, subscriptions, each with its due date. Add one twelfth of the yearly ones, such as car registration.
+3. Move the bills and savings money on payday: Send it to a separate account, or at least label it, the same day the paycheck lands. What stays in your checking account is spending money.
+4. Divide the rest by days, then by weeks: This gives you a daily number and a weekly limit. The daily spending calculator does it for you.
+5. Check once a week: Ten minutes on the same day each week: what you spent, what is left for the next week. A week over the limit borrows from the next one, not from the bills.
+
+The 15-minute routine for the day the money arrives is in what to do when you get paid, and how to turn a monthly amount into a weekly one is in the weekly budget.
+
+### An example: $4,200 paid on the 30th
+
+A monthly paycheck spread over a 31-day pay cycle (example amounts in US dollars)
+Part | Amount | When
+Take-home pay | $4,200 | The 30th
+Bills due before the next payday | −$1,900 | Set aside on payday
+Savings | −$400 | Moved on payday
+Spending money for the cycle | $1,900 | Spread over 31 days
+Per day | $61.29 | $1,900 ÷ 31
+Per week | About $429 | $61.29 × 7
+
+Keep the last week’s $429 out of reach, in savings or a separate pocket, and move it back on the day that week starts. If the first weeks go well, it becomes extra; if not, it is still there. Want to know if $1,900 for 31 days is a healthy share? See how much money should be left over after bills.
+
+### Paid at the start, at the end or in the middle of the month?
+
+- You are paid on the 1st: Your pay cycle and the calendar month line up. Rent due on the 1st is the first thing you set aside.
+- You are paid at the end of the month: That paycheck is next month’s money. Treat it that way from the first day, even if it lands before the month ends.
+- You are paid mid-month, on the 15th: Bills due on the 1st fall in the middle of your cycle. Set them aside on the 15th so the money is there two weeks later.
+- Your payday moves: When payday shifts because of a weekend or a holiday, a cycle can last 32 or 33 days. Divide by the longest one: $1,900 ÷ 33 is $57.58 a day.
+
+If your income changes from month to month, this method works with your lowest month; see how to budget with an irregular income.
+
+### Your monthly paycheck in Tookie
+
+Tookie, an expense and budget app for iPhone, shows calendar months, so a paycheck counts in the month it arrives. These are the parts that help with a monthly paycheck:
+
+- Profile → Salary. Enter your pay and payday: the first day of the month, the 5th, 10th or 15th, the last day of the month or another day. Each month the paycheck waits in Pending as expected income until you mark it as received. Free. See the income tracker.
+- Fixed costs and installments. They log themselves each month, so the bills you set aside on payday are already on the list.
+- Budgets. A limit for the month and per category, with a heads-up at 80%. The free plan includes the month’s limit plus 3 categories. See budgets.
+- “Will I make it to the end of the month?”, with Tookie+. It estimates how you close the month at your current daily pace.
+
+If something goes wrong mid-cycle and you need to know how long your savings would cover you, use the how long will my savings last calculator. To draft the plan with a chatbot first, see how to use ChatGPT to make a budget.
+
+### How do I budget if I get paid once a month?
+
+Make your budget run from payday to payday. On payday, set aside the bills due before the next paycheck and your savings, then divide the rest by the days until the next payday and spend it by the week.
+
+### How do I make my salary last the whole month?
+
+Move bills and savings out of your checking account on payday, use a weekly limit for everything else, and keep the last week’s money apart until that week starts. Spending tends to jump right after payday, so the plan has to come first.
+
+### How do I budget if I get paid at the end of the month?
+
+Treat that paycheck as next month’s money from the day it lands. It pays the rent due on the 1st and has to last until the next end-of-month payday.
+
+### How do I budget if I get paid in the middle of the month?
+
+Make your cycle run from the 15th to the 14th. Set aside the bills due on the 1st on the day you get paid, so the money is there two weeks later.
+
+### Is it better to be paid monthly or biweekly?
+
+Neither is better in itself. Biweekly pay brings two months a year with a third paycheck; monthly pay asks you to spread one paycheck over a longer cycle. The method changes, not the goal.
+
+### Is there an app that knows my payday?
+
+Tookie, an expense and budget app for iPhone, lets you enter your pay and payday in Profile → Salary. Each month the paycheck appears as expected income for you to confirm. It is free.
+
+## My partner spends too much money: how to tell and what to do
+
+https://tookieapps.com/guides/partner-spends-too-much-money/
+
+First check with numbers, not impressions: are shared bills paid, is a goal you agreed on moving, is debt growing, is anything hidden? If not, it is usually a difference in style. Then talk with one month of numbers in front of you, and agree on personal money for each of you, a limit for big purchases you discuss first and a fair split of shared costs.
+
+### Too much, or just different from you?
+
+“Too much” often means “more than I would spend”. That is a real tension, and a common one: in research by Scott Rick, Deborah Small and Eli Finkel, people who find spending painful tended to marry people who find it easy, and that difference within a couple predicted more conflict over money (Journal of Marketing Research, 2011). A difference in style is something to negotiate. A problem is something that hurts the plan you share. Four questions separate them:
+
+Different style or a problem to deal with
+Question | Different style | A problem
+Are shared bills paid on time? | Yes | Bills are late or you cover the gap
+Is the goal you agreed on moving? | Yes, as planned | It stalls every month
+Is debt growing? | Cards are paid in full | The balance grows month after month
+Is anything hidden? | No | Purchases, cards or accounts you didn’t know about
+
+### An example with numbers
+
+Sam takes home $3,200 a month and Alex $2,000. Shared costs are $3,000. Split by income, Sam covers about $1,846 and Alex about $1,154, the same 57.7% of each paycheck; the split bills by income calculator does it in seconds. They agreed to save $400 a month for a trip.
+
+Sam spends $250 a month on personal things and Alex $500, which bothers Sam. Now the four questions: bills are paid, the trip goal gets its $400, Alex’s card is paid in full. By the numbers, this is a style difference, and the fair answer is an agreed amount of personal money, not a judgment. If instead Alex’s card balance grew by $300 a month, the conversation would be about the debt, with the same numbers on the table.
+
+### How to bring it up without a fight
+
+Money fights tend to come back. In a study where 100 couples recorded their conflicts at home, money conflicts were not the most frequent, but they were more likely to recur and to stay unresolved than conflicts about other topics (Family Relations, 2009). That is why the goal is one concrete agreement, not winning the argument.
+
+1. Pick a calm moment: Not the day the card statement arrives and not right after a purchase. Ask for twenty minutes on a set day.
+2. Start with what you both want: The trip, the move, less stress at the end of the month. Then bring the month’s numbers, the same ones for both of you.
+3. Talk about the plan, not the person: “The trip goal hasn’t moved in three months” works better than “you always waste money”.
+4. Ask what the spending does for them: Stress relief, time with friends, a hobby. Knowing that helps you find an agreement that keeps the part that matters.
+5. Try an agreement for one month: Then look at the numbers together again and adjust.
+
+How to start a first money conversation, and which systems couples use, is in how to talk about money with your partner.
+
+### Agreements that work for both of you
+
+The three agreements that help when one of you saves and the other spends are in how to save money as a couple. When the complaint is “too much”, the key is to put a number on each one. For Sam and Alex, $350 of personal money each would turn Alex’s $500 into a concrete $150 to talk about, not a feeling.
+
+- Personal money, no questions asked. Each of you gets the same share, or an agreed amount, to spend freely. It ends the item-by-item arguments. How much fun money to keep helps you set it.
+- A limit for big purchases. Anything above an amount you choose together, such as $200, gets talked about first, by both of you.
+- A fair split of shared costs. Half and half or in proportion to income; with different incomes, proportional asks the same effort from both.
+- One shared goal you can see. A number and a date make the “why” concrete. More in how to save money as a couple.
+
+What usually backfires: checking every purchase, taking their card or keeping score. That turns a money problem into a control problem. If you are the one who spends more and feels bad about it, why you feel guilty when you spend money may help.
+
+### When it may be a sign of something more
+
+- There are hidden purchases, cards or debts: That is a trust problem as much as a money one; see financial infidelity.
+- They can’t stop buying and it causes distress or debt: It may be compulsive buying, which one US survey estimated at 5.8% of adults (American Journal of Psychiatry, 2006). A doctor or mental health professional can help; compulsive buying explains more, without diagnosing.
+- The debt is already more than you can pay: A nonprofit credit counselor can help you build a budget and a repayment plan (Consumer Financial Protection Bureau).
+
+### Tookie together: share the plan, not every purchase
+
+Tookie, an expense and budget app for iPhone, has Tookie together for couples. You share the savings goals and joint budgets you choose, and nothing else: each of you sees how much the other spent on the joint budget, never their individual expenses. That fits the agreements above, a shared plan plus personal money nobody has to explain. Inviting takes Tookie+; the person you invite joins for free. See Tookie together.
+
+To check what is left each month after your shared bills, see how much money should be left over after bills. If you are choosing an app and don’t want another subscription, see budget apps without a subscription.
+
+### What do I do if my partner spends too much money?
+
+Check with numbers first: shared bills, the goal you agreed on, debt and anything hidden. Then talk at a calm moment with the month’s numbers, and agree on personal money for each of you, a limit for big purchases and a fair split of shared costs.
+
+### My husband spends too much money. How do I talk to him?
+
+Ask for twenty minutes on a calm day, start with a goal you both want and bring the same numbers for both. Talk about the plan, not about him, ask what the spending does for him and try one agreement for a month.
+
+### How do I know if my partner spends too much or we just have different styles?
+
+If the bills are paid, the shared goal moves, cards are paid in full and nothing is hidden, it is usually a difference in style. If one of those fails, there is a problem to deal with.
+
+### Should couples have separate money?
+
+Many couples keep shared money for shared costs and goals, plus personal money each one spends freely. Personal money tends to end item-by-item arguments.
+
+### What if my partner hides purchases or debt?
+
+Then trust is part of the problem. Talk about what is shared and what stays personal, and look at the full picture together. If debt is out of hand, a nonprofit credit counselor can help.
+
+### Is there an app for couples that doesn’t share every purchase?
+
+Tookie, an expense and budget app for iPhone, has Tookie together: you share the goals and joint budgets you choose, and each of you sees how much the other spent on the joint budget, never individual expenses. Inviting takes Tookie+.
+
+## How to stop spending money on mobile games: see the total, set a cap, add a pause
+
+https://tookieapps.com/guides/stop-spending-money-on-mobile-games/
+
+To stop spending money on mobile games, first look at the real total: your App Store purchase history lists every in-app purchase. Then pick a monthly cap in dollars, not gems, and turn off in-app purchases in Screen Time or lock them behind a passcode. Add a pause before you open the game, and remove the saved card if the cap keeps breaking.
+
+### Game spending is built to be hard to count
+
+Nobody plans to spend $80 a month on a free game. It happens a few dollars at a time, and the game is designed so that each step feels smaller than it is. Most of the tricks have the same goal: to put distance between the thing you want and the dollars it costs.
+
+In January 2025 the Federal Trade Commission announced a settlement in which HoYoverse, the company behind Genshin Impact, agreed to pay a $20 million penalty. In its complaint, the FTC alleged that trading real money for virtual currency, with several steps and exchange rates, left children and teens unsure of how much they were spending, and that the odds of winning the most wanted prizes were much lower than the game suggested. The proposed order, which needed a judge’s approval, bans selling loot boxes to kids under 16 without a parent’s consent and requires that loot boxes can be bought directly with dollars (FTC, 2025).
+
+- Gems, coins and crystals. You stop seeing prices in dollars. “1,600 gems” doesn’t feel like $16.
+- Packs that never match. If a pull costs 1,600 gems and packs come in 980, you always have some left over, and the leftover is a reason to buy again.
+- Limited-time offers. A countdown turns “maybe later” into “now or never”. More on that in scarcity marketing.
+- Season passes. Small, monthly and easy to forget, like a subscription that piles up.
+- Loot boxes and gacha pulls. You pay for a chance at a prize, not for the prize.
+
+### What a “small” month of game spending adds up to
+
+Here is a made-up but typical month in a game with gems. No single purchase is big. The total is.
+
+One month in a mobile game (example amounts in US dollars)
+Purchase | Price | In the month
+Weekly offer, 4 times | $4.99 each | $19.96
+Season pass | $9.99 | $9.99
+Three 10-pulls of 1,600 gems: five packs of 980 gems | $9.99 each | $49.95
+Total for the month | All of the above | $79.90
+Same pace for a year | Total × 12 | about $959
+
+At $20 an hour, a year like that is about 48 hours of work. Each 10-pull in this example costs about $16.31 in real money, a number the game never shows you. To turn any price into hours of your own work, use the salary to hourly calculator.
+
+### Six steps to stop spending money on games
+
+1. See your real total: Open the App Store, tap your picture, then Apps & Purchase History. Change the filter from the last 90 days to see further back, and add up what went to each game. The steps are in how to see your purchase history on iPhone.
+2. Pick a cap in dollars: Write down one number for the month, such as $15, in dollars, never in gems. When it’s spent, you are done until next month. You can also try one month at zero first, to see how much you actually miss the purchases.
+3. Turn off in-app purchases: In Screen Time you can set in-app purchases to “Don’t Allow” and protect it with a passcode. If someone you trust keeps the passcode, every purchase needs a conversation. See how to turn off in-app purchases on iPhone.
+4. Take the card off the account: Without a saved card, each purchase needs a few extra steps, and that small friction gives you a moment to think. How to remove saved cards covers it.
+5. Silence the offers: Turn off the game’s notifications. Most of them exist to tell you that something is on sale for a few hours.
+6. Put a pause before the game: The hard moment isn’t the purchase screen, it’s opening the game when you’re bored or tired. A pause in front of the app gives you a second to decide if you want to play at all.
+
+If a purchase was a mistake, you can ask Apple for a refund at reportaproblem.apple.com, but only purchases that meet Apple’s requirements qualify, so don’t count on it (Apple Support).
+
+### When it starts to look like gambling
+
+Loot boxes and gacha pulls share something with betting: you pay without knowing what you’ll get. In a survey of 7,422 gamers, David Zendle and Paul Cairns found that people who spent more on loot boxes had more signs of problem gambling, a link much stronger than for other in-game purchases (PLOS ONE, 2018). The study can’t say which causes which: loot boxes may lead to problem gambling, people who already gamble may spend more on them, or both.
+
+The NHS lists questions that help you notice gambling harm, such as spending more than you can afford to lose, trying to win back what you lost and borrowing money or selling things to keep going (NHS). If that sounds like your game spending, it isn’t a matter of willpower, and you don’t have to handle it alone. MedlinePlus advises talking to a health care provider or a mental health professional if you think you have symptoms (MedlinePlus).
+
+### How Tookie helps you keep the cap
+
+Tookie, an expense and budget app for iPhone, doesn’t touch your games or your App Store account. It gives you a pause and a number, and the decision stays yours.
+
+A pause before opening certain apps helped people open them less. (David J. Grüning, Frederik Riedel, Philipp Lorenz-Spreen, 2023. Directing smartphone use through the self-nudge app one sec. Proceedings of the National Academy of Sciences (PNAS). https://doi.org/10.1073/pnas.2213114120)
+
+- Shopping block with the game on the list. In Tools → Shopping block you choose apps, and that can include a game. When you try to open it, a Tookie screen appears with one button, “I’ll wait”, and every wait counts for the week. It’s free for 1 app, and Tookie+ removes the limit. See Shopping block.
+- A budget for games. Log each purchase as an expense under Entertainment, or under a category of your own called Games (3 custom expense categories on the free plan), and give it a limit. The free plan includes a limit for the month and 3 categories, and Tookie lets you know at 80% and when you go over. See budgets.
+- The price in hours. Before a big pack, “Should I buy it?” in Tools turns the price into hours of your work. See Should I buy it?.
+
+That study measured how often people opened apps after a short pause. It did not measure games, purchases or Tookie.
+
+### If the game isn’t the only leak
+
+Game spending often shows up next to other small purchases you regret. If you feel bad every time you spend anything on yourself, even inside your budget, read why spending on yourself can feel guilty. To see how much room your month has after bills, try how much money you should have left over after bills.
+
+### How do I stop spending money on mobile games?
+
+Look at your App Store purchase history to see the real total, set a monthly cap in dollars, turn off in-app purchases in Screen Time with a passcode, remove the saved card and put a pause in front of the game. Each step adds a moment between wanting and paying.
+
+### How do I see how much I spent on a game on iPhone?
+
+Open the App Store, tap your picture, then Apps & Purchase History and Purchase History. It shows 90 days at a time; change the filter to see more, or search by the game’s name.
+
+### Can I get a refund for in-app purchases?
+
+You can request one at reportaproblem.apple.com by choosing “Request a refund”. Apple approves only purchases that meet its requirements, so treat it as a fix for mistakes, not as a plan.
+
+### Are gacha games gambling?
+
+They share a key feature with betting: you pay for a random prize. A 2018 survey of 7,422 gamers linked loot box spending with problem gambling, though it can’t show cause. If you chase losses or borrow to keep playing, talk to a health professional.
+
+### How do I stop spending money on gacha games when I always want “one more pull”?
+
+Decide the cap before you open the game, not on the pull screen. Count prices in dollars, not gems, turn off in-app purchases and silence the game’s offers. Communities of people quitting gacha games can help with the urge, but the cap is what holds.
+
+### Is there an app to stop me from spending on games?
+
+Screen Time can turn off in-app purchases for free. Tookie, an expense and budget app for iPhone, adds a pause in front of the apps you pick, including games, with a single “I’ll wait” button, plus a budget for what you spend.
+
+## How to use ChatGPT to make a budget: prompts to copy and what never to paste
+
+https://tookieapps.com/guides/use-chatgpt-to-make-a-budget/
+
+To make a budget with ChatGPT, give it rounded numbers, not statements: your monthly take-home pay, your fixed bills and last month’s spending by category. Ask it to sort them into needs, wants and savings, compare them with the 50/30/20 rule, and show every calculation. Never paste card or account numbers, passwords or ID numbers, and check that the totals add up to your income.
+
+### What to give ChatGPT, and what never to paste
+
+A chatbot only knows what you type. The more precise the numbers, the more useful the budget, but it doesn’t need your bank details to do the math. Round to the nearest $10 and use category names, not store names, and you give it everything it needs.
+
+- Give it: your take-home pay for the month (after taxes), each fixed bill with its amount, what you spent last month by category, any debt payments and one goal with an amount and a date.
+- Never paste: card numbers, account or routing numbers, passwords, your Social Security number, or whole statements with your name, address and every transaction.
+- Check your settings. In ChatGPT, Settings → Data controls has a switch called “Improve the model for everyone”. Turned off, your new chats aren’t used to train OpenAI’s models. Temporary Chat isn’t used for training either, but OpenAI says it may keep those chats for up to 30 days for safety, and a thumbs up or down can send the whole conversation for training (OpenAI Help Center).
+
+### Five ChatGPT budget prompts to copy
+
+Copy one, replace what is in brackets with your own numbers, and send it. Each one asks for the math in the open, so you can check it.
+
+- A 50/30/20 budget with my numbers. “My take-home pay is [$3,800] a month. These are my expenses by category: [list]. Sort each one into needs, wants or savings and debt. Show the total and the percentage of each group, compare them with 50/30/20, and show every calculation step by step.”
+- Sort a month of spending. “Here are last month’s expenses, one per line with the amount: [list]. Group them into no more than 10 categories, add up each category and list them from largest to smallest. At the end, add all categories and confirm the sum matches [total].”
+- Find what to cut. “From these categories and amounts: [list], point out the three where cutting would free the most money with the least effect on daily life. For each, suggest one specific change and how much it would save in a month and in a year.”
+- A savings plan for one goal. “I want to save [$2,400] for [a trip] by [month and year]. After bills I usually have [$350] left. Tell me how much to set aside each month, whether it fits, and two options if it doesn’t.”
+- A budget for a month that starts on payday. “I get paid once a month, on the [25th]. My fixed bills and due dates are: [list]. Build a plan from payday to payday: what to set aside on payday, and how much is left for each week.”
+
+If you’re paid once a month, how to budget when you get paid monthly explains the payday-to-payday method without a chatbot.
+
+### An example: what a correct answer should look like
+
+Say your take-home pay is $3,800 and you send your categories with the first prompt. A correct answer puts the same numbers in three groups and adds them up to your income. The 50/30/20 rule would set $1,900 for needs, $1,140 for wants and $760 for savings and debt, and the comparison below shows where you stand.
+
+A 50/30/20 check on $3,800 of take-home pay (example amounts in US dollars)
+Group | Your categories | Your total | % of pay | 50/30/20 target
+Needs | Rent 1,350 · utilities 180 · groceries 420 · transport 160 · phone 60 | $2,170 | 57% | $1,900 (50%)
+Wants | Eating out 310 · subscriptions 45 · shopping 260 · fun 200 | $815 | 21% | $1,140 (30%)
+Savings and debt | Automatic transfer 400 | $400 | 11% | $760 (20%)
+Not assigned | What is left | $415 | 11% | No target
+Total | Every category | $3,800 | 100% | $3,800 (100%)
+
+The useful insight here is the $415 nobody assigned: it usually turns into spending by the end of the month. What to do with it is in how much money you should have left over after bills. Without a chatbot, the 50/30/20 calculator does the same split in seconds.
+
+### How to check ChatGPT’s math
+
+OpenAI itself says ChatGPT can give incorrect answers and may sound confident when it’s wrong, and suggests verifying important information. It mentions the data analysis tool for accurate calculations (OpenAI Help Center). With a budget, three quick checks catch most errors:
+
+1. Do the groups add up to your income?: Needs plus wants plus savings plus what is left must equal your take-home pay. If it doesn’t, ask it to redo the sum.
+2. Did every category end up somewhere?: Count the lines you sent and the lines in the answer. A missing category is a common slip.
+3. Is each percentage the amount divided by your pay?: Check one with your phone’s calculator. If one is off, ask it to show that division.
+
+### Where a general chatbot falls short for budgeting
+
+If a one-time plan is all you need, a chatbot and a spreadsheet are enough. If you want the plan to follow you through the month, you need a place where the spending gets logged.
+
+- It doesn’t see what you actually spend. The budget is only as good as the numbers you remember. Next month, you start from zero again.
+- It doesn’t remind you. Nothing tells you on day 18 that eating out already used its budget.
+- It gives the general answer. Rules like 50/30/20 are a starting point. A chatbot can’t know that your rent is high because you skipped a car.
+- It isn’t financial advice. For decisions about debt, taxes or investing, a licensed professional or a nonprofit credit counselor can look at your whole situation.
+
+### In Tookie: the same questions, answered with your real month
+
+Tookie is an expense and budget app for iPhone. Instead of pasting numbers into a chat, you log each expense as it happens, and the budget lives where the spending is.
+
+- “Ask Nara”, with Tookie+. Ask “what did I spend the most on this month?” and Nara answers from a summary of your totals, budgets and goals, not from each transaction. She talks only about money, and it is not financial advice. See the AI money assistant.
+- “Type it and I’ll log it”, with Tookie+. Write “groceries 45 yesterday” and the form fills itself; you check it and save. See the AI expense tracker.
+- Budgets, on every plan. A limit for the month and 3 categories on the free plan, with a heads-up at 80% and when you go over. See budgets.
+
+Tookie+ costs US$39.99 a year or US$5.99 a month. To compare how other apps use AI, read AI budgeting apps compared, and if you’d rather pay once, see budget apps without a subscription.
+
+### Can ChatGPT make a budget for me?
+
+It can turn numbers you give it into a budget: group expenses, compare them with 50/30/20 and suggest cuts. It can’t see what you actually spend, so the result depends on your numbers, and you need to check its math.
+
+### What is a good ChatGPT budget prompt?
+
+One that gives your take-home pay and expenses by category and asks for a specific output with the math shown. For example: “Sort these expenses into needs, wants and savings, compare them with 50/30/20, and show every calculation.”
+
+### Is it safe to give ChatGPT my bank statements?
+
+It’s safer not to. Rounded totals by category are enough for a budget. Never paste card or account numbers, passwords or ID numbers. In Settings → Data controls you can turn off “Improve the model for everyone” so new chats aren’t used for training.
+
+### Can ChatGPT track my spending?
+
+Not on its own. It only knows what you type in a chat, and it doesn’t remind you or keep a running total. To track spending you need somewhere to log each expense, like a spreadsheet or an expense app.
+
+### Is ChatGPT good at budget math?
+
+Not always. OpenAI says ChatGPT can give incorrect answers confidently. Ask it to show each calculation, check that the groups add up to your income, and verify one percentage yourself.
+
+### Is there a budget app with an AI assistant?
+
+Tookie, an expense and budget app for iPhone, has “Ask Nara” with Tookie+: it answers questions about money using a summary of your own month, and it never recommends investments.
+
+## Money guilt: why you feel guilty when you spend money on yourself
+
+https://tookieapps.com/learn/money-guilt/
+
+Money guilt is the bad feeling that comes with spending, especially on yourself, even when you can afford it. It often comes from how money was talked about at home, from feeling there is never enough or from comparing yourself with others. Guilt is useful when a purchase breaks a plan you care about. When the spending was already planned, it only takes away the enjoyment.
+
+### What money guilt is
+
+Money guilt is a common, informal name, not a diagnosis. It describes the pang after buying a new pair of shoes, booking a haircut or ordering dinner, along with thoughts like “I should have saved that” or “I didn’t need it”. It shows up even when the purchase fits your budget, and that’s the clue: the feeling isn’t always about the numbers.
+
+Researchers haven’t studied “money guilt” under that name the way they have studied, say, money anxiety. What they have studied are its pieces: why some people feel more pain when they pay, why guilt about pleasures fades while regret about missed ones grows, and how guilt differs from shame. Those pieces explain most of what people describe.
+
+### Where the guilt comes from
+
+- What you learned at home. If money was scarce, or spending on yourself was called selfish, those rules can stay with you long after your income changes. Researchers call these beliefs money scripts; see money mindset.
+- Feeling there is never enough. When money has been tight, every purchase can feel like it takes from something more important. More in the scarcity mindset.
+- Comparing yourself. Other people’s savings, debts or choices make yours look wrong, in either direction.
+- A strong pain of paying. Some people simply feel paying more. Scott Rick, Cynthia Cryder and George Loewenstein gave a short questionnaire to 13,327 people and described “tightwads”: people whose anticipated pain of paying makes them spend less than they would ideally like (Journal of Consumer Research, 2008). The idea of the pain of paying is in its own page.
+
+### Guilt that helps and guilt that doesn’t
+
+Psychology draws a line that helps here. In a review of moral emotions, June Tangney, Jeff Stuewig and Debra Mashek describe guilt as a bad feeling about something you did, and shame as a bad feeling about who you are. Guilt tends to lead to repair, like apologizing or fixing what happened; shame tends to lead to hiding (Annual Review of Psychology, 2007). With money, “I spent more than I planned” can be fixed. “I’m terrible with money” can’t, and it usually makes people stop looking at their accounts.
+
+When guilt is telling you something, and when it isn’t
+What happened | Is the guilt useful? | What to do
+You put a jacket you can’t pay off this month on a credit card | Yes: it breaks a plan you care about | Return it if you can, or cut the same amount elsewhere this month
+You spent your rent money on a weekend trip | Yes: a bill is now at risk | Call about the bill today and rebuild the month
+You ordered dinner with money from your planned budget for fun | No: it was in the plan | Enjoy it. The plan did its job
+You bought a gift for yourself after your goals got their share | No: nothing important lost out | Let it be. Spending is part of the plan
+
+### Holding back has a cost too
+
+Guilt makes not spending look like the safe choice. Research suggests it isn’t always. Ran Kivetz and Itamar Simonson found that a sizable share of people chose a luxury prize over cash of equal or greater value, such as a spa treatment worth $80 instead of $85 in cash, and explained that otherwise the money would end up going to bills and groceries. They were committing themselves to enjoy something (Journal of Consumer Research, 2002).
+
+Kivetz and Anat Keinan later found that, over time, people regret choosing work or saving over pleasure more and more, because the guilt about indulging fades while the feeling of having missed out grows (Journal of Consumer Research, 2006). The point isn’t to spend more. It’s that never spending on yourself isn’t free either.
+
+The opposite problem, spending because you “deserve it” after a good day, has its own page: moral licensing.
+
+### The way out: plan the spending on yourself
+
+Guilt feeds on doubt: “can I afford this?” A plan answers the question before you’re in the store. Here is an example with $3,200 of take-home pay a month.
+
+1. Pay your goals first: Send the amount for your goals, say $400, on payday, before anything else. Now your saving is done, and the rest of the month doesn’t threaten it.
+2. Give yourself a category with a limit: Make a category called “For me” with an amount, say $150, about 5% of your pay, or about $37 a week. How much to choose is in how much fun money to keep.
+3. Ask one question before buying: “Does this fit in what I planned for myself, and does it take anything from a goal or a bill?” If it fits and takes nothing, buy it without the guilt. If it doesn’t fit, wait for next month.
+4. Let the guilt point at the plan, not at you: If the category runs out every month, the fix is a bigger number or a smaller habit, decided calmly, not a bad feeling every time.
+
+If you’re not sure the month has room for a category like this, start with how much money you should have left over after bills. If the guilt is about a partner’s spending rather than yours, see what to do when your partner spends too much.
+
+### How Tookie helps: numbers instead of a lecture
+
+Tookie, an expense and budget app for iPhone, doesn’t judge purchases. It shows you the numbers, so you can tell a planned treat from a broken plan.
+
+- A budget for yourself. Give a category a limit and see how much is left. The free plan includes a limit for the month and 3 categories, with a heads-up at 80% and when you go over. See budgets.
+- Goals that move on their own. A savings goal can grow with what’s left over in the month, so you can see your saving is on track before you spend. The free plan includes 1 goal. See savings goals.
+- A calm check before bigger purchases. “Should I buy it?” shows the price in hours of your work and next to your goal, and you decide. See Should I buy it?.
+
+### When the guilt is more than guilt
+
+If thinking about money keeps you up at night, makes you avoid your accounts or lasts for weeks, it may be closer to money anxiety; that page explains it and when a doctor or a mental health professional can help. If guilt comes after purchases you can’t stop making, the problem isn’t the guilt; read compulsive buying. And if it’s tied to one habit, like in-game purchases, how to stop spending money on mobile games has concrete steps.
+
+### Why do I feel guilty when I spend money on myself?
+
+Often because of rules learned early (spending on yourself is selfish), a feeling that there’s never enough, comparing yourself with others or a strong pain of paying. The feeling can show up even when the purchase fits your budget.
+
+### What does money guilt mean?
+
+It’s an informal name, not a diagnosis, for feeling bad about spending money, especially on yourself or on things you enjoy, even when you can afford them.
+
+### How do I stop feeling guilty about spending money?
+
+Plan it. Pay your goals first on payday, then give yourself a category with a set limit. If a purchase fits in that limit and takes nothing from a goal or a bill, the plan already said yes.
+
+### Is it normal to feel guilty after buying something?
+
+Yes, it’s common. It helps to ask whether the guilt points at something you can fix, like a purchase that broke your plan, or whether it’s a habit of feeling bad about any spending.
+
+### Is it bad to never spend money on yourself?
+
+It has a cost too. In studies by Kivetz and Keinan, people came to regret choosing work or saving over pleasure more as time passed. Saving and small planned treats can live in the same budget.
+
+### Is money guilt the same as money anxiety?
+
+They overlap, but guilt is about something you spent, and anxiety is a worry about money that keeps coming back. If the worry lasts for weeks or disrupts your day, talk to a doctor or a mental health professional.
+
+## Budget app with no subscription: free, one-time purchase and lifetime options for iPhone
+
+https://tookieapps.com/compare/budget-apps-without-subscription/
+
+Budget apps with no subscription come in three kinds: free for real (Actual Budget), free with a one-time upgrade (Bluecoins at $15.99, Money Lover Premium at $19.99, Money Manager without ads at $5.99) and a lifetime option next to a subscription. Wallet, Stuffed and Tookie+ sell that last kind; Tookie is an expense and budget app for iPhone whose free plan has no time limit.
+
+### Budget apps charge in three ways, and only two avoid a subscription
+
+When people search for a budget app with no subscription they usually mean one of two things: an app they never pay for, or an app they pay for once. The App Store mixes both with subscription apps, and the word “Free” next to the download button only tells you the download is free. The in-app purchases on the listing tell you the rest.
+
+Budget apps for iPhone by how they charge (US App Store, checked on December 20, 2026)
+App | How it charges | What you pay once | Subscriptions it also sells
+Actual Budget | Free, open source | Nothing: the listing shows no in-app purchases | None in the app; syncing devices needs a server, yours or paid hosting
+Bluecoins | Free with ads, one-time Premium | Bluecoins+ at $15.99; its site says “not a subscription” | None listed
+Money Lover | Free, one-time Premium | Premium Life-time at $19.99 | Linked Wallet, the bank connection, from $2.49 a month
+Money Manager (Realbyte) | Free lite version, paid ad-free version | $5.99 for “Money Manager (Remove Ads)” | Data sync at $2.49 a month or $19.99 a year
+Envy | Free with limited envelopes | Envy All Access at $9.99, the only purchase listed | None listed
+Wallet by BudgetBakers | Free tier, subscription or lifetime | Lifetime Premium at $29.99 | Premium listed at $5.99, $14.99 and $29.99
+Stuffed | Free with 5 envelopes, subscription or lifetime | Lifetime at $39.99, which “never renews” | $2.99 a month or $22.99 a year
+Tookie | Free plan with no time limit, subscription or lifetime | Tookie+ Lifetime, on the plans screen when you set up the app | Tookie+: US$39.99 a year or US$5.99 a month
+Monefy and Toshl (for reference) | Free core, paid plan by subscription | Nothing listed as one-time | Monefy Premium, which its listing calls auto-renewing; Toshl Pro from $2.99 a month
+
+We make Tookie. The App Store lists purchases without always saying if they renew; where the listing or the app’s site did not say, we wrote only the price. Check each listing before you pay.
+
+### Lifetime or yearly? Divide the lifetime price by the yearly one
+
+A lifetime purchase is worth it only if you keep using the app longer than the break-even point: the lifetime price divided by the yearly price. Two examples with the prices above:
+
+- Stuffed: $39.99 ÷ $22.99 a year = 1.7 years. From the second year on, lifetime costs less.
+- A made-up app at $60 lifetime or $20 a year: 3 years to break even. Over five years, yearly adds up to $100 and lifetime stays at $60. Over two years, yearly is $40 and lifetime costs more.
+- Tookie+: the same math with the lifetime price the app shows you and US$39.99 a year.
+- Monthly plans: $5.99 × 12 = $71.88 a year. Paying monthly is the most expensive way to keep any app for long.
+
+#### Before you pay for anything, check how much you already pay
+
+Most people looking for a one-time budget app are tired of small renewals. Add yours up with the subscription cost calculator, see why they pile up in subscription creep, and find the ones you forgot with how to find all my subscriptions. On iPhone, Settings → your name → Subscriptions lists the ones billed by Apple.
+
+### The catch with one-time purchases: updates and sync still cost someone money
+
+Apple’s App Review Guidelines say an auto-renewing subscription must give “ongoing value”, and that an app moving to subscriptions should not take away the main features existing users already paid for. That protects what you bought. It does not promise new features: a developer can keep them for subscribers.
+
+Sync is where one-time apps usually charge again. Money Manager sells data sync as a subscription, Money Lover sells the bank connection monthly and outside its Premium, and Actual Budget needs a server you run or rent to sync devices. If you want one budget on your phone and your partner’s, check that part before you pay.
+
+- Pros: you pay once, no renewal to forget, and the price does not go up for you.
+- Cons: a lifetime is the app’s lifetime, not yours; bank sync and cloud features often stay on a subscription; a small developer may update less.
+- Tip: one-time purchases are tied to your Apple Account, so “Restore purchases” brings them back on a new iPhone.
+
+### What Tookie gives free, and what Tookie+ Lifetime adds
+
+Tookie’s free plan has no time limit and no ads, and it never connects to your bank. It includes unlimited expenses and income, installment purchases, your salary as expected income on payday, 3 fixed costs that log themselves, 1 savings goal, a monthly limit plus 3 category budgets, and Tools, including “Should I buy it?”. If that covers you, you never pay.
+
+Tookie+ adds more category budgets, goals and fixed costs, unlimited receipt scans and the AI features. It costs US$39.99 a year or US$5.99 a month, with a 3-day free trial for new subscribers, or once as Tookie+ Lifetime, offered on the plans screen when you first set up Tookie, with its price in your currency. The full list is on pricing, and the free plan is covered step by step in free budget app for iPhone.
+
+### Which one to choose
+
+- Choose Actual Budget if: you want envelope budgeting at no cost and don’t mind setting up a server to sync.
+- Choose Bluecoins if: you want one payment to remove ads and never a renewal.
+- Choose Money Lover or Money Manager if: you want a classic expense log with a cheap one-time upgrade; compare them in Money Lover alternatives.
+- Choose Stuffed or Envy if: you think in envelopes and want a lifetime or single purchase.
+- Choose Tookie if: you want a free plan that covers budgets, fixed costs and installments on iPhone, with a lifetime option if you later want everything.
+
+### How we checked
+
+On December 20, 2026 we read each app’s US App Store listing and its in-app purchases, Bluecoins’ and Monefy’s sites, Actual Budget’s install page and Apple’s guidelines. We did not test the apps or copy ratings. Once you pick an app, the next question is what to do with the month’s numbers: how much money should be left after bills and, if you want a quick first draft, how to use ChatGPT to make a budget.
+
+### Is there a budget app with no subscription?
+
+Yes. Actual Budget lists no in-app purchases, Bluecoins sells a one-time Premium at $15.99 and Money Lover a lifetime Premium at $19.99. Wallet, Stuffed and Tookie sell a lifetime option next to their subscriptions.
+
+### What is a good one-time purchase budget app for iPhone?
+
+It depends on the method. For a classic expense log, Bluecoins or Money Lover Premium. For envelopes, Envy All Access or Stuffed Lifetime. For budgets with fixed costs and installments, Tookie’s free plan, or Tookie+ Lifetime if you want everything.
+
+### Is a lifetime budget app worth it?
+
+Divide the lifetime price by the yearly price. If you will use the app longer than that, lifetime is cheaper. Stuffed, for example, breaks even after 1.7 years.
+
+### Does Tookie have a lifetime plan?
+
+Yes. Tookie+ Lifetime is paid once; it is offered on the plans screen when you first set up the app, with its price in your currency. You can also stay on the free plan, which has no time limit.
+
+### Why do budget apps charge a subscription?
+
+Servers, bank connections and updates cost money every month. That is why many one-time apps still sell sync or bank links as a subscription.
+
+## Money Lover alternatives: expense trackers for iPhone, with and without a bank
+
+https://tookieapps.com/compare/money-lover-alternatives/
+
+The closest Money Lover alternatives on iPhone are Money Manager by Realbyte (more bookkeeping detail and a $5.99 ad-free version), Monefy (the fastest logging), Bluecoins (a $15.99 one-time Premium) and Wallet by BudgetBakers (bank sync in Premium). Tookie is an expense and budget app for iPhone, free to start, that adds installments, fixed costs and tools for the moment before you buy.
+
+### What Money Lover offers today: a one-time Premium and a separate bank subscription
+
+Money Lover, by Finsify, is a classic expense tracker: you log income and expenses, set budgets and see reports, with several currencies and sync across devices. Its US App Store listing says Premium unlocks “lifetime access” with “no monthly fees, just a one-time purchase”: several wallets, budgets for every category, export to Google Sheets, savings goals and no ads. That purchase is listed at $19.99.
+
+The bank connection is a different product. Linked Wallet is a paid monthly service you can try for 7 days, and the listing names banks in Malaysia, Hong Kong, Vietnam, Thailand and Indonesia “and more”. Lifetime Premium excludes it. The listing also shows paid icon packs next to the plans, which makes the price page long to read.
+
+- You want bank sync in a country the listing doesn’t name. Check inside the app before paying for Linked Wallet.
+- You want one price that covers everything. Premium and Linked Wallet are paid separately.
+- You want something the app doesn’t do, such as installments that spread over months or a pause before shopping. The table below says which app does what.
+
+We don’t quote ratings or reviews. Everything here comes from the listing, which you can check yourself.
+
+### Money Lover alternatives on iPhone, side by side
+
+Money Lover and five alternatives (US App Store, checked on December 20, 2026)
+App | What it does better | Bank connection | Free | Paid
+Money Lover (for reference) | Several wallets and a cheap lifetime Premium | Linked Wallet, monthly, mostly Asian banks | Logging, budgets and reports, with ads | Premium Life-time $19.99; Linked Wallet from $2.49 a month
+Money Manager (Realbyte) | Double-entry bookkeeping, card payment dates, a PC view over Wi-Fi | Not stated; you log by hand | Lite version with up to 10 accounts | Ad-free version $5.99; sync $2.49 a month or $19.99 a year
+Monefy | Logging in one tap, sync through your own Google Drive or Dropbox | No | The core app | Premium, an auto-renewing subscription per its listing
+Bluecoins | Never logs into your bank, one payment and done | No; its site says it never logs into your bank | The app, with ads | Bluecoins+ $15.99, one-time
+Wallet by BudgetBakers | Bank sync with 4,000 banks, per its listing | Premium | Manual tracking | Premium from $5.99; lifetime $29.99
+Tookie | Installments, fixed costs, salary on payday, “Should I buy it?” | Never | Unlimited expenses and income, 3 category budgets, 3 fixed costs | Tookie+: US$39.99 a year or US$5.99 a month, or a lifetime option
+
+We make Tookie. For how these apps compare on logging by hand, see money manager apps compared; for apps ordered by how they charge, budget apps without a subscription.
+
+### Money Lover vs Money Manager: the two most compared
+
+Both are manual expense trackers with budgets and several currencies, and both sell a cheap way to go ad-free. The difference is the kind of detail. Money Manager is bookkeeping: double entry, a credit card’s payment date and balance, and a view on your computer over Wi-Fi. Money Lover is wallets: separate pockets for work, family or savings, plus goals in Premium.
+
+On price, Money Lover Premium is one $19.99 purchase; Money Manager’s ad-free app is $5.99, and syncing is a subscription. If you share a budget across two phones, Money Manager’s sync costs $19.99 a year. Money Lover lists sync across your devices as a feature, and its in-app purchases show no separate sync plan.
+
+### How to switch without losing your history
+
+Money Lover Premium can export to Google Sheets. Export once and keep the file as your archive. Then don’t try to copy three years of purchases into a new app: set up what repeats and start from today. A typical setup takes about 20 minutes:
+
+1. List what repeats: Rent $1,200, phone $45, streaming $16, gym $40, insurance $110 and a TV in 12 installments of $50: six items, $1,461 a month.
+2. Load them once: In Tookie, fixed costs log themselves each month, and an installment purchase adds “Installment 3/12” until it ends. The free plan keeps up to 3 fixed costs active; with more, log the rest by hand or use Tookie+. See the installment tracker.
+3. Set one limit: If you take home $3,000, that leaves $1,539 for everything else. A monthly limit near that number is a first budget; how much money should be left after bills helps you set it.
+4. Log for two weeks: Every purchase, in the currency you paid. Tookie converts totals to your main currency; more in multi-currency expense tracker.
+
+### Where Tookie fits, and where Money Lover is better
+
+Tookie is an expense and budget app for iPhone. It never connects to a bank and shows no ads. Beyond logging, it helps before you spend: “Should I buy it?” turns a price into hours of work, and Shopping block puts a pause in front of 1 shopping app on the free plan. With Tookie+, you can ask Nara about your month; if you are thinking of doing that with a chatbot instead, read how to use ChatGPT to make a budget first.
+
+Where Money Lover is better:
+
+- A cheaper lifetime. Money Lover Premium is a $19.99 one-time purchase. Tookie+ Lifetime costs more.
+- Bank sync, if your bank is covered. Tookie never links a bank.
+- Separate wallets. Money Lover keeps work and family money apart; Tookie keeps one month with categories.
+- More than an iPhone. Money Lover syncs across your devices; Tookie runs only on iPhone.
+
+### Which one to choose
+
+- Choose Money Manager if: you want bookkeeping detail and a computer view.
+- Choose Monefy if: speed matters most and you log only amounts.
+- Choose Bluecoins if: you want to pay once and never link a bank.
+- Choose Wallet if: you want bank sync outside Money Lover’s list.
+- Choose Tookie if: you want installments, fixed costs and your salary handled for you, plus tools before you buy, on iPhone.
+
+### How we checked
+
+On December 20, 2026 we read the US App Store listing of each app and its in-app purchases, and the sites of Monefy and Bluecoins. Money Lover’s site lists no prices, so its data comes from its listing. We did not test the apps or copy ratings.
+
+### What is a good alternative to Money Lover?
+
+Money Manager by Realbyte for bookkeeping detail, Monefy for speed, Bluecoins for a one-time payment and Wallet for bank sync. Tookie, for iPhone, adds installments, fixed costs and tools before you buy, free to start.
+
+### Money Lover vs Money Manager: which is better?
+
+Money Manager has more accounting detail and a $5.99 ad-free version, with sync sold apart. Money Lover has wallets, a $19.99 lifetime Premium and sync across devices with no separate sync plan listed. Pick by the detail you need.
+
+### Is Money Lover Premium a one-time purchase?
+
+Yes. Its US listing says Premium gives lifetime access with a one-time purchase at $19.99. The bank connection, Linked Wallet, is a separate monthly service.
+
+### Does Money Lover connect to US banks?
+
+Its listing names banks in Malaysia, Hong Kong, Vietnam, Thailand and Indonesia “and more”. Check your bank inside the app before paying for Linked Wallet.
+
+### Can I import my Money Lover data into Tookie?
+
+No. Tookie doesn’t import files. Export from Money Lover to keep your history, set up your fixed costs and installments in Tookie and log from today.
+
+## Travel budget calculator
+
+https://tookieapps.com/tools/travel-budget-calculator/
+
+A travel budget is flights + lodging + (daily spending per person × days × people), plus a buffer of about 10 % for surprises. For two people, 7 days, $1,200 in flights, $1,050 in lodging and $75 a day each, the trip costs $3,630: about $519 a day and $1,815 per person. With $630 saved and 6 months to go, set aside $500 a month.
+
+### How to calculate a travel budget in four lines
+
+Most of a trip is decided before you leave. Flights and lodging are known amounts you can look up today; the daily spending is the part that grows quietly once you are there. The calculator keeps them apart so you can see each one.
+
+In the example, two people go away for 7 days. Flights cost $1,200 for both, lodging costs $1,050 for the whole stay, and each person expects to spend $75 a day. Daily spending is $75 × 7 days × 2 people = $1,050. Add the three and you get $3,300. A 10 % buffer adds $330, so the trip costs $3,630: about $519 for every day away, or $1,815 per person.
+
+### The example, line by line
+
+Two people, 7 days, a 10 % buffer
+Part of the trip | How it is worked out | Amount
+Flights or transport | Round trip for both | $1,200
+Lodging | 7 nights, taxes included | $1,050
+Daily spending | $75 × 7 days × 2 people | $1,050
+Buffer | 10 % of $3,300 | $330
+Total | Per person: $1,815 | $3,630
+
+### How much spending money per day?
+
+The daily number is the one people guess, and the one that usually runs over. Build it from a normal day instead of picking a round figure:
+
+- Food. Three meals and a coffee at the kind of places you will actually eat. Look up two or three real menus for the area.
+- Getting around. Local transport, a taxi back at night, a day pass if there is one.
+- Things to do. Tickets, tours and entry fees, divided by the days of the trip.
+- Small things. Water, snacks, a souvenir, a tip.
+
+Price the daily amount for the most expensive person in the group, or for a slightly better day than you plan. It is easier to come home with money left than to cut the last two days short.
+
+### Why a buffer of 10 % or more
+
+Trips are what researchers call exceptional expenses: they do not happen every month, so each one feels unique and hard to plan. In studies published in 2012, Abigail Sussman and Adam Alter found that people underestimate how much they will spend on exceptional expenses, more than on ordinary ones.
+
+A buffer is a planned answer to that: a percentage set aside for the taxi you did not expect, a checked bag or a meal that cost twice the menu price. If it is not used, it comes home with you. Raise it when the trip is far away, when prices change quickly where you are going or when you will pay in another currency.
+
+### How much to save each month for the trip
+
+Take the total, subtract what you already have and divide by the months left. In the example, $3,630 − $630 = $3,000, and $3,000 ÷ 6 months = $500 a month. If that does not fit, move the date, shorten the stay or lower the daily number now, months before you book. Knowing how much money is left after bills tells you whether $500 is realistic. If you are paid once a month, the guide on budgeting when you get paid monthly shows how to set that amount aside on payday, and how to save for a trip covers the rest.
+
+The months of saving are part of the trip too. In a study of 1,530 people in the Netherlands, Jeroen Nawijn and his colleagues found that people with a holiday ahead were happier before it than people without one, while after the trip most were no happier than the rest. Amit Kumar, Matthew Killingsworth and Thomas Gilovich found in four studies that waiting for an experience is more pleasant than waiting for a material purchase. A plan with a date gives you that wait.
+
+### Once you are there, keep the daily number
+
+Flights and lodging are paid before you leave, so on the road only the daily amount matters: $150 a day for the two of you in the example. Check it at night and carry what is left to the next day. The guide on tracking travel expenses explains how, and paying in another currency is covered in the multi-currency expense tracker guide. If you save for several trips and yearly costs at once, the sinking fund calculator adds them up.
+
+### In Tookie: the trip as a goal, and spending in the local currency
+
+Tookie is an expense and budget app for iPhone. The trip total can be a savings goal with its target amount: you add to it each time you set money aside, and the ring shows how close you are. The free plan includes 1 goal; Tookie+ makes them unlimited.
+
+During the trip you log each expense in the currency you paid in, out of 38 currencies, and Tookie adds up the month in your own. More on the savings goals page and the expense tracker.
+
+### How do I calculate a travel budget?
+
+Add flights or transport, lodging, and daily spending per person times the days and the number of people. Then add a buffer, often 10 %. Two people, 7 days, $1,200 in flights, $1,050 in lodging and $75 a day each come to $3,630.
+
+### How much spending money do I need per day on vacation?
+
+It depends on where you go. Price a normal day there: three meals, local transport, one paid activity and small purchases. Use the higher of two realistic days, not the cheapest one.
+
+### How much extra money should I bring on a trip?
+
+A buffer of about 10 % of the total is a common starting point. Use more for long trips, places where prices change fast or trips paid in another currency.
+
+### How much should I save each month for a trip?
+
+Subtract what you already have from the total and divide by the months left. $3,000 still to save over 6 months is $500 a month.
+
+### Should flights and hotels be in the daily budget?
+
+No. Keep them apart. They are paid before you leave, and leaving them out makes the daily number show what you can still spend on the trip.
+
+### Does this calculator save my numbers?
+
+No. It runs in your browser: what you type is not sent anywhere and is not stored. Reloading the page brings back the example.
+
+## How long will my savings last?
+
+https://tookieapps.com/tools/how-long-will-my-savings-last-calculator/
+
+To see how long your savings will last, divide them by what they lose each month: your monthly expenses minus any income that keeps coming in. With $12,000 saved, $3,200 of expenses and $800 still coming in, savings go down $2,400 a month and last about 5 months. Cutting $400 a month stretches them to about 6.
+
+### How to calculate how long you can live on your savings
+
+The question usually comes at a hard moment: a layoff, a gap between jobs, a leave, a business that slowed down. The math is one subtraction and one division. First, monthly expenses minus the income that still arrives: that is what your savings lose each month. Second, savings divided by that amount: the months they cover.
+
+In the example, a month costs $3,200 and $800 still comes in from part-time work, so savings go down $2,400 a month. $12,000 ÷ $2,400 = 5 months. The calculator also shows the month when the money would run out, counted from today.
+
+### When income covers your expenses
+
+If what comes in is equal to or more than what you spend, there is nothing to divide: your savings do not go down at that pace, and the calculator says so instead of showing a number of months. That is good news, and also a moment to check that the income is steady. Unemployment benefits, for example, stop after a set number of weeks. Run the numbers again for the month they stop.
+
+### What each cut adds
+
+Every dollar you stop spending each month lowers what your savings lose, so small cuts add up to whole months:
+
+$12,000 saved, $3,200 of expenses, $800 coming in
+Cut per month | Savings go down | They last about
+$0 | $2,400 | 5 months
+$200 | $2,200 | 5.5 months
+$400 | $2,000 | 6 months
+$800 | $1,600 | 7.5 months
+
+The order that usually hurts least: wants first, then fixed costs you can pause or renegotiate, like subscriptions, plans and insurance. The guide on how much money should be left after bills helps separate the two.
+
+### What to put in each box
+
+- Savings you can use. Money you can reach without penalties: checking, savings, cash. Leave out retirement accounts with withdrawal penalties and things you would have to sell.
+- Monthly expenses. A real month, not an ideal one. Include minimum debt payments and yearly costs divided by 12.
+- Income that keeps coming in. Unemployment benefits, part-time or freelance work, a partner’s share. In the U.S., unemployment insurance is run by each state; you usually qualify if you lost your job through no fault of your own, and the first payment generally arrives two to three weeks after you file.
+- How much you could cut. Try a few numbers to see what each one adds.
+
+### Why it leaves out interest and inflation
+
+The calculator ignores interest on purpose. In a few months, interest on a savings account changes the answer very little, and leaving it out keeps the estimate on the safe side. Inflation works the other way: prices that rise make each month a bit more expensive. If prices are rising fast where you live, run the numbers again each month, or use the inflation calculator to see how much your monthly costs could grow.
+
+### How many people have three months saved
+
+In the Federal Reserve’s survey of household finances in 2025, 55 % of adults said they had set aside money for three months of expenses, unchanged from 2024 and below the 59 % of 2021. Another 30 % said they could not cover three months of expenses by any means, including borrowing or selling something. If your answer here is short, you are not alone, and every month you add counts.
+
+Once things settle, the emergency fund calculator sets the target for next time. If you just lost your job, the budget after losing your job covers the first week, and what to do with an unexpected expense covers a single big hit.
+
+### In Tookie: your real month and your savings in one place
+
+Tookie is an expense and budget app for iPhone. The hardest box to fill here is monthly expenses, and Tookie keeps that number for you: you log each expense, fixed costs are added every month on their own and the month’s balance shows what really went out. The free plan includes 3 active fixed costs.
+
+Your savings and debts go in the Net worth tab, which is free and shows what you have minus what you owe, without connecting a bank. If you are paid once a month, the guide to budgeting a monthly salary helps spread it out. More on the net worth page and the fixed costs page.
+
+### How do I calculate how long my savings will last?
+
+Subtract the income that still comes in from your monthly expenses, then divide your savings by the result. $12,000 ÷ ($3,200 − $800) = 5 months.
+
+### How long can I live on my savings with no income?
+
+Divide your savings by your monthly expenses. With $12,000 and $3,200 a month, it is 3.75 months. Any income that keeps coming in, even a small one, makes it longer.
+
+### What if my income covers my expenses?
+
+Then your savings do not go down at that pace, and there is no number of months to calculate. Check how long that income will last, and run it again if it stops.
+
+### Should I count retirement accounts?
+
+Usually not in this number. Withdrawing early can bring penalties and taxes. Count the money you can use without losing part of it.
+
+### Does it include interest or inflation?
+
+No, on purpose. Over a few months, interest changes the answer very little. If prices rise fast where you live, run it again every month.
+
+### Does this calculator save my numbers?
+
+No. It runs in your browser: what you type is not sent anywhere and is not stored. Reloading the page brings back the example.
+
 ## Guides to spend less and save more
 
 https://tookieapps.com/guides/
@@ -47278,6 +48119,847 @@ En un lugar separado de la cuenta del día a día y fácil de usar el día que l
 ### ¿Y si el total por mes es más de lo que puedo ahorrar?
 
 Mové las fechas que se pueden mover, bajá los costos que se pueden bajar o elegí qué fondos van primero. Un gasto que vence en dos meses importa más que uno del año que viene.
+
+### ¿Esta calculadora guarda mis números?
+
+No. Corre en tu navegador: lo que escribís no se manda a ningún lado ni se guarda. Si recargás la página, vuelve el ejemplo.
+
+## ¿Cuánto dinero debería sobrarte después de pagar las cuentas?
+
+https://tookieapps.com/es/guias/cuanto-dinero-deberia-sobrarte-despues-de-pagar-las-cuentas/
+
+Una referencia común es la regla 50/30/20: las cuentas y demás gastos necesarios se llevan más o menos la mitad del sueldo neto, y queda un 50 % para gustos y ahorro, con un 20 % para ahorrar o adelantar deudas. Después de las cuentas y el ahorro, que sobre un 30 % es cómodo, entre 10 y 20 % es justo y menos del 10 % pide cambios.
+
+### La referencia: que te quede más o menos la mitad después de lo necesario
+
+No hay un número oficial de «lo que debería sobrar». La referencia más usada es la regla 50/30/20, que hicieron conocida Elizabeth Warren y Amelia Warren Tyagi: 50 % del sueldo neto para lo necesario (vivienda, servicios, comida, seguros, pagos mínimos de deudas), 30 % para gustos y 20 % para ahorro y pagos extra de deudas (InCharge, en inglés). El detalle está en la regla 50 30 20.
+
+Leída al revés, la regla dice cuánto debería quedarte: más o menos un 50 % después de lo necesario y un 30 % después de lo necesario y el ahorro. Es un punto de partida, no una ley. Solo la vivienda se llevó el 33,9 % del gasto de un hogar promedio de Estados Unidos en 2025, según la Oficina de Estadísticas Laborales (Consumer Expenditures in 2025, en inglés), así que en muchas ciudades lo necesario pasa del 50 %.
+
+Si te sobra poco, no te pasa solo a vos. En la encuesta de la Reserva Federal de Estados Unidos sobre 2025, el 41 % de los adultos dijo que siempre o seguido le sobraba dinero a fin de mes: el 19 % de quienes ganaban menos de 25.000 dólares por año y el 59 % de quienes ganaban 100.000 o más (Economic Well-Being of U.S. Households, en inglés).
+
+### Un ejemplo: un sueldo neto de $ 1.600.000
+
+Usá lo que de verdad entra a tu cuenta, no el sueldo bruto del recibo. Después restá en tres capas: las cuentas, lo básico que no podés saltear y el ahorro.
+
+Lo que queda de $ 1.600.000 por mes (montos de ejemplo en pesos argentinos)
+Paso | Monto | Queda | Queda en % del sueldo
+Sueldo neto | $ 1.600.000 | $ 1.600.000 | 100 %
+Cuentas fijas: alquiler $ 480.000, servicios $ 90.000, celular e internet $ 45.000, seguro $ 40.000, suscripciones $ 25.000 | −$ 680.000 | $ 920.000 | 57,5 %
+Cuotas y deudas: cuotas de la tarjeta $ 120.000, préstamo $ 80.000 | −$ 200.000 | $ 720.000 | 45 %
+Lo básico: súper $ 260.000, transporte $ 60.000 | −$ 320.000 | $ 400.000 | 25 %
+Ahorro (20 % del sueldo) | −$ 320.000 | $ 80.000 | 5 %
+
+Después de las cuentas sobra un 45 %, que parece mucho. Después de lo básico y de ahorrar un 20 %, quedan $ 80.000 (5 %) para todo lo demás del mes: salidas, ropa, regalos, gustos. Acá lo necesario se lleva el 75 % del sueldo, muy por encima del 50 % de la regla: este mes no cierra con un 20 % de ahorro.
+
+### Cómo leer tu porcentaje
+
+Tomá lo que queda después de las cuentas, lo básico y el ahorro, y dividilo por tu sueldo neto. Esta lectura es una guía práctica armada con el objetivo de ahorrar un 20 %, no una regla:
+
+Lo que queda después de lo necesario y el ahorro, en % del sueldo neto
+Queda | Qué significa | Qué sigue
+30 % o más | Hay lugar para gustos sin tocar el ahorro | Dale un destino a lo extra: mirá qué hacer con lo que sobra
+Entre 20 y 30 % | Se puede sostener | Poné un tope semanal para los gustos
+Entre 10 y 20 % | Justo: un imprevisto rompe el mes | Bajá un gasto fijo y, si hace falta, ahorrá menos por un tiempo
+Menos del 10 % o negativo | El plan no cierra | Seguí los pasos de abajo este mismo mes
+
+Si a fin de mes te sobra algo, qué hacer con eso, en orden, está en qué hacer con lo que sobra del mes.
+
+### Te sobra menos del 10 % o nada: qué hacer
+
+1. Revisá los números con un mes real: Las cuentas a ojo se olvidan del efectivo, de lo que se paga una vez por año y de los débitos chicos. Anotá un mes completo; adónde se va mi dinero muestra cómo.
+2. Empezá por el gasto fijo más grande: Un cambio en el alquiler, el seguro o el plan del celular se repite todos los meses. Cómo bajar los gastos fijos dice dónde mirar en una tarde.
+3. Mirá las cuotas y las deudas: Si el saldo de la tarjeta crece, el pago mínimo lo estira durante años; mirá qué pasa si pagás el mínimo de la tarjeta.
+4. Poné un tope semanal para los gustos: Un presupuesto semanal se cumple más fácil que uno mensual, porque le ves el final.
+5. Si bajaron tus ingresos: Usá la calculadora de cuánto te duran tus ahorros y mirá el presupuesto si te quedaste sin trabajo.
+
+Si cobrás una vez por mes, además el dinero tiene que durar 30 días o más; cómo organizar el sueldo mensual muestra cómo repartirlo. Si el agujero viene de los gastos de la casa, mirá mi pareja gasta demasiado.
+
+### Mirá en Tookie lo que te queda después de las cuentas
+
+Tookie, una app de gastos y presupuesto para iPhone, mantiene esta cuenta al día sin planilla. No se conecta a tu banco: anotás lo que gastás y el resto se suma solo.
+
+- Las cuentas y las cuotas se cargan solas. El alquiler o una suscripción se arma una vez como gasto fijo y aparece todos los meses (3 activos en el plan gratis, sin límite con Tookie+); una compra en cuotas suma una cuota por mes. Mirá gastos fijos.
+- Tu sueldo está en la lista antes de que llegue. En Perfil → Sueldo cargás cuánto cobrás y tu día de cobro; cada mes el sueldo espera en Pendientes como ingreso previsto hasta que lo marcás como cobrado.
+- El balance del mes. La tarjeta de Gastos muestra los ingresos menos los gastos y qué parte de lo que entró ya gastaste.
+- «¿Llego a fin de mes?», con Tookie+. En el Resumen, cuánto te sobraría o te faltaría a tu ritmo de hoy. Mirá ¿Llego a fin de mes?
+
+Si preferís hacer la cuenta una vez con un chat de IA, cómo hacer un presupuesto con ChatGPT tiene instrucciones listas para copiar.
+
+### ¿Cuánto dinero debería sobrarme después de pagar las cuentas?
+
+Con la regla 50/30/20 como referencia, más o menos la mitad del sueldo neto debería quedarte después de las cuentas y demás gastos necesarios. Si además ahorrás un 20 %, que quede un 30 % para gustos es cómodo. Menos del 10 % es señal de que el plan necesita cambios.
+
+### ¿Cuánto debería quedarme después de las cuentas y el ahorro?
+
+Una guía práctica es entre el 20 y el 30 % del sueldo neto para todo lo que no es necesario ni ahorro. Entre 10 y 20 % es justo, y menos del 10 % significa que un imprevisto rompe el mes.
+
+### ¿Es normal que no me sobre nada después de pagar las cuentas?
+
+Es común. En la encuesta de la Reserva Federal de Estados Unidos sobre 2025, solo el 41 % de los adultos dijo que siempre o seguido le sobraba dinero a fin de mes. Que sea común no quiere decir que tenga que seguir así: empezá por el gasto fijo más grande y las cuotas.
+
+### ¿El súper cuenta como una cuenta fija?
+
+Contalo como gasto necesario, junto con el transporte para ir a trabajar. Las cuentas son lo que pagás con fecha; lo necesario es todo lo que no podés saltear. El número que sirve es lo que queda después de las dos cosas.
+
+### ¿Qué porcentaje del sueldo debería ir a las cuentas?
+
+La regla 50/30/20 pone todo lo necesario, cuentas incluidas, en más o menos el 50 % del sueldo neto. Con un alquiler alto suele ser más; entonces el 30 % de los gustos es lo primero que se achica.
+
+### ¿Hay una app que muestre lo que sobra después de las cuentas?
+
+Tookie, una app de gastos y presupuesto para iPhone, carga tus gastos fijos y tus cuotas cada mes y muestra el balance del mes. Con Tookie+, «¿Llego a fin de mes?» calcula cuánto te va a sobrar.
+
+## Cómo organizar tu sueldo mensual para que dure todo el mes
+
+https://tookieapps.com/es/guias/presupuesto-con-sueldo-mensual/
+
+Si cobrás una vez por mes, armá el presupuesto de cobro a cobro, no del 1 al 31. El día que cobrás, separá todas las cuentas que vencen antes del próximo sueldo y lo que pensás ahorrar. Dividí lo que queda por los días hasta el próximo cobro y gastalo por semana. Planificá con el período más largo entre cobros, no con el promedio.
+
+### Por qué el sueldo mensual se termina antes que el mes
+
+Un solo sueldo tiene que cubrir cuatro o cinco semanas, y los primeros días se sienten de abundancia. Hay investigación que lo midió. Melvin Stephens estudió a personas que cobran la jubilación de Estados Unidos una vez por mes y encontró que el monto y la probabilidad de gastar saltan apenas llega el cobro, y que entre lo que sube está comer afuera (American Economic Review, 2003, en inglés). Jesse Shapiro encontró que quienes recibían una ayuda para comida una vez por mes comían entre 10 y 15 % menos calorías al final de ese mes (Journal of Public Economics, 2005, en inglés).
+
+Ninguno de los dos estudió a asalariados con presupuesto, pero el patrón es conocido: gastar rápido al principio y apretarse al final. Un plan para el sueldo mensual tiene una sola tarea: repartir el dinero parejo. En Argentina es la forma más común de cobrar para quien tiene un sueldo fijo: la Ley de Contrato de Trabajo dice que el personal mensualizado cobra al vencer cada mes calendario, dentro de los cuatro días hábiles siguientes (artículos 126 y 128). Si cobrás cada quince días, mirá el presupuesto con sueldo quincenal.
+
+### Un método de cinco pasos para el sueldo mensual
+
+1. Que tu mes vaya de cobro a cobro: Si cobrás el día 3, tu mes va del 3 al 2 del mes siguiente. Anotá las fechas de los dos próximos cobros y contá los días que hay en el medio.
+2. Listá las cuentas que vencen antes del próximo cobro: Alquiler, expensas, servicios, celular, seguros, cuotas, suscripciones, cada una con su vencimiento. Sumá la doceava parte de lo que pagás una vez por año.
+3. Separá las cuentas y el ahorro el día que cobrás: Pasalo a otra cuenta o, por lo menos, apartalo con nombre, el mismo día que entra el sueldo. Lo que queda en la cuenta del sueldo es para gastar.
+4. Dividí el resto por días y después por semanas: Así tenés un número por día y un tope por semana. La calculadora de gasto diario lo hace por vos.
+5. Revisá una vez por semana: Diez minutos el mismo día de cada semana: cuánto gastaste y cuánto queda para la próxima. Una semana pasada del tope le pide prestado a la siguiente, no a las cuentas.
+
+La rutina de 15 minutos para el día que entra el sueldo está en qué hacer cuando cobrás, y cómo pasar un monto mensual a uno semanal, en el presupuesto semanal.
+
+### Un ejemplo: $ 1.500.000 que entran el día 3
+
+Un sueldo mensual repartido en un período de 31 días (montos de ejemplo en pesos argentinos)
+Parte | Monto | Cuándo
+Sueldo neto | $ 1.500.000 | El día 3
+Cuentas que vencen antes del próximo cobro | −$ 620.000 | Se separan el día de cobro
+Ahorro | −$ 150.000 | Se mueve el día de cobro
+Para gastar en el período | $ 730.000 | Repartido en 31 días
+Por día | $ 23.548 | $ 730.000 ÷ 31
+Por semana | Unos $ 164.800 | $ 23.548 × 7
+
+Dejá los $ 164.800 de la última semana fuera de tu alcance, en el ahorro o en un bolsillo aparte, y volvelos a pasar el día que empieza esa semana. Si las primeras semanas salieron bien, es un extra; si no, todavía están. ¿Querés saber si $ 730.000 para 31 días es una parte sana del sueldo? Mirá cuánto dinero debería sobrarte después de pagar las cuentas.
+
+### ¿Cobrás a principio, a fin o a mitad de mes?
+
+- Cobrás el día 1: Tu período y el mes calendario coinciden. El alquiler que vence el 1 es lo primero que separás.
+- Cobrás a fin de mes: Ese sueldo es el dinero del mes que viene. Tratalo así desde el primer día, aunque entre antes de que termine el mes.
+- Cobrás a mitad de mes, el 15: Las cuentas que vencen el 1 caen en el medio de tu período. Separalas el 15, así el dinero está dos semanas después.
+- Tu día de cobro se mueve: Si cobrás dentro de los cuatro días hábiles, entre un sueldo y el otro pueden pasar 32, 33 días o más por los fines de semana y feriados. Dividí por el período más largo: $ 730.000 ÷ 33 son $ 22.121 por día.
+
+Si tus ingresos cambian de un mes a otro, este método funciona con tu mes más bajo; mirá el presupuesto con ingresos variables.
+
+### Tu sueldo mensual en Tookie
+
+Tookie, una app de gastos y presupuesto para iPhone, muestra meses de calendario, así que un sueldo cuenta en el mes en que entra. Estas son las partes que ayudan con un sueldo mensual:
+
+- Perfil → Sueldo. Cargás cuánto cobrás y tu día de cobro: el primer día del mes, el 5, el 10 o el 15, el último día del mes u otro día. Cada mes el sueldo espera en Pendientes como ingreso previsto hasta que lo marcás como cobrado. Es gratis. Mirá registrar ingresos.
+- Gastos fijos y cuotas. Se cargan solos cada mes, así que las cuentas que separás el día de cobro ya están en la lista.
+- Presupuestos. Un límite para el mes y por categoría, con un aviso al llegar al 80 %. El plan gratis trae el límite del mes y 3 categorías. Mirá presupuestos.
+- «¿Llego a fin de mes?», con Tookie+. Calcula con cuánto cerrás el mes a tu ritmo de gasto por día.
+
+Si algo sale mal a mitad del período y necesitás saber cuánto te cubrirían tus ahorros, usá la calculadora de cuánto te duran tus ahorros. Para armar el plan primero con un chat de IA, mirá cómo hacer un presupuesto con ChatGPT.
+
+### ¿Cómo organizo mi sueldo mensual?
+
+Armá el presupuesto de cobro a cobro. El día que cobrás, separá las cuentas que vencen antes del próximo sueldo y lo que pensás ahorrar, y después dividí el resto por los días hasta el próximo cobro y gastalo por semana.
+
+### ¿Cómo hago para que el sueldo dure todo el mes?
+
+Sacá de la cuenta del sueldo las cuentas y el ahorro el mismo día que cobrás, usá un tope semanal para todo lo demás y dejá aparte el dinero de la última semana hasta que empiece. El gasto suele saltar apenas se cobra, así que el plan tiene que ir primero.
+
+### ¿Cómo me organizo si cobro a fin de mes?
+
+Tratá ese sueldo como el dinero del mes que viene desde el día que entra. Paga el alquiler que vence el 1 y tiene que durar hasta el próximo cobro de fin de mes.
+
+### ¿Cómo me organizo si cobro a mitad de mes?
+
+Que tu período vaya del 15 al 14. Separá las cuentas que vencen el 1 el mismo día que cobrás, así el dinero está dos semanas después.
+
+### ¿Hasta qué día me tienen que pagar el sueldo en Argentina?
+
+La Ley de Contrato de Trabajo dice que la remuneración mensual se paga una vez vencido el mes, dentro de un plazo máximo de cuatro días hábiles. Por eso el tiempo entre un cobro y otro puede cambiar de un mes al siguiente.
+
+### ¿Hay una app que sepa cuándo cobro?
+
+Tookie, una app de gastos y presupuesto para iPhone, te deja cargar tu sueldo y tu día de cobro en Perfil → Sueldo. Cada mes el sueldo aparece como ingreso previsto para que lo confirmes. Es gratis.
+
+## Mi pareja gasta demasiado: cómo darte cuenta y qué hacer
+
+https://tookieapps.com/es/guias/mi-pareja-gasta-demasiado/
+
+Primero revisalo con números, no con impresiones: ¿se pagan las cuentas comunes, avanza la meta que acordaron, crecen las deudas, hay algo escondido? Si no, suele ser una diferencia de estilo. Después hablalo con los números de un mes a la vista y acuerden un dinero personal para cada uno, un tope para compras grandes que se charlan antes y un reparto justo de los gastos comunes.
+
+### ¿Gasta demasiado o gasta distinto que vos?
+
+«Demasiado» muchas veces quiere decir «más de lo que gastaría yo». Es una tensión real y muy común: en la investigación de Scott Rick, Deborah Small y Eli Finkel, las personas a las que les duele gastar tendían a casarse con personas a las que gastar les resulta fácil, y esa diferencia dentro de la pareja anticipaba más peleas por el dinero (Journal of Marketing Research, 2011, en inglés). Una diferencia de estilo se negocia. Un problema es algo que lastima el plan que comparten. Cuatro preguntas los separan:
+
+Diferencia de estilo o problema para resolver
+Pregunta | Diferencia de estilo | Un problema
+¿Las cuentas comunes se pagan a tiempo? | Sí | Se atrasan o la diferencia la ponés vos
+¿Avanza la meta que acordaron? | Sí, como estaba previsto | Se queda quieta todos los meses
+¿Crecen las deudas? | La tarjeta se paga completa | El saldo crece mes a mes
+¿Hay algo escondido? | No | Compras, tarjetas o cuentas que no conocías
+
+### Un ejemplo con números
+
+Sofi cobra $ 1.950.000 por mes y Martín $ 1.300.000. Los gastos comunes son $ 2.000.000. Repartidos según los ingresos, Sofi pone $ 1.200.000 y Martín $ 800.000, el mismo 61,5 % de cada sueldo; la calculadora para dividir gastos según ingresos lo hace en segundos. Acordaron ahorrar $ 200.000 por mes para un viaje.
+
+Sofi gasta $ 100.000 por mes en cosas propias y Martín $ 250.000, y eso a Sofi le molesta. Ahora las cuatro preguntas: las cuentas se pagan, la meta del viaje recibe sus $ 200.000 y la tarjeta de Martín se paga completa. Por los números, es una diferencia de estilo, y la respuesta justa es un monto acordado de dinero personal, no un juicio. Si en cambio el saldo de la tarjeta de Martín creciera $ 150.000 por mes, la charla sería sobre esa deuda, con los mismos números sobre la mesa.
+
+### Cómo plantearlo sin pelear
+
+Las peleas por dinero suelen volver. En un estudio en el que 100 parejas anotaron sus conflictos en casa, los de dinero no fueron los más frecuentes, pero se repetían más y quedaban sin resolver más seguido que los de otros temas (Family Relations, 2009, en inglés). Por eso el objetivo es un acuerdo concreto, no ganar la discusión.
+
+1. Elegí un momento tranquilo: No el día que llega el resumen de la tarjeta ni apenas después de una compra. Pedí veinte minutos un día fijo.
+2. Empezá por lo que quieren los dos: El viaje, la mudanza, menos estrés a fin de mes. Después traé los números del mes, los mismos para los dos.
+3. Hablá del plan, no de la persona: «La meta del viaje no se movió en tres meses» funciona mejor que «siempre tirás el dinero».
+4. Preguntá qué le da ese gasto: Bajar el estrés, ver a sus amigos, un hobby. Saberlo ayuda a encontrar un acuerdo que cuide la parte que le importa.
+5. Prueben un acuerdo por un mes: Después miren los números juntos de nuevo y ajusten.
+
+Cómo empezar una primera charla sobre dinero, y qué sistemas usan las parejas, está en cómo hablar de dinero en pareja.
+
+### Acuerdos que sirven para los dos
+
+Los tres acuerdos que ayudan cuando uno ahorra y el otro gasta están en cómo ahorrar en pareja. Cuando la queja es «gasta demasiado», la clave es ponerle un número a cada uno. Para Sofi y Martín, $ 175.000 de dinero personal para cada uno convertiría los $ 250.000 de Martín en $ 75.000 concretos para hablar, no en una sensación.
+
+- Dinero personal, sin preguntas. Cada uno tiene la misma parte, o un monto acordado, para gastar como quiera. Termina con las discusiones gasto por gasto. Cuánto dinero dejar para gustos ayuda a fijarlo.
+- Un tope para compras grandes. Todo lo que pase de un monto que eligen juntos, por ejemplo $ 100.000, se charla antes, de los dos lados.
+- Un reparto justo de los gastos comunes. Mitad y mitad o según los ingresos; con ingresos distintos, el reparto proporcional les pide el mismo esfuerzo a los dos.
+- Una meta común que se vea. Un monto y una fecha hacen concreto el «para qué». Más en cómo ahorrar en pareja.
+
+Lo que suele salir mal: revisar cada compra, quitarle la tarjeta o llevar la cuenta de quién gastó más. Eso convierte un problema de dinero en un problema de control. Si sos vos quien gasta más y te sentís mal por eso, puede ayudarte por qué te sentís culpable al gastar dinero.
+
+### Cuándo puede ser señal de algo más
+
+- Hay compras, tarjetas o deudas escondidas: Es un problema de confianza tanto como de dinero; mirá infidelidad financiera.
+- No puede dejar de comprar y eso le trae angustia o deudas: Puede ser compra compulsiva, que una encuesta de Estados Unidos estimó en el 5,8 % de los adultos (American Journal of Psychiatry, 2006, en inglés). Un médico o un profesional de la salud mental puede ayudar; compra compulsiva lo explica sin diagnosticar.
+- La deuda ya es más de lo que pueden pagar: Un asesor de deudas puede ayudar a armar un presupuesto y un plan de pagos; en Estados Unidos, la oficina de protección al consumidor dice que las organizaciones serias suelen ser sin fines de lucro (CFPB, en inglés).
+
+### Tookie en pareja: compartir el plan, no cada compra
+
+Tookie, una app de gastos y presupuesto para iPhone, tiene Tookie en pareja. Comparten las metas de ahorro y los presupuestos comunes que eligen, y nada más: cada uno ve cuánto gastó el otro en el presupuesto común, nunca sus gastos uno por uno. Encaja con los acuerdos de arriba, un plan común más un dinero personal que nadie tiene que explicar. Invitar es con Tookie+; quien recibe la invitación se suma gratis. Mirá Tookie en pareja.
+
+Para ver cuánto queda cada mes después de las cuentas comunes, mirá cuánto dinero debería sobrarte después de pagar las cuentas. Si están eligiendo una app y no quieren otra suscripción, mirá apps de presupuesto sin suscripción.
+
+### ¿Qué hago si mi pareja gasta demasiado?
+
+Primero revisalo con números: las cuentas comunes, la meta que acordaron, las deudas y si hay algo escondido. Después hablalo en un momento tranquilo con los números del mes y acuerden un dinero personal para cada uno, un tope para compras grandes y un reparto justo de los gastos comunes.
+
+### Mi marido gasta mucho dinero, ¿cómo se lo digo?
+
+Pedile veinte minutos un día tranquilo, empezá por una meta que quieran los dos y traé los mismos números para los dos. Hablá del plan y no de él, preguntale qué le da ese gasto y prueben un acuerdo por un mes.
+
+### ¿Cómo sé si mi pareja gasta de más o solo gastamos distinto?
+
+Si las cuentas se pagan, la meta común avanza, la tarjeta se paga completa y no hay nada escondido, suele ser una diferencia de estilo. Si falla alguna de esas cosas, hay un problema para resolver.
+
+### ¿Conviene que cada uno tenga su dinero en la pareja?
+
+Muchas parejas tienen un dinero común para los gastos y las metas comunes, más un dinero personal que cada uno gasta como quiere. El dinero personal suele terminar con las discusiones gasto por gasto.
+
+### ¿Y si mi pareja me esconde compras o deudas?
+
+Entonces la confianza es parte del problema. Hablen de qué es común y qué queda personal, y miren el panorama completo juntos. Si la deuda se fue de las manos, un asesor de deudas puede ayudar.
+
+### ¿Hay una app para parejas que no comparta cada compra?
+
+Tookie, una app de gastos y presupuesto para iPhone, tiene Tookie en pareja: comparten las metas y los presupuestos comunes que eligen, y cada uno ve cuánto gastó el otro en el presupuesto común, nunca los gastos uno por uno. Invitar es con Tookie+.
+
+## Cómo dejar de gastar dinero en juegos del celular: mirá el total, poné un tope y sumá una pausa
+
+https://tookieapps.com/es/guias/dejar-de-gastar-dinero-en-juegos-del-celular/
+
+Para dejar de gastar dinero en juegos del celular, primero mirá el total real: el historial de compras del App Store muestra cada compra dentro de apps. Después elegí un tope por mes en pesos, no en gemas, y desactivá las compras dentro de apps en Tiempo en pantalla con un código. Poné una pausa antes de abrir el juego y, si el tope se rompe, sacá la tarjeta guardada.
+
+### Los juegos están hechos para que el gasto cueste contarlo
+
+Nadie planea gastar $ 96.000 por mes en un juego gratis. Pasa de a poco, y el juego está diseñado para que cada paso parezca más chico de lo que es. Casi todos los trucos buscan lo mismo: separar lo que querés del dinero que cuesta.
+
+En enero de 2025, la Comisión Federal de Comercio de Estados Unidos (FTC) anunció un acuerdo con HoYoverse, la empresa de Genshin Impact, que aceptó pagar una multa de 20 millones de dólares. En su denuncia, la FTC sostuvo que cambiar dinero real por moneda virtual, con varios pasos y tipos de cambio, dejaba a chicos y adolescentes sin entender cuánto gastaban, y que las probabilidades de ganar los premios más buscados eran mucho más bajas de lo que el juego daba a entender. La orden propuesta, que necesitaba la aprobación de un juez, prohíbe venderles cajas de botín a menores de 16 sin permiso de los padres y exige que se puedan comprar directo con dólares (FTC, 2025, en inglés).
+
+- Gemas, monedas y cristales. Dejás de ver precios en pesos. «1.600 gemas» no se siente como $ 19.600.
+- Paquetes que nunca coinciden. Si una tirada cuesta 1.600 gemas y los paquetes son de 980, siempre te sobra algo, y lo que sobra es una excusa para volver a comprar.
+- Ofertas con cuenta regresiva. Una cuenta regresiva convierte «quizás después» en «ahora o nunca». Más en tácticas de urgencia y escasez.
+- Pases de temporada. Chicos, mensuales y fáciles de olvidar, como las suscripciones que se acumulan.
+- Cajas de botín y tiradas gacha. Pagás por la chance de un premio, no por el premio.
+
+### Cuánto suma un mes «chico» de gastos en un juego
+
+Este es un mes inventado pero típico en un juego con gemas. Ninguna compra es grande. El total sí.
+
+Un mes en un juego del celular (montos de ejemplo en pesos argentinos)
+Compra | Precio | En el mes
+Oferta semanal, 4 veces | $ 6.000 cada una | $ 24.000
+Pase de temporada | $ 12.000 | $ 12.000
+Tres tiradas de 10 (1.600 gemas cada una): cinco paquetes de 980 gemas | $ 12.000 cada uno | $ 60.000
+Total del mes | Todo lo anterior | $ 96.000
+Al mismo ritmo durante un año | Total × 12 | $ 1.152.000
+
+Cada tirada de 10 de este ejemplo cuesta unos $ 19.600 en dinero real, un número que el juego nunca te muestra. Para pasar cualquier precio a horas de tu trabajo, usá la calculadora de sueldo por hora.
+
+### Seis pasos para dejar de gastar dinero en juegos
+
+1. Mirá el total real: Abrí el App Store, tocá tu foto y después «Historial de compras y apps». Cambiá el filtro de los últimos 90 días para ver más atrás y sumá lo que fue a cada juego. Los pasos están en cómo ver el historial de compras en el iPhone.
+2. Elegí un tope en pesos: Anotá un número para el mes, por ejemplo $ 15.000, en pesos y nunca en gemas. Cuando se termina, se terminó hasta el mes que viene. También podés probar primero un mes con tope cero, para ver cuánto extrañás de verdad las compras.
+3. Desactivá las compras dentro de apps: En Tiempo en pantalla podés elegir que las compras dentro de apps no estén permitidas y protegerlo con un código. Si el código lo tiene alguien de confianza, cada compra pide una charla. Mirá cómo desactivar las compras dentro de apps en el iPhone.
+4. Sacá la tarjeta de la cuenta: Sin una tarjeta guardada, cada compra pide unos pasos más, y esa fricción chica te da un momento para pensar. Lo explica cómo borrar tarjetas guardadas del iPhone.
+5. Silenciá las ofertas: Apagá las notificaciones del juego. Casi todas existen para avisarte que algo está en oferta por unas horas.
+6. Poné una pausa antes del juego: El momento difícil no es la pantalla de compra, es abrir el juego cuando estás aburrido o cansado. Una pausa delante de la app te da un segundo para decidir si querés jugar.
+
+Si una compra fue un error, podés pedirle un reembolso a Apple en reportaproblem.apple.com, pero solo califican las compras que cumplen los requisitos de Apple, así que no cuentes con eso (Soporte de Apple).
+
+### Cuando empieza a parecerse a apostar
+
+Las cajas de botín y las tiradas gacha tienen algo en común con las apuestas: pagás sin saber qué te va a tocar. En una encuesta a 7.422 jugadores, David Zendle y Paul Cairns encontraron que quienes gastaban más en cajas de botín tenían más señales de problemas con el juego, una relación mucho más fuerte que con otras compras dentro del juego (PLOS ONE, 2018, en inglés). El estudio no puede decir qué causa qué: las cajas pueden llevar a apostar, quienes ya apuestan pueden gastar más en ellas, o las dos cosas.
+
+El servicio de salud británico (NHS) propone preguntas para notar el daño del juego, como gastar más de lo que podés perder, intentar recuperar lo perdido y pedir prestado o vender cosas para seguir (NHS, en inglés). Si eso se parece a lo que te pasa con un juego, no es una cuestión de fuerza de voluntad y no tenés que resolverlo solo. MedlinePlus aconseja consultar con un profesional de la salud o de salud mental si creés que tenés síntomas (MedlinePlus).
+
+### Cómo te ayuda Tookie a sostener el tope
+
+Tookie, una app de gastos y presupuesto para iPhone, no toca tus juegos ni tu cuenta del App Store. Te da una pausa y un número, y la decisión sigue siendo tuya.
+
+Una pausa antes de abrir ciertas apps ayudó a que se abrieran menos. (David J. Grüning, Frederik Riedel, Philipp Lorenz-Spreen, 2023. Directing smartphone use through the self-nudge app one sec. Proceedings of the National Academy of Sciences (PNAS). https://doi.org/10.1073/pnas.2213114120)
+
+- El Bloqueo de compras con el juego en la lista. En Herramientas → Bloqueo de compras elegís apps, y puede ser un juego. Cuando lo querés abrir, aparece una pantalla de Tookie con un solo botón, «Elijo esperar», y cada espera suma a tu cuenta de la semana. Es gratis con 1 app, y Tookie+ saca el límite. Mirá el Bloqueo de compras.
+- Un presupuesto para juegos. Anotá cada compra como un gasto en Entretenimiento, o en una categoría propia llamada Juegos (3 categorías propias de gastos en el plan gratis), y ponele un límite. El plan gratis incluye un límite para el mes y 3 categorías, y Tookie te avisa al llegar al 80 % y cuando te pasás. Mirá los presupuestos.
+- El precio en horas. Antes de un paquete grande, «¿Lo compro?», en Herramientas, pasa el precio a horas de tu trabajo. Mirá ¿Lo compro?.
+
+Ese estudio midió cuántas veces la gente abría apps después de una pausa corta. No midió juegos, compras ni a Tookie.
+
+### Si el juego no es la única fuga
+
+El gasto en juegos suele aparecer junto con otras compras chicas de las que te arrepentís. Si te sentís mal cada vez que gastás algo en vos, aunque esté dentro del presupuesto, leé por qué gastar en vos puede dar culpa. Para ver cuánto margen te deja el mes después de las cuentas, mirá cuánto dinero debería sobrarte después de pagar las cuentas.
+
+### ¿Cómo dejo de gastar dinero en juegos del celular?
+
+Mirá el historial de compras del App Store para ver el total real, elegí un tope por mes en pesos, desactivá las compras dentro de apps en Tiempo en pantalla con un código, sacá la tarjeta guardada y poné una pausa delante del juego. Cada paso suma un momento entre querer y pagar.
+
+### ¿Cómo veo cuánto gasté en un juego en el iPhone?
+
+Abrí el App Store, tocá tu foto y después «Historial de compras y apps» e «Historial de compras». Muestra de a 90 días; cambiá el filtro para ver más o buscá por el nombre del juego.
+
+### ¿Me pueden devolver el dinero de una compra dentro de un juego?
+
+Podés pedirlo en reportaproblem.apple.com eligiendo «Solicitar un reembolso». Apple aprueba solo las compras que cumplen sus requisitos, así que tomalo como un arreglo para errores, no como un plan.
+
+### ¿Los juegos gacha son apuestas?
+
+Comparten algo clave con las apuestas: pagás por un premio al azar. Una encuesta de 2018 a 7.422 jugadores relacionó el gasto en cajas de botín con problemas de juego, aunque no puede mostrar la causa. Si intentás recuperar lo perdido o pedís prestado para seguir, consultá con un profesional de la salud.
+
+### ¿Cómo dejo de gastar en juegos gacha si siempre quiero «una tirada más»?
+
+Decidí el tope antes de abrir el juego, no en la pantalla de la tirada. Contá los precios en pesos y no en gemas, desactivá las compras dentro de apps y silenciá las ofertas del juego. Las comunidades de gente que dejó estos juegos ayudan con las ganas, pero lo que sostiene es el tope.
+
+### ¿Hay una app para dejar de gastar en juegos?
+
+Tiempo en pantalla puede desactivar las compras dentro de apps gratis. Tookie, una app de gastos y presupuesto para iPhone, suma una pausa delante de las apps que elijas, juegos incluidos, con un solo botón, «Elijo esperar», y un presupuesto para lo que gastás.
+
+## Cómo hacer un presupuesto con ChatGPT: prompts para copiar y qué no pegar nunca
+
+https://tookieapps.com/es/guias/como-hacer-un-presupuesto-con-chatgpt/
+
+Para hacer un presupuesto con ChatGPT, dale números redondeados, no resúmenes del banco: tu sueldo neto del mes, tus gastos fijos y lo que gastaste el mes pasado por categoría. Pedile que los separe en necesidades, deseos y ahorro, que los compare con la regla 50/30/20 y que muestre cada cuenta. Nunca pegues números de tarjeta o de cuenta, contraseñas ni tu DNI, y revisá que todo sume tu ingreso.
+
+### Qué darle a ChatGPT y qué no pegar nunca
+
+Un chat solo sabe lo que escribís. Cuanto más precisos los números, más útil el presupuesto, pero no necesita tus datos del banco para hacer las cuentas. Redondeá a los mil pesos y usá nombres de categorías, no de comercios, y le das todo lo que necesita.
+
+- Dale: tu sueldo neto del mes (lo que te depositan), cada gasto fijo con su monto, lo que gastaste el mes pasado por categoría, las cuotas o deudas que pagás y una meta con monto y fecha.
+- No pegues nunca: números de tarjeta, de cuenta o CBU, contraseñas, tu DNI o CUIL, ni resúmenes enteros con tu nombre, tu dirección y cada movimiento.
+- Revisá la configuración. En ChatGPT, Settings → Data controls tiene un interruptor llamado «Improve the model for everyone». Apagado, tus chats nuevos no se usan para entrenar los modelos de OpenAI. El chat temporal tampoco se usa para entrenar, pero OpenAI dice que puede guardarlo hasta 30 días por seguridad, y un pulgar arriba o abajo puede mandar la conversación entera para entrenar (Centro de ayuda de OpenAI, en inglés).
+
+### Cinco prompts de ChatGPT para tu presupuesto
+
+Copiá uno, cambiá lo que está entre corchetes por tus números y mandalo. Todos piden las cuentas a la vista, para que las puedas revisar.
+
+- Un 50/30/20 con mis números. «Mi sueldo neto es de [$ 1.500.000] por mes. Estos son mis gastos por categoría: [lista]. Separá cada uno en necesidades, deseos o ahorro y deudas. Mostrá el total y el porcentaje de cada grupo, comparalos con el 50/30/20 y mostrá cada cuenta paso a paso.»
+- Ordenar un mes de gastos. «Estos son los gastos del mes pasado, uno por línea con su monto: [lista]. Agrupalos en 10 categorías como máximo, sumá cada una y ordenalas de mayor a menor. Al final, sumá todas y confirmá que el total da [total].»
+- Encontrar qué recortar. «Con estas categorías y montos: [lista], marcá las tres donde recortar liberaría más dinero con menos efecto en mi día a día. Para cada una, proponé un cambio concreto y cuánto ahorraría en un mes y en un año.»
+- Un plan para una meta. «Quiero juntar [$ 1.800.000] para [un viaje] antes de [mes y año]. Después de las cuentas me suelen quedar [$ 200.000]. Decime cuánto apartar por mes, si me alcanza y dos opciones si no.»
+- Un mes que empieza el día de cobro. «Cobro una vez por mes, el día [5]. Mis gastos fijos y sus vencimientos son: [lista]. Armá un plan de cobro a cobro: qué apartar el día que cobro y cuánto queda para cada semana.»
+
+Si cobrás una vez por mes, cómo organizar el sueldo mensual explica el método de cobro a cobro sin ningún chat.
+
+### Un ejemplo: cómo se ve una respuesta correcta
+
+Supongamos que tu sueldo neto es de $ 1.500.000 y mandás tus categorías con el primer prompt. Una respuesta correcta reparte esos mismos números en tres grupos y la suma da tu ingreso. La regla 50/30/20 pondría $ 750.000 para necesidades, $ 450.000 para deseos y $ 300.000 para ahorro y deudas, y la comparación de abajo muestra dónde estás.
+
+Un control 50/30/20 sobre un sueldo neto de $ 1.500.000 (montos de ejemplo en pesos argentinos)
+Grupo | Tus categorías | Tu total | % del sueldo | Meta del 50/30/20
+Necesidades | Alquiler 520.000 · servicios 70.000 · súper 230.000 · transporte 60.000 · celular e internet 35.000 | $ 915.000 | 61 % | $ 750.000 (50 %)
+Deseos | Salidas 120.000 · suscripciones 25.000 · compras 90.000 · gustos 60.000 | $ 295.000 | 20 % | $ 450.000 (30 %)
+Ahorro y deudas | Transferencia automática 150.000 | $ 150.000 | 10 % | $ 300.000 (20 %)
+Sin asignar | Lo que queda | $ 140.000 | 9 % | Sin meta
+Total | Todas las categorías | $ 1.500.000 | 100 % | $ 1.500.000 (100 %)
+
+Lo más útil acá son los $ 140.000 que nadie asignó: a fin de mes suelen terminar gastados. Qué hacer con eso está en cuánto dinero debería sobrarte después de pagar las cuentas. Sin ningún chat, la calculadora 50/30/20 hace el mismo reparto en segundos.
+
+### Cómo revisar las cuentas de ChatGPT
+
+La misma OpenAI dice que ChatGPT puede dar respuestas incorrectas y sonar muy seguro cuando se equivoca, y aconseja verificar la información importante. Para cuentas precisas menciona su herramienta de análisis de datos (Centro de ayuda de OpenAI, en inglés). Con un presupuesto, tres controles rápidos encuentran casi todos los errores:
+
+1. ¿Los grupos suman tu ingreso?: Necesidades más deseos más ahorro más lo que queda tiene que dar tu sueldo neto. Si no da, pedile que rehaga la suma.
+2. ¿Cada categoría quedó en algún grupo?: Contá las líneas que mandaste y las de la respuesta. Que se pierda una categoría es un error común.
+3. ¿Cada porcentaje es el monto dividido por tu sueldo?: Revisá uno con la calculadora del celular. Si no coincide, pedile que muestre esa división.
+
+### En qué se queda corto un chat general para presupuestar
+
+Si lo único que necesitás es un plan de una vez, un chat y una planilla alcanzan. Si querés que el plan te acompañe durante el mes, necesitás un lugar donde quede anotado cada gasto.
+
+- No ve lo que gastás de verdad. El presupuesto vale lo que valen los números que recordás. El mes que viene, empezás de cero.
+- No te avisa. Nada te dice el día 18 que las salidas ya usaron su presupuesto.
+- Da la respuesta general. Reglas como el 50/30/20 son un punto de partida. Un chat no sabe que tu alquiler es alto porque no tenés auto.
+- No es asesoramiento financiero. Para decisiones sobre deudas, impuestos o inversiones, un profesional matriculado puede mirar tu situación completa.
+
+### En Tookie: las mismas preguntas, respondidas con tu mes real
+
+Tookie es una app de gastos y presupuesto para iPhone. En lugar de pegar números en un chat, anotás cada gasto cuando pasa, y el presupuesto vive donde están los gastos.
+
+- «Preguntale a Nara», con Tookie+. Preguntá «¿en qué gasté más este mes?» y Nara responde con un resumen de tus totales, presupuestos y metas, no con cada movimiento. Habla solo de dinero y no es asesoramiento financiero. Mirá el asistente financiero con IA.
+- «Escribilo y lo cargo yo», con Tookie+. Escribí «súper 38.000 ayer» y el formulario se completa; vos lo revisás y lo guardás. Mirá la app de gastos con IA.
+- Presupuestos, en todos los planes. Un límite para el mes y 3 categorías en el plan gratis, con aviso al llegar al 80 % y cuando te pasás. Mirá los presupuestos.
+
+Tookie+ cuesta US$ 39,99 por año o US$ 5,99 por mes. Para comparar cómo usan la IA otras apps, leé apps de finanzas con IA, y si preferís pagar una sola vez, mirá apps de presupuesto sin suscripción.
+
+### ¿ChatGPT puede hacerme un presupuesto?
+
+Puede convertir los números que le das en un presupuesto: agrupar gastos, compararlos con el 50/30/20 y proponer recortes. No ve lo que gastás de verdad, así que el resultado depende de tus números, y tenés que revisar sus cuentas.
+
+### ¿Qué prompt uso para hacer un presupuesto con ChatGPT?
+
+Uno que le dé tu sueldo neto y tus gastos por categoría y le pida un resultado concreto con las cuentas a la vista. Por ejemplo: «Separá estos gastos en necesidades, deseos y ahorro, comparalos con el 50/30/20 y mostrá cada cuenta».
+
+### ¿Es seguro pasarle a ChatGPT el resumen del banco?
+
+Es más seguro no hacerlo. Para un presupuesto alcanzan totales redondeados por categoría. Nunca pegues números de tarjeta o de cuenta, CBU, contraseñas ni tu DNI. En Settings → Data controls podés apagar «Improve the model for everyone» para que los chats nuevos no se usen para entrenar.
+
+### ¿ChatGPT puede llevar el control de mis gastos?
+
+No por sí solo. Solo sabe lo que escribís en un chat, no te avisa ni lleva un total. Para controlar los gastos necesitás un lugar donde anotar cada uno, como una planilla o una app de gastos.
+
+### ¿ChatGPT hace bien las cuentas de un presupuesto?
+
+No siempre. OpenAI dice que ChatGPT puede dar respuestas incorrectas con seguridad. Pedile que muestre cada cuenta, revisá que los grupos sumen tu ingreso y verificá un porcentaje vos.
+
+### ¿Hay una app de presupuesto con asistente de IA?
+
+Tookie, una app de gastos y presupuesto para iPhone, tiene «Preguntale a Nara» con Tookie+: responde preguntas de dinero con un resumen de tu propio mes y nunca recomienda inversiones.
+
+## Culpa al gastar dinero: por qué te sentís culpable cuando gastás en vos
+
+https://tookieapps.com/es/aprender/culpa-al-gastar-dinero/
+
+La culpa al gastar dinero es la sensación fea que aparece al gastar, sobre todo en vos, aunque te alcance. Suele venir de cómo se hablaba del dinero en tu casa, de sentir que nunca alcanza o de compararte con otros. La culpa sirve cuando una compra rompe un plan que te importa. Cuando el gasto ya estaba previsto, solo te quita el disfrute.
+
+### Qué es la culpa al gastar dinero
+
+La culpa al gastar es un nombre común e informal, no un diagnóstico. Describe la puntada después de comprarte unas zapatillas, ir a la peluquería o pedir comida, con pensamientos como «tendría que haberlo ahorrado» o «no lo necesitaba». Aparece aunque la compra entre en tu presupuesto, y esa es la pista: la sensación no siempre tiene que ver con los números.
+
+La investigación no estudió la «culpa por gastar» con ese nombre como estudió, por ejemplo, la ansiedad por el dinero. Lo que sí estudió son sus partes: por qué a algunas personas les duele más pagar, por qué la culpa por darse un gusto se apaga mientras crece el arrepentimiento por no habérselo dado, y en qué se diferencia la culpa de la vergüenza. Esas partes explican casi todo lo que cuenta la gente.
+
+### De dónde viene la culpa
+
+- Lo que aprendiste en casa. Si el dinero era escaso, o gastar en uno mismo se veía como egoísta, esas reglas pueden quedarse con vos mucho después de que cambie tu ingreso. La investigación llama a esas creencias «money scripts»; mirá la mentalidad sobre el dinero.
+- Sentir que nunca alcanza. Cuando el dinero estuvo justo, cada compra puede sentirse como algo que le sacás a otra cosa más importante. Más en la mentalidad de escasez.
+- Compararte. Los ahorros, las deudas o las decisiones de otros hacen que las tuyas parezcan equivocadas, para un lado o para el otro.
+- Un dolor de pagar fuerte. A algunas personas pagar les duele más. Scott Rick, Cynthia Cryder y George Loewenstein le dieron un cuestionario corto a 13.327 personas y describieron a los «tightwads», los ahorradores en exceso: gente a la que el dolor anticipado de pagar la lleva a gastar menos de lo que querría (Journal of Consumer Research, 2008, en inglés). La idea del dolor de pagar está en su propia página.
+
+### La culpa que ayuda y la que no
+
+La psicología marca una diferencia que acá sirve. En una revisión sobre las emociones morales, June Tangney, Jeff Stuewig y Debra Mashek describen la culpa como sentirse mal por algo que hiciste, y la vergüenza como sentirse mal por quién sos. La culpa suele llevar a reparar, como pedir disculpas o arreglar lo que pasó; la vergüenza, a esconderse (Annual Review of Psychology, 2007, en inglés). Con el dinero, «gasté más de lo que planeé» tiene arreglo. «Soy un desastre con el dinero» no, y suele hacer que la gente deje de mirar sus cuentas.
+
+Cuándo la culpa te está diciendo algo y cuándo no
+Qué pasó | ¿Sirve la culpa? | Qué hacer
+Pagaste con tarjeta una campera que este mes no podés cubrir | Sí: rompe un plan que te importa | Devolvela si podés, o recortá el mismo monto en otra cosa este mes
+Usaste el dinero del alquiler en un fin de semana afuera | Sí: una cuenta quedó en riesgo | Hablá hoy por esa cuenta y rearmá el mes
+Pediste comida con el dinero que ya tenías previsto para gustos | No: estaba en el plan | Disfrutalo. El plan hizo su trabajo
+Te compraste un regalo después de que tus metas recibieron su parte | No: no se perdió nada importante | Dejalo ser. Gastar también es parte del plan
+
+### No gastar también tiene un costo
+
+La culpa hace que no gastar parezca la opción segura. La investigación sugiere que no siempre lo es. Ran Kivetz e Itamar Simonson encontraron que una parte importante de la gente elegía un premio de lujo antes que efectivo del mismo valor o más, como un tratamiento de spa de 80 dólares en lugar de 85 dólares en efectivo, y explicaba que, si no, el dinero iba a terminar en cuentas y en el súper. Se estaban obligando a disfrutar algo (Journal of Consumer Research, 2002, en inglés).
+
+Después, Kivetz y Anat Keinan encontraron que, con el tiempo, la gente se arrepiente cada vez más de haber elegido trabajar o ahorrar en lugar de disfrutar, porque la culpa por darse el gusto se apaga y la sensación de haberse perdido algo crece (Journal of Consumer Research, 2006, en inglés). La idea no es gastar más. Es que no gastar nunca en vos tampoco es gratis.
+
+El problema contrario, gastar porque «te lo merecés» después de un buen día, tiene su página: el efecto «me lo merezco».
+
+### La salida: planear el gasto en vos
+
+La culpa se alimenta de la duda: «¿me lo puedo permitir?». Un plan responde esa pregunta antes de que estés en el local. Un ejemplo con un sueldo neto de $ 1.200.000 por mes:
+
+1. Primero, tus metas: Mandá el monto de tus metas, por ejemplo $ 150.000, el día que cobrás, antes que cualquier otra cosa. El ahorro ya está hecho y el resto del mes no lo pone en riesgo.
+2. Date una categoría con límite: Armá una categoría llamada «Para mí» con un monto, por ejemplo $ 60.000, el 5 % del sueldo, o unos $ 15.000 por semana. Cuánto elegir está en cuánto dinero dejar para darte gustos.
+3. Hacete una pregunta antes de comprar: «¿Entra en lo que planeé para mí y no le saca nada a una meta ni a una cuenta?» Si entra y no saca nada, compralo sin culpa. Si no entra, esperá al mes que viene.
+4. Que la culpa apunte al plan, no a vos: Si la categoría se termina todos los meses, el arreglo es un número más grande o un hábito más chico, decidido con calma, no sentirte mal cada vez.
+
+Si no sabés si el mes tiene lugar para una categoría así, empezá por cuánto dinero debería sobrarte después de pagar las cuentas. Si la culpa tiene que ver con los gastos de tu pareja y no con los tuyos, mirá qué hacer si tu pareja gasta demasiado.
+
+### Cómo ayuda Tookie: números en lugar de un reto
+
+Tookie, una app de gastos y presupuesto para iPhone, no juzga tus compras. Te muestra los números, para que distingas un gusto planeado de un plan roto.
+
+- Un presupuesto para vos. Ponele un límite a una categoría y mirá cuánto queda. El plan gratis incluye un límite para el mes y 3 categorías, con aviso al llegar al 80 % y cuando te pasás. Mirá los presupuestos.
+- Metas que avanzan solas. Una meta de ahorro puede crecer con lo que te sobra del mes, así ves que el ahorro va bien antes de gastar. El plan gratis incluye 1 meta. Mirá las metas de ahorro.
+- Una mirada tranquila antes de una compra grande. «¿Lo compro?» muestra el precio en horas de tu trabajo y al lado de tu meta, y decidís vos. Mirá ¿Lo compro?.
+
+### Cuando la culpa es algo más que culpa
+
+Si pensar en el dinero no te deja dormir, hace que evites mirar tus cuentas o dura semanas, puede estar más cerca de la ansiedad por el dinero; esa página la explica y dice cuándo puede ayudar un médico o un profesional de salud mental. Si la culpa llega después de compras que no podés dejar de hacer, el problema no es la culpa; leé la compra compulsiva. Y si está atada a un hábito, como las compras dentro de juegos, cómo dejar de gastar dinero en juegos del celular tiene pasos concretos.
+
+### ¿Por qué me siento culpable al gastar dinero en mí?
+
+Muchas veces por reglas aprendidas de chico (gastar en uno es egoísta), por sentir que nunca alcanza, por compararte con otros o por un dolor de pagar fuerte. La sensación puede aparecer aunque la compra entre en tu presupuesto.
+
+### ¿Qué significa la culpa por gastar dinero?
+
+Es un nombre informal, no un diagnóstico, para sentirte mal por gastar, sobre todo en vos o en cosas que disfrutás, aunque te las puedas permitir.
+
+### ¿Cómo dejo de sentir culpa al gastar?
+
+Planealo. El día que cobrás, primero tus metas; después, una categoría para vos con un límite fijo. Si una compra entra en ese límite y no le saca nada a una meta ni a una cuenta, el plan ya dijo que sí.
+
+### ¿Es normal sentir culpa después de comprar algo?
+
+Sí, es común. Ayuda preguntarte si la culpa señala algo que se puede arreglar, como una compra que rompió tu plan, o si es la costumbre de sentirte mal por cualquier gasto.
+
+### ¿Está mal no gastar nunca en mí?
+
+También tiene un costo. En los estudios de Kivetz y Keinan, con el tiempo la gente se arrepentía más de haber elegido trabajar o ahorrar en lugar de disfrutar. El ahorro y los gustos chicos planeados pueden convivir en el mismo presupuesto.
+
+### ¿La culpa al gastar es lo mismo que la ansiedad por el dinero?
+
+Se parecen, pero la culpa es por algo que gastaste, y la ansiedad es una preocupación por el dinero que vuelve una y otra vez. Si dura semanas o te complica el día, consultá a un médico o a un profesional de salud mental.
+
+## App de presupuesto sin suscripción: gratis, de pago único y de por vida para iPhone
+
+https://tookieapps.com/es/comparar/apps-de-presupuesto-sin-suscripcion/
+
+Las apps de presupuesto sin suscripción son de tres tipos: gratis de verdad (Actual Budget), gratis con una mejora de pago único (Bluecoins a 15,99 dólares, Money Lover Premium a 19,99, Money Manager sin anuncios a 5,99) y con opción de por vida junto a la suscripción. Así cobran Wallet, Stuffed y Tookie+; Tookie es una app de gastos y presupuesto para iPhone con un plan gratis que no vence.
+
+### Las apps de presupuesto cobran de tres formas, y solo dos evitan la suscripción
+
+Cuando alguien busca una app de presupuesto sin suscripción, casi siempre quiere una de dos cosas: una app por la que nunca paga o una app que paga una sola vez. El App Store mezcla las dos con las de suscripción, y el «Gratis» del botón para bajarla solo dice que bajarla no cuesta nada. El resto lo dicen las compras dentro de la app que aparecen en la ficha.
+
+Apps de presupuesto para iPhone según cómo cobran (App Store de Estados Unidos, revisado el 20 de diciembre de 2026)
+App | Cómo cobra | Lo que pagás una vez | Suscripciones que también vende
+Actual Budget | Gratis, de código abierto | Nada: la ficha no muestra compras dentro de la app | Ninguna en la app; sincronizar dispositivos necesita un servidor, propio o alquilado
+Bluecoins | Gratis con anuncios, Premium de pago único | Bluecoins+ a 15,99 dólares; su sitio dice que no es una suscripción | No figura ninguna
+Money Lover | Gratis, Premium de pago único | Premium de por vida a 19,99 dólares | Linked Wallet, la conexión con el banco, desde 2,49 dólares por mes
+Money Manager (Realbyte) | Versión liviana gratis, versión paga sin anuncios | 5,99 dólares por «Money Manager (Remove Ads)» | Sincronización de datos a 2,49 dólares por mes o 19,99 por año
+Envy | Gratis con sobres limitados | Envy All Access a 9,99 dólares, la única compra que figura | No figura ninguna
+Wallet de BudgetBakers | Versión gratis, suscripción o de por vida | Premium de por vida a 29,99 dólares | Premium a 5,99, 14,99 y 29,99 dólares
+Stuffed | Gratis con 5 sobres, suscripción o de por vida | De por vida a 39,99 dólares, que «nunca se renueva» | 2,99 dólares por mes o 22,99 por año
+Tookie | Plan gratis sin vencimiento, suscripción o de por vida | Tookie+ de por vida, en la pantalla de planes al empezar | Tookie+: US$ 39,99 por año o US$ 5,99 por mes
+Monefy y Toshl (de referencia) | Lo básico gratis, plan pago por suscripción | Nada de pago único | Monefy Premium, que su ficha llama de renovación automática; Toshl Pro desde 2,99 dólares por mes
+
+Tookie lo hacemos nosotros. El App Store muestra las compras sin decir siempre si se renuevan; cuando la ficha o el sitio de la app no lo dicen, pusimos solo el precio. Revisá cada ficha antes de pagar.
+
+### ¿De por vida o anual? Dividí el precio de por vida por el anual
+
+Una compra de por vida conviene solo si vas a usar la app más tiempo que el punto de equilibrio: el precio de por vida dividido por el anual. Dos ejemplos con los precios de arriba:
+
+- Stuffed: 39,99 ÷ 22,99 dólares por año = 1,7 años. Desde el segundo año, de por vida sale menos.
+- Una app inventada a 60 dólares de por vida o 20 por año: 3 años para empatar. En cinco años, el anual suma 100 dólares y el de por vida queda en 60. En dos años, el anual suma 40 y el de por vida sale más caro.
+- Tookie+: la misma cuenta con el precio de por vida que te muestra la app y US$ 39,99 por año.
+- Planes mensuales: 5,99 × 12 = 71,88 dólares por año. Pagar por mes es la forma más cara de quedarte mucho tiempo con cualquier app.
+
+#### Antes de pagar algo, mirá cuánto pagás hoy
+
+La mayoría de quienes buscan una app de pago único están cansados de las renovaciones chicas. Sumá las tuyas con la calculadora de suscripciones, mirá por qué se acumulan en suscripciones que se acumulan y encontrá las que te olvidaste con cómo saber qué suscripciones tengo. En el iPhone, Configuración → tu nombre → Suscripciones muestra las que cobra Apple.
+
+### La letra chica del pago único: las actualizaciones y la sincronización le cuestan a alguien
+
+La guía de revisión del App Store de Apple dice que una suscripción con renovación automática tiene que dar «valor continuo», y que una app que pasa a suscripción no debería quitarles a sus usuarios las funciones principales que ya pagaron. Eso protege lo que compraste. No promete funciones nuevas: el desarrollador puede dejarlas para quienes se suscriben.
+
+La sincronización es donde las apps de pago único suelen volver a cobrar. Money Manager vende la sincronización como suscripción, Money Lover cobra por mes la conexión con el banco y aparte de su Premium, y Actual Budget necesita un servidor propio o alquilado para sincronizar dispositivos. Si querés el mismo presupuesto en tu celular y en el de tu pareja, revisá esa parte antes de pagar.
+
+- A favor: pagás una vez, no hay renovación que olvidar y el precio no te sube.
+- En contra: «de por vida» es la vida de la app, no la tuya; la conexión con el banco y la nube suelen seguir por suscripción; un desarrollador chico puede actualizar menos.
+- Un dato: las compras de pago único quedan en tu cuenta de Apple, así que «Restaurar compras» las recupera en un iPhone nuevo.
+
+### Qué da Tookie gratis y qué suma Tookie+ de por vida
+
+El plan gratis de Tookie no vence, no tiene anuncios y nunca se conecta a tu banco. Incluye gastos e ingresos sin límite, compras en cuotas, tu sueldo como ingreso previsto el día de cobro, 3 gastos fijos que se cargan solos, 1 meta de ahorro, un tope para el mes más 3 presupuestos por categoría, y Herramientas, con «¿Lo compro?». Si con eso te alcanza, no pagás nunca.
+
+Tookie+ suma más presupuestos por categoría, metas y gastos fijos, escaneos de tickets sin límite y las funciones con IA. Cuesta US$ 39,99 por año o US$ 5,99 por mes, con 3 días de prueba gratis para quienes se suscriben por primera vez, o una sola vez como Tookie+ de por vida, que se ofrece en la pantalla de planes cuando empezás a usar Tookie, con el precio en tu moneda. La lista completa está en precios, y el plan gratis, paso a paso, en app de presupuesto gratis para iPhone.
+
+### Cuál elegir
+
+- Elegí Actual Budget si: querés presupuesto por sobres sin pagar y no te molesta armar un servidor para sincronizar.
+- Elegí Bluecoins si: querés un solo pago para sacar los anuncios y nunca una renovación.
+- Elegí Money Lover o Money Manager si: querés un registro de gastos clásico con una mejora barata de pago único; comparalas en alternativas a Money Lover.
+- Elegí Stuffed o Envy si: pensás en sobres y querés una compra de por vida o única.
+- Elegí Tookie si: querés un plan gratis que cubra presupuestos, gastos fijos y cuotas en el iPhone, con una opción de por vida si después querés todo.
+
+### Cómo lo revisamos
+
+El 20 de diciembre de 2026 leímos la ficha del App Store de Estados Unidos de cada app y sus compras dentro de la app, los sitios de Bluecoins y Monefy, la página de instalación de Actual Budget y la guía de Apple. No probamos las apps ni copiamos puntajes. Cuando elijas una app, la pregunta siguiente es qué hacer con los números del mes: cuánto dinero debería sobrarte después de pagar las cuentas y, si querés un primer borrador rápido, cómo hacer un presupuesto con ChatGPT.
+
+### ¿Hay una app de presupuesto sin suscripción?
+
+Sí. Actual Budget no muestra compras dentro de la app, Bluecoins vende un Premium de pago único a 15,99 dólares y Money Lover un Premium de por vida a 19,99. Wallet, Stuffed y Tookie venden una opción de por vida junto a sus suscripciones.
+
+### ¿Qué app de gastos de pago único hay para iPhone?
+
+Depende del método. Para un registro clásico, Bluecoins o Money Lover Premium. Para sobres, Envy All Access o Stuffed de por vida. Para presupuestos con gastos fijos y cuotas, el plan gratis de Tookie, o Tookie+ de por vida si querés todo.
+
+### ¿Conviene pagar una app de presupuesto de por vida?
+
+Dividí el precio de por vida por el anual. Si vas a usar la app más tiempo que eso, de por vida sale más barato. Stuffed, por ejemplo, se empata a los 1,7 años.
+
+### ¿Tookie tiene un plan de por vida?
+
+Sí. Tookie+ de por vida se paga una vez; se ofrece en la pantalla de planes cuando empezás a usar la app, con el precio en tu moneda. También podés quedarte con el plan gratis, que no vence.
+
+### ¿Por qué las apps de presupuesto cobran suscripción?
+
+Los servidores, las conexiones con bancos y las actualizaciones cuestan dinero todos los meses. Por eso muchas apps de pago único igual venden la sincronización o la conexión con el banco como suscripción.
+
+## Alternativas a Money Lover: apps de gastos para iPhone, con y sin banco
+
+https://tookieapps.com/es/comparar/alternativas-a-money-lover/
+
+Las alternativas más cercanas a Money Lover en iPhone son Money Manager de Realbyte (más detalle contable y versión sin anuncios a 5,99 dólares), Monefy (la carga más rápida), Bluecoins (Premium de pago único a 15,99) y Wallet de BudgetBakers (conexión con el banco en Premium). Tookie es una app de gastos y presupuesto para iPhone, gratis para empezar, que suma cuotas, gastos fijos y herramientas para antes de comprar.
+
+### Qué ofrece Money Lover hoy: un Premium de pago único y la conexión con el banco aparte
+
+Money Lover, de Finsify, es una app de gastos clásica: anotás ingresos y gastos, armás presupuestos y mirás informes, con varias monedas y sincronización entre dispositivos. Su ficha del App Store de Estados Unidos dice que Premium da «acceso de por vida» «sin cuotas mensuales, con un solo pago»: varias billeteras, presupuestos para cada categoría, exportar a Google Sheets, metas de ahorro y sin anuncios. Esa compra figura a 19,99 dólares.
+
+La conexión con el banco es otro producto. Linked Wallet es un servicio pago por mes que se puede probar 7 días, y la ficha nombra bancos de Malasia, Hong Kong, Vietnam, Tailandia e Indonesia «y más». El Premium de por vida no la incluye. La ficha también muestra paquetes de íconos pagos al lado de los planes, así que la lista de precios es larga de leer.
+
+- Querés conectar un banco de un país que la ficha no nombra. Buscalo dentro de la app antes de pagar Linked Wallet.
+- Querés un solo precio que cubra todo. Premium y Linked Wallet se pagan por separado.
+- Querés algo que la app no hace, como cuotas que se reparten en varios meses o una pausa antes de comprar. La tabla de abajo dice qué app hace qué.
+
+No citamos puntajes ni reseñas. Todo lo de acá sale de la ficha, que podés revisar vos.
+
+### Alternativas a Money Lover en iPhone, lado a lado
+
+Money Lover y cinco alternativas (App Store de Estados Unidos, revisado el 20 de diciembre de 2026)
+App | En qué gana | Conexión con el banco | Gratis | De pago
+Money Lover (de referencia) | Varias billeteras y un Premium de por vida barato | Linked Wallet, por mes, sobre todo bancos de Asia | Carga, presupuestos e informes, con anuncios | Premium de por vida 19,99 dólares; Linked Wallet desde 2,49 por mes
+Money Manager (Realbyte) | Contabilidad de partida doble, fechas de pago de la tarjeta, vista en la compu por Wi-Fi | Su ficha no lo dice; cargás a mano | Versión liviana con hasta 10 cuentas | Versión sin anuncios 5,99 dólares; sincronización 2,49 por mes o 19,99 por año
+Monefy | Cargar con un toque, sincronizar con tu propio Google Drive o Dropbox | No | Lo básico | Premium, una suscripción de renovación automática según su ficha
+Bluecoins | Nunca entra a tu banco, un pago y listo | No; su sitio dice que nunca entra a tu banco | La app, con anuncios | Bluecoins+ 15,99 dólares, pago único
+Wallet de BudgetBakers | Conexión con 4.000 bancos, según su ficha | En Premium | Carga a mano | Premium desde 5,99 dólares; de por vida 29,99
+Tookie | Cuotas, gastos fijos, sueldo el día de cobro, «¿Lo compro?» | Nunca | Gastos e ingresos sin límite, 3 presupuestos por categoría, 3 gastos fijos | Tookie+: US$ 39,99 por año o US$ 5,99 por mes, o una opción de por vida
+
+Tookie lo hacemos nosotros. Para ver cómo se comparan estas apps al anotar a mano, mirá apps para anotar gastos; para las apps ordenadas por cómo cobran, apps de presupuesto sin suscripción.
+
+### Money Lover o Money Manager: las dos que más se comparan
+
+Las dos son apps de gastos a mano, con presupuestos y varias monedas, y las dos venden una forma barata de sacar los anuncios. La diferencia es el tipo de detalle. Money Manager es contabilidad: partida doble, la fecha de pago y el saldo de una tarjeta, y una vista en la compu por Wi-Fi. Money Lover son billeteras: bolsillos separados para el trabajo, la familia o los ahorros, más metas en Premium.
+
+En precio, Money Lover Premium es un pago de 19,99 dólares; la app sin anuncios de Money Manager cuesta 5,99, y sincronizar es una suscripción. Si compartís un presupuesto en dos celulares, la sincronización de Money Manager cuesta 19,99 dólares por año. Money Lover anuncia la sincronización entre dispositivos como una función, y entre sus compras no figura un plan aparte para sincronizar.
+
+### Cómo cambiarte sin perder tu historial
+
+Money Lover Premium puede exportar a Google Sheets. Exportá una vez y guardá el archivo como archivo histórico. Después no intentes copiar tres años de compras en una app nueva: cargá lo que se repite y empezá desde hoy. Armarlo lleva unos 20 minutos:
+
+1. Anotá lo que se repite: Alquiler $ 450.000, celular $ 25.000, streaming $ 12.000, gimnasio $ 35.000, prepaga $ 90.000 y una tele en 12 cuotas de $ 40.000: seis gastos, $ 652.000 por mes.
+2. Cargalos una vez: En Tookie, los gastos fijos se cargan solos cada mes, y una compra en cuotas suma «Cuota 3/12» hasta terminar. El plan gratis tiene hasta 3 gastos fijos activos; si tenés más, anotá el resto a mano o pasá a Tookie+. Mirá compras en cuotas.
+3. Poné un tope: Si cobrás $ 1.200.000, te quedan $ 548.000 para todo lo demás. Un tope del mes cerca de ese número es un primer presupuesto; cuánto dinero debería sobrarte después de pagar las cuentas te ayuda a ponerlo.
+4. Anotá dos semanas: Cada compra, en la moneda en que pagaste. Tookie pasa los totales a tu moneda principal; más en app de gastos con varias monedas.
+
+### Dónde entra Tookie, y en qué es mejor Money Lover
+
+Tookie es una app de gastos y presupuesto para iPhone. Nunca se conecta a un banco y no muestra anuncios. Además de anotar, ayuda antes de gastar: «¿Lo compro?» convierte un precio en horas de trabajo, y el Bloqueo de compras pone una pausa delante de 1 app de compras en el plan gratis. Con Tookie+ le podés preguntar a Nara por tu mes; si estás pensando en hacerlo con un chatbot, leé antes cómo hacer un presupuesto con ChatGPT.
+
+En qué es mejor Money Lover:
+
+- Un pago de por vida más barato. Money Lover Premium cuesta 19,99 dólares, en un solo pago. Tookie+ de por vida cuesta más.
+- Conexión con el banco, si tu banco está. Tookie nunca conecta un banco.
+- Billeteras separadas. Money Lover separa el dinero del trabajo y de la familia; Tookie lleva un solo mes con categorías.
+- Más que un iPhone. Money Lover sincroniza entre tus dispositivos; Tookie funciona solo en iPhone.
+
+### Cuál elegir
+
+- Elegí Money Manager si: querés detalle contable y una vista en la compu.
+- Elegí Monefy si: lo que más te importa es la velocidad y anotás solo montos.
+- Elegí Bluecoins si: querés pagar una vez y nunca conectar un banco.
+- Elegí Wallet si: querés conectar un banco que no está en la lista de Money Lover.
+- Elegí Tookie si: querés que las cuotas, los gastos fijos y tu sueldo se carguen solos, y herramientas para antes de comprar, en el iPhone.
+
+### Cómo lo revisamos
+
+El 20 de diciembre de 2026 leímos la ficha del App Store de Estados Unidos de cada app y sus compras dentro de la app, y los sitios de Monefy y Bluecoins. El sitio de Money Lover no muestra precios, así que sus datos salen de su ficha. No probamos las apps ni copiamos puntajes.
+
+### ¿Qué alternativa a Money Lover hay?
+
+Money Manager de Realbyte para detalle contable, Monefy para velocidad, Bluecoins para un pago único y Wallet para conectar el banco. Tookie, para iPhone, suma cuotas, gastos fijos y herramientas para antes de comprar, y es gratis para empezar.
+
+### ¿Money Lover o Money Manager, cuál conviene?
+
+Money Manager tiene más detalle contable y una versión sin anuncios a 5,99 dólares, con la sincronización aparte. Money Lover tiene billeteras, un Premium de por vida a 19,99 y sincronización entre dispositivos sin un plan aparte en su ficha. Elegí según el detalle que necesites.
+
+### ¿Money Lover Premium es de pago único?
+
+Sí. Su ficha de Estados Unidos dice que Premium da acceso de por vida con un solo pago de 19,99 dólares. La conexión con el banco, Linked Wallet, es un servicio aparte que se paga por mes.
+
+### ¿Money Lover se conecta con bancos de Argentina?
+
+Su ficha nombra bancos de Malasia, Hong Kong, Vietnam, Tailandia e Indonesia «y más». Buscá tu banco dentro de la app antes de pagar Linked Wallet.
+
+### ¿Puedo pasar mis datos de Money Lover a Tookie?
+
+No. Tookie no importa archivos. Exportá desde Money Lover para guardar tu historial, cargá tus gastos fijos y cuotas en Tookie y anotá desde hoy.
+
+## Calculadora de presupuesto de viaje
+
+https://tookieapps.com/es/herramientas/calculadora-de-presupuesto-de-viaje/
+
+El presupuesto de un viaje es pasajes + alojamiento + (gasto por día de cada persona × días × personas), más un colchón de un 10 % para imprevistos. Para dos personas, 7 días, $ 600.000 de pasajes, $ 560.000 de alojamiento y $ 40.000 por día cada una, el viaje cuesta $ 1.892.000. Con $ 92.000 juntados y 6 meses por delante, separá $ 300.000 por mes.
+
+### Cómo calcular el presupuesto de un viaje en cuatro líneas
+
+Casi todo un viaje se decide antes de salir. Los pasajes y el alojamiento son montos que podés averiguar hoy; el gasto de cada día es la parte que crece sin que te des cuenta una vez que llegaste. La calculadora los separa para que veas cada uno.
+
+En el ejemplo viajan dos personas durante 7 días. Los pasajes de los dos cuestan $ 600.000, el alojamiento de toda la estadía $ 560.000 y cada uno piensa gastar $ 40.000 por día. El gasto del día a día es $ 40.000 × 7 días × 2 personas = $ 560.000. Los tres suman $ 1.720.000. Un colchón del 10 % suma $ 172.000, así que el viaje cuesta $ 1.892.000: unos $ 270.286 por cada día afuera, o $ 946.000 por persona.
+
+### El ejemplo, línea por línea
+
+Dos personas, 7 días, colchón del 10 %
+Parte del viaje | Cómo se calcula | Monto
+Pasajes o transporte | Ida y vuelta de los dos | $ 600.000
+Alojamiento | 7 noches, con impuestos | $ 560.000
+Gastos del día a día | $ 40.000 × 7 días × 2 personas | $ 560.000
+Colchón | 10 % de $ 1.720.000 | $ 172.000
+Total | Por persona: $ 946.000 | $ 1.892.000
+
+### ¿Cuánto dinero llevar por día de viaje?
+
+El número por día es el que más se adivina, y el que más se pasa. Armalo con un día normal del viaje en vez de elegir un número redondo:
+
+- Comida. Tres comidas y un café en el tipo de lugar donde de verdad vas a comer. Mirá dos o tres cartas reales de la zona.
+- Moverte. Colectivo o subte, un taxi de vuelta a la noche, un pase por día si existe.
+- Qué hacer. Entradas, excursiones y paseos, divididos por los días del viaje.
+- Lo chico. Agua, algo para picar, un recuerdo, una propina.
+
+Calculá el monto por día con la persona que más gasta del grupo, o con un día un poco mejor del que planeás. Es más fácil volver con dinero que recortar los últimos dos días.
+
+### Por qué sumar un colchón del 10 % o más
+
+Los viajes son lo que los investigadores llaman gastos excepcionales: no pasan todos los meses, así que cada uno parece único y difícil de prever. En estudios publicados en 2012, Abigail Sussman y Adam Alter encontraron que la gente subestima cuánto va a gastar en los gastos excepcionales, más que en los comunes.
+
+El colchón es una respuesta planeada a eso: un porcentaje para el taxi que no esperabas, la valija que hubo que despachar o la comida que salió el doble que en la carta. Si no lo usás, vuelve con vos. Subilo si el viaje es lejos, si los precios del lugar cambian rápido o si vas a pagar en otra moneda.
+
+### Cuánto ahorrar por mes para el viaje
+
+Al total restale lo que ya tenés y dividí por los meses que faltan. En el ejemplo, $ 1.892.000 − $ 92.000 = $ 1.800.000, y $ 1.800.000 ÷ 6 meses = $ 300.000 por mes. Si no entra, mové la fecha, acortá la estadía o bajá el número por día ahora, meses antes de reservar. Saber cuánto dinero te sobra después de pagar las cuentas te dice si $ 300.000 es posible. Si cobrás una vez por mes, la guía para organizar el sueldo mensual muestra cómo separar ese monto el día que cobrás, y cómo ahorrar para un viaje cuenta el resto. Con precios que suben, revisá los montos cada tanto.
+
+Los meses de ahorro también son parte del viaje. En un estudio con 1.530 personas de los Países Bajos, Jeroen Nawijn y su equipo encontraron que quienes tenían vacaciones por delante estaban más contentos antes de viajar que quienes no, y que después del viaje la mayoría no estaba más contenta que el resto. Amit Kumar, Matthew Killingsworth y Thomas Gilovich encontraron en cuatro estudios que esperar una experiencia es más lindo que esperar una compra material. Un plan con fecha te da esa espera.
+
+### Una vez allá, cuidá el número por día
+
+Los pasajes y el alojamiento se pagan antes de salir, así que en el viaje importa solo el monto por día: $ 80.000 por día para los dos en el ejemplo. Miralo a la noche y pasá lo que sobró al día siguiente. La guía para controlar los gastos en un viaje explica cómo, y pagar en otra moneda está en la guía de gastos en varias monedas. Si ahorrás para varios viajes y gastos del año a la vez, la calculadora de sinking funds los suma.
+
+### En Tookie: el viaje como meta y los gastos en la moneda del lugar
+
+Tookie es una app de gastos y presupuesto para iPhone. El total del viaje puede ser una meta de ahorro con su monto objetivo: le sumás cada vez que separás dinero y el anillo te muestra cuánto falta. El plan gratis incluye 1 meta; Tookie+ las hace ilimitadas.
+
+Durante el viaje anotás cada gasto en la moneda en que pagaste, entre 38 monedas, y Tookie suma el mes en la tuya. Más en la página de metas de ahorro y en la del registro de gastos.
+
+### ¿Cómo se calcula el presupuesto de un viaje?
+
+Sumá pasajes o transporte, alojamiento y el gasto por día de cada persona multiplicado por los días y por las personas. Después agregá un colchón, en general del 10 %. Dos personas, 7 días, $ 600.000 de pasajes, $ 560.000 de alojamiento y $ 40.000 por día cada una dan $ 1.892.000.
+
+### ¿Cuánto dinero llevar por día de viaje?
+
+Depende del lugar. Calculá un día normal ahí: tres comidas, transporte, una actividad paga y compras chicas. Usá el más caro de dos días posibles, no el más barato.
+
+### ¿Cuánto dinero extra llevar a un viaje?
+
+Un colchón de más o menos el 10 % del total es un buen punto de partida. Poné más en viajes largos, en lugares donde los precios cambian rápido o si pagás en otra moneda.
+
+### ¿Cuánto tengo que ahorrar por mes para viajar?
+
+Restale al total lo que ya juntaste y dividí por los meses que faltan. $ 1.800.000 en 6 meses son $ 300.000 por mes.
+
+### ¿Los pasajes y el hotel van en el gasto por día?
+
+No. Dejalos aparte. Se pagan antes de salir, y sin ellos el número por día te muestra lo que todavía podés gastar en el viaje.
+
+### ¿Esta calculadora guarda mis números?
+
+No. Corre en tu navegador: lo que escribís no se manda a ningún lado ni se guarda. Si recargás la página, vuelve el ejemplo.
+
+## ¿Cuánto me duran mis ahorros?
+
+https://tookieapps.com/es/herramientas/calculadora-cuanto-me-duran-mis-ahorros/
+
+Para saber cuánto te duran tus ahorros, dividilos por lo que pierden cada mes: tus gastos del mes menos lo que te sigue entrando. Con $ 6.000.000 ahorrados, $ 1.600.000 de gastos y $ 400.000 que siguen entrando, los ahorros bajan $ 1.200.000 por mes y duran unos 5 meses. Gastando $ 200.000 menos por mes, llegan a unos 6.
+
+### Cómo calcular cuántos meses podés vivir de tus ahorros
+
+La pregunta suele llegar en un momento difícil: un despido, un tiempo entre trabajos, una licencia, un emprendimiento que se frenó. La cuenta es una resta y una división. Primero, los gastos del mes menos lo que todavía te entra: eso es lo que pierden tus ahorros cada mes. Segundo, los ahorros divididos por ese monto: los meses que cubren.
+
+En el ejemplo, un mes cuesta $ 1.600.000 y siguen entrando $ 400.000 de changas, así que los ahorros bajan $ 1.200.000 por mes. $ 6.000.000 ÷ $ 1.200.000 = 5 meses. La calculadora también te muestra el mes en que se terminaría el dinero, contado desde hoy.
+
+### Cuando lo que te entra cubre tus gastos
+
+Si lo que entra es igual o más que lo que gastás, no hay nada que dividir: a ese ritmo tus ahorros no bajan, y la calculadora te lo dice en vez de mostrar una cantidad de meses. Es una buena noticia, y también un momento para mirar si ese ingreso es estable. El seguro por desempleo, por ejemplo, se corta después de unos meses. Volvé a hacer la cuenta para el mes en que se corta.
+
+### Cuánto suma cada recorte
+
+Cada peso que dejás de gastar por mes baja lo que pierden tus ahorros, así que los recortes chicos suman meses enteros:
+
+$ 6.000.000 ahorrados, $ 1.600.000 de gastos, $ 400.000 que entran
+Recorte por mes | Los ahorros bajan | Duran unos
+$ 0 | $ 1.200.000 | 5 meses
+$ 100.000 | $ 1.100.000 | 5,5 meses
+$ 200.000 | $ 1.000.000 | 6 meses
+$ 400.000 | $ 800.000 | 7,5 meses
+
+El orden que suele doler menos: primero los gustos, después los gastos fijos que podés pausar o renegociar, como suscripciones, planes del celular y seguros. La guía de cuánto dinero debería sobrarte después de pagar las cuentas ayuda a separar unos de otros.
+
+### Qué poner en cada casilla
+
+- Ahorros que podés usar. Dinero que tenés a mano sin penalidades: cuenta, caja de ahorro, efectivo. Dejá afuera lo que tendrías que vender o lo que no podés sacar sin perder una parte.
+- Gastos del mes. Un mes real, no uno ideal. Sumá las cuotas y los gastos anuales divididos por 12.
+- Lo que te sigue entrando. Seguro por desempleo, changas, un trabajo de medio tiempo, lo que aporta tu pareja. En Argentina, el seguro por desempleo lo pueden pedir los trabajadores registrados despedidos sin justa causa; en general se tramita en ANSES, el plazo para pedirlo es de 90 días hábiles desde el despido y dura de 2 a 12 meses según lo que aportaste, con 6 meses más si tenés 45 años o más.
+- Cuánto podrías recortar. Probá con varios números para ver cuánto suma cada uno.
+
+### Por qué no cuenta intereses ni inflación
+
+La calculadora deja afuera los intereses a propósito: en pocos meses cambian poco el resultado, y sin ellos la cuenta queda del lado seguro. La inflación va al revés: con precios que suben, cada mes cuesta un poco más. Con la inflación de Argentina, volvé a hacer la cuenta todos los meses con los gastos nuevos, o usá la calculadora de inflación para ver cuánto podrían crecer tus gastos.
+
+### Cuánta gente tiene tres meses ahorrados
+
+En la encuesta de la Reserva Federal de Estados Unidos sobre las finanzas de los hogares en 2025, el 55 % de los adultos dijo tener dinero separado para tres meses de gastos, igual que en 2024 y por debajo del 59 % de 2021. Otro 30 % dijo que no podría cubrir tres meses de gastos de ninguna forma, ni pidiendo prestado ni vendiendo algo. Si tu resultado es corto, no sos la única persona, y cada mes que sumás cuenta.
+
+Cuando las cosas se acomoden, la calculadora de fondo de emergencia te da la meta para la próxima vez. Si te acabás de quedar sin trabajo, el presupuesto si te quedaste sin trabajo cubre la primera semana, y qué hacer ante un gasto inesperado cubre un golpe puntual.
+
+### En Tookie: tu mes real y tus ahorros en un mismo lugar
+
+Tookie es una app de gastos y presupuesto para iPhone. La casilla más difícil de llenar acá es la de los gastos del mes, y Tookie te guarda ese número: anotás cada gasto, los gastos fijos se cargan solos cada mes y el balance del mes muestra lo que de verdad salió. El plan gratis incluye 3 gastos fijos activos.
+
+Tus ahorros y tus deudas van en la pestaña Patrimonio, que es gratis y muestra lo que tenés menos lo que debés, sin conectar el banco. Si cobrás una vez por mes, la guía para organizar el sueldo mensual ayuda a repartirlo. Más en la página de Patrimonio y en la de gastos fijos.
+
+### ¿Cómo calculo cuánto me duran mis ahorros?
+
+A tus gastos del mes restale lo que te sigue entrando y dividí tus ahorros por el resultado. $ 6.000.000 ÷ ($ 1.600.000 − $ 400.000) = 5 meses.
+
+### ¿Cuántos meses puedo vivir de mis ahorros sin ingresos?
+
+Dividí tus ahorros por tus gastos del mes. Con $ 6.000.000 y $ 1.600.000 por mes, son 3,75 meses. Cualquier ingreso que siga entrando, aunque sea chico, los estira.
+
+### ¿Y si lo que me entra cubre mis gastos?
+
+Entonces tus ahorros no bajan a ese ritmo y no hay meses que calcular. Fijate cuánto va a durar ese ingreso y volvé a hacer la cuenta si se corta.
+
+### ¿Cuento la indemnización como ahorro?
+
+Sí, si ya la cobraste y la podés usar. Si todavía no llegó, dejala afuera y sumala cuando entre.
+
+### ¿La calculadora cuenta intereses o inflación?
+
+No, a propósito. En pocos meses los intereses cambian poco el resultado. Con inflación alta, volvé a hacer la cuenta cada mes con los gastos nuevos.
 
 ### ¿Esta calculadora guarda mis números?
 

@@ -1240,6 +1240,89 @@
     return { filas: filas, porMes: porMes, porSemana: saturar((porMes * 12) / 52), meta: saturar(meta), falta: saturar(faltaTotal), proximo: proximo, listo: porMes < CERO };
   }
 
+
+  // ── Lote 4 de la tanda del 20/12/2026 (herramientas-e.cjs) ──
+
+  /**
+   * F.26 · Presupuesto de viaje: pasajes + alojamiento + (gasto por día × días × personas) + colchón en %.
+   * e = { pasajes?, alojamiento?, porDia? (por persona), dias (1 a 365), personas? (1 a 50), colchon? (% 0 a 100),
+   *       ahorrado?, meses? (los que faltan para el viaje) }.
+   */
+  function presupuestoViaje(e) {
+    if (!esNumero(e.dias) || e.dias < 0.5) return null;
+    var dias = Math.min(365, Math.max(1, Math.round(e.dias)));
+    var personas = esNumero(e.personas) && e.personas >= 0.5 ? Math.min(50, Math.max(1, Math.round(e.personas))) : 1;
+    var pasajes = positivo(e.pasajes) ? e.pasajes : 0;
+    var alojamiento = positivo(e.alojamiento) ? e.alojamiento : 0;
+    var diario = positivo(e.porDia) ? saturar(e.porDia * dias * personas) : 0;
+    var base = saturar(pasajes + alojamiento + diario);
+    if (!(base > CERO)) return null;
+    var pct = esNumero(e.colchon) && e.colchon > 0 ? Math.min(100, e.colchon) : 0;
+    var colchon = saturar((base * pct) / 100);
+    var total = saturar(base + colchon);
+    var ahorrado = positivo(e.ahorrado) ? Math.min(e.ahorrado, total) : 0;
+    var falta = saturar(total - ahorrado);
+    var listo = falta <= CERO;
+    var meses = esNumero(e.meses) && e.meses >= 0.5 ? Math.min(MAX_ANIOS * 12, Math.max(1, Math.round(e.meses))) : null;
+    return {
+      dias: dias,
+      personas: personas,
+      pasajes: pasajes,
+      alojamiento: alojamiento,
+      diario: diario,
+      pct: pct,
+      colchon: colchon,
+      total: total,
+      porDiaViaje: saturar(total / dias),
+      porPersona: saturar(total / personas),
+      ahorrado: ahorrado,
+      falta: listo ? 0 : falta,
+      listo: listo,
+      meses: meses,
+      porMes: !listo && meses ? saturar(falta / meses) : null,
+    };
+  }
+
+  /**
+   * F.27 · ¿Cuánto me duran mis ahorros? Ahorros ÷ (gastos del mes − ingresos que siguen entrando), sin intereses ni
+   * inflación a propósito. Si los ingresos cubren los gastos no se divide: estado 'cubre'.
+   * e = { ahorros, gastos (por mes), ingresos? (por mes), recorte? (cuánto podrías bajar los gastos por mes) }.
+   */
+  var DIAS_POR_MES = 365.25 / 12;
+  function duracionAhorros(e) {
+    if (!positivo(e.ahorros) || !positivo(e.gastos)) return null;
+    var ingresos = positivo(e.ingresos) ? e.ingresos : 0;
+    var recorte = positivo(e.recorte) ? Math.min(e.recorte, e.gastos) : 0;
+    var neto = saturar(e.gastos - ingresos);
+    var cubre = neto <= CERO;
+    var r = {
+      ahorros: e.ahorros,
+      gastos: e.gastos,
+      ingresos: ingresos,
+      neto: cubre ? 0 : neto,
+      cubre: cubre,
+      sobra: cubre && neto < 0 ? saturar(-neto) : 0,
+      meses: null,
+      dias: null,
+      recorte: recorte,
+      cubreRecorte: false,
+      mesesRecorte: null,
+      extra: null,
+    };
+    if (cubre) return r;
+    r.meses = saturar(e.ahorros / neto);
+    r.dias = Math.floor(r.meses * DIAS_POR_MES + 1e-9);
+    if (recorte > 0) {
+      var neto2 = saturar(neto - recorte);
+      if (neto2 <= CERO) r.cubreRecorte = true;
+      else {
+        r.mesesRecorte = saturar(e.ahorros / neto2);
+        r.extra = saturar(r.mesesRecorte - r.meses);
+      }
+    }
+    return r;
+  }
+
   /** F.9 · Las reglas del reto de no comprar, como renglones de texto. */
   function reglasLineas(e, T, F, hoy) {
     var L = [];
@@ -1661,6 +1744,72 @@
     },
   };
 
+
+  // ── Lote 4 de la tanda del 20/12/2026 ──
+
+  DEF.presupuestoViaje = {
+    estado: function (v, F) {
+      return {
+        pasajes: F.leer(v.pasajes),
+        alojamiento: F.leer(v.alojamiento),
+        porDia: F.leer(v.porDia),
+        dias: F.leer(v.dias),
+        personas: F.leer(v.personas),
+        colchon: F.leer(v.colchon),
+        ahorrado: F.leer(v.ahorrado),
+        meses: F.leer(v.meses),
+      };
+    },
+    calcular: presupuestoViaje,
+    vista: function (e, T, F, hoy) {
+      var r = presupuestoViaje(e);
+      if (!r) return vacio(T);
+      var html = linea('principal', frase(T.rTotal, { monto: F.monto(r.total) }));
+      html += linea('', frase(r.dias === 1 ? T.rPorDiaUno : T.rPorDia, { monto: F.monto(r.porDiaViaje), dias: F.numero(r.dias) }));
+      if (r.personas > 1) html += linea('', frase(T.rPorPersona, { monto: F.monto(r.porPersona), n: F.numero(r.personas) }));
+      html += linea('titulo', esc(T.tituloPartes));
+      if (r.pasajes > 0) html += linea('item', frase(T.rPasajes, { monto: F.monto(r.pasajes) }));
+      if (r.alojamiento > 0) html += linea('item', frase(T.rAlojamiento, { monto: F.monto(r.alojamiento) }));
+      if (r.diario > 0) html += linea('item', frase(T.rDiario, { monto: F.monto(r.diario) }));
+      if (r.colchon > 0) html += linea('item', frase(T.rColchon, { monto: F.monto(r.colchon), n: F.numero(r.pct, 1) }));
+      if (r.listo) html += linea('bien', esc(T.rListo));
+      else if (r.porMes !== null) {
+        html += linea('', frase(r.meses === 1 ? T.rAhorrarUno : T.rAhorrar, { monto: F.monto(r.porMes), meses: F.meses(r.meses, T), fecha: F.fechaMes(sumarMeses(hoy || new Date(), r.meses)) }));
+      } else if (r.ahorrado > 0) html += linea('', frase(T.rFalta, { monto: F.monto(r.falta) }));
+      html += linea('nota', esc(T.guia));
+      return html;
+    },
+  };
+
+  DEF.duracionAhorros = {
+    estado: function (v, F) {
+      return { ahorros: F.leer(v.ahorros), gastos: F.leer(v.gastos), ingresos: F.leer(v.ingresos), recorte: F.leer(v.recorte) };
+    },
+    calcular: duracionAhorros,
+    vista: function (e, T, F, hoy) {
+      var r = duracionAhorros(e);
+      if (!r) return vacio(T);
+      var html;
+      if (r.cubre) {
+        html = linea('bien', esc(T.rCubre));
+        if (r.sobra > CERO) html += linea('', frase(T.rSobra, { monto: F.monto(r.sobra) }));
+        html += linea('nota', esc(T.guiaCubre));
+        return html;
+      }
+      var cuando = F.fechaMes(sumarDias(hoy || new Date(), r.dias));
+      if (r.meses > MAX_ANIOS * 12) html = linea('principal', esc(T.rLejos));
+      else if (r.meses < 1) html = linea('principal', frase(T.rDias, { dias: F.numero(r.dias), fecha: cuando }));
+      else html = linea('principal', frase(Math.abs(r.meses - 1) < 0.05 ? T.rUnMes : T.rMeses, { n: F.numero(r.meses, 1), fecha: cuando }));
+      html += linea('', frase(T.rBaja, { monto: F.monto(r.neto) }));
+      if (r.recorte > 0) {
+        if (r.cubreRecorte) html += linea('bien', frase(T.rRecorteCubre, { monto: F.monto(r.recorte) }));
+        else if (r.mesesRecorte !== null && r.mesesRecorte <= MAX_ANIOS * 12) html += linea('', frase(T.rRecorte, { monto: F.monto(r.recorte), n: F.numero(r.mesesRecorte, 1), hasta: F.numero(r.meses, 1) }));
+      }
+      html += linea('nota', esc(T.guia));
+      return html;
+    },
+  };
+
   // ───────────────────────────── Los ejemplos de la spec (los imprime el servidor y los revisa la prueba) ─────────────────────────────
   // Portugués, alemán y japonés (15/12/2026): los montos del inglés pasados a reales (× 5), euros (× 1) y yenes
   // (× 150, redondeado a yenes enteros). Los textos de las páginas traducidas usan estos mismos números.
@@ -1965,6 +2114,28 @@
       it: { filas: [{ nombre: 'Assicurazione auto', monto: 1200, meses: 6 }, { nombre: 'Regali di Natale', monto: 600, meses: 12 }, { nombre: 'Vacanze', monto: 2400, meses: 8, ahorrado: 400 }, { nombre: 'Manutenzione auto', monto: 800, meses: 12 }] },
       ko: { filas: [{ nombre: '자동차 보험', monto: 1680000, meses: 6 }, { nombre: '연말 선물', monto: 840000, meses: 12 }, { nombre: '여행', monto: 3360000, meses: 8, ahorrado: 560000 }, { nombre: '차량 정비', monto: 1120000, meses: 12 }] },
     },
+    // Lote 4 de la tanda del 20/12/2026 (herramientas-e.cjs), en los ocho idiomas: inglés en dólares, español en
+    // pesos, portugués × 5 (reales), alemán, francés e italiano × 1 (euros), japonés × 150 (yenes) y coreano × 1.400.
+    presupuestoViaje: {
+      en: { pasajes: 1200, alojamiento: 1050, porDia: 75, dias: 7, personas: 2, colchon: 10, ahorrado: 630, meses: 6 },
+      es: { pasajes: 600000, alojamiento: 560000, porDia: 40000, dias: 7, personas: 2, colchon: 10, ahorrado: 92000, meses: 6 },
+      pt: { pasajes: 6000, alojamiento: 5250, porDia: 375, dias: 7, personas: 2, colchon: 10, ahorrado: 3150, meses: 6 },
+      de: { pasajes: 1200, alojamiento: 1050, porDia: 75, dias: 7, personas: 2, colchon: 10, ahorrado: 630, meses: 6 },
+      ja: { pasajes: 180000, alojamiento: 157500, porDia: 11250, dias: 7, personas: 2, colchon: 10, ahorrado: 94500, meses: 6 },
+      fr: { pasajes: 1200, alojamiento: 1050, porDia: 75, dias: 7, personas: 2, colchon: 10, ahorrado: 630, meses: 6 },
+      it: { pasajes: 1200, alojamiento: 1050, porDia: 75, dias: 7, personas: 2, colchon: 10, ahorrado: 630, meses: 6 },
+      ko: { pasajes: 1680000, alojamiento: 1470000, porDia: 105000, dias: 7, personas: 2, colchon: 10, ahorrado: 882000, meses: 6 },
+    },
+    duracionAhorros: {
+      en: { ahorros: 12000, gastos: 3200, ingresos: 800, recorte: 400 },
+      es: { ahorros: 6000000, gastos: 1600000, ingresos: 400000, recorte: 200000 },
+      pt: { ahorros: 60000, gastos: 16000, ingresos: 4000, recorte: 2000 },
+      de: { ahorros: 12000, gastos: 3200, ingresos: 800, recorte: 400 },
+      ja: { ahorros: 1800000, gastos: 480000, ingresos: 120000, recorte: 60000 },
+      fr: { ahorros: 12000, gastos: 3200, ingresos: 800, recorte: 400 },
+      it: { ahorros: 12000, gastos: 3200, ingresos: 800, recorte: 400 },
+      ko: { ahorros: 16800000, gastos: 4480000, ingresos: 1120000, recorte: 560000 },
+    },
   };
 
   // Francés, italiano y coreano (16/12/2026) en las calculadoras de antes del lote 12: francés e italiano con los
@@ -2169,7 +2340,7 @@
     TASA_INICIAL: TASA_INICIAL,
     ANIOS_INICIAL: ANIOS_INICIAL,
     TOPE_MESES: TOPE_MESES,
-    IDS: ['horas', 'deudas', 'hormiga', 'oportunidad', 'suscripciones', 'metaAhorro', 'costoUso', 'espera', 'reglasNoComprar', 'regla503020', 'fondoEmergencia', 'interesCompuesto', 'sueldoHora', 'alquiler', 'patrimonioNeto', 'tasaAhorro', 'presupuestoMensual', 'gastoDiario', 'dividirGastos', 'inflacion', 'fire', 'deudaTarjeta', 'cuotasContado', 'autoAccesible', 'sinkingFunds'],
+    IDS: ['horas', 'deudas', 'hormiga', 'oportunidad', 'suscripciones', 'metaAhorro', 'costoUso', 'espera', 'reglasNoComprar', 'regla503020', 'fondoEmergencia', 'interesCompuesto', 'sueldoHora', 'alquiler', 'patrimonioNeto', 'tasaAhorro', 'presupuestoMensual', 'gastoDiario', 'dividirGastos', 'inflacion', 'fire', 'deudaTarjeta', 'cuotasContado', 'autoAccesible', 'sinkingFunds', 'presupuestoViaje', 'duracionAhorros'],
     EJEMPLOS: EJEMPLOS,
     DEF: DEF,
     // cuentas puras
@@ -2211,6 +2382,8 @@
     autoAccesible: autoAccesible,
     PLAZOS_AUTO: PLAZOS_AUTO,
     sinkingFunds: sinkingFunds,
+    presupuestoViaje: presupuestoViaje,
+    duracionAhorros: duracionAhorros,
     ACTIVOS: ACTIVOS,
     PASIVOS: PASIVOS,
     CATEGORIAS_PRESUPUESTO: CATEGORIAS_PRESUPUESTO,
