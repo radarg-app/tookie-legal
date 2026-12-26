@@ -17,7 +17,7 @@ See what a purchase really costs before you pay: type a price and see it in hour
 
 Free to start · No bank connection · No ads, no data selling · iPhone only
 
-Free to start · Tookie+ is optional
+Free to start · 3-day Tookie+ free trial for new subscribers
 
 ## Tookie at a glance
 
@@ -27,7 +27,7 @@ Tookie is a money manager app for iPhone that also helps you spend less. You kee
 - Who it’s for: People who want to know where their money goes, buy less on impulse and save for something specific, without spreadsheets.
 - Platforms: iPhone (iOS).
 - Availability: In the App Store since December 14, 2026, under the name “Tookie: Stop Wasting Money” (App Store ID 6809959988).
-- Price: Free to start. Tookie+ costs US$39.99 a year or US$5.99 a month.
+- Price: Free to start. Tookie+ costs US$39.99 a year or US$5.99 a month, with a 3-day free trial for new subscribers.
 - How expenses get in: By hand, in seconds, or with a photo of the receipt that AI reads. It doesn’t connect to your bank.
 - What you can track: Expenses and income with their payment method (cash, cards, bank account, virtual wallet, crypto or your own), installment purchases split by month, fixed costs and your paycheck that log themselves, budgets, savings goals, and net worth with debts.
 - What it doesn’t do: It doesn’t import bank transactions, it has no computer or browser version, and it runs only on iPhone.
@@ -69,7 +69,7 @@ These are academic references: the authors and their universities do not endorse
 
 ## Free to start. Tookie+ if you want more.
 
-Start for free. When you want more, Tookie+ adds every tool.
+Start for free. When you want more, Tookie+ adds every tool, with a 3-day free trial for new subscribers.
 
 ### Free: US$0
 
@@ -93,7 +93,7 @@ Every tool to save more and think before you buy.
 - Yearly: US$39.99 per year (equal to US$3.33 per month)
 - Monthly: US$5.99 per month (month-to-month flexibility)
 
-Cancel anytime
+3-day free trial for new subscribers
 
 - Unlimited receipt scans
 - A budget for every category, also in number of purchases
@@ -103,7 +103,7 @@ Cancel anytime
 - iPhone widgets
 - Mix and match Nara’s accessories, plus 16 more
 
-Cancel anytime from your Apple account; cancellation takes effect at the end of the period you already paid for.
+If it’s your first time with Tookie+, both plans start with a 3-day free trial: cancel at least 24 hours before it ends and you won’t be charged. Cancel anytime from your Apple account; cancellation takes effect at the end of the period you already paid for.
 
 Prices in US dollars. Your store shows the price in your currency, which may vary by country.
 
@@ -115,11 +115,11 @@ Yes, Tookie is free to start. On the free plan you log all your expenses and inc
 
 ### What does Tookie+ include and how much is it?
 
-Tookie+ costs US$39.99 a year or US$5.99 a month. It adds unlimited scans, a budget for every category, unlimited goals, categories and fixed costs, unlimited Shopping block, your own net worth categories, iPhone widgets, and mixing Nara’s accessories. Your store shows the price in your currency.
+Tookie+ costs US$39.99 a year or US$5.99 a month. If it’s your first time with Tookie+, both plans start with a 3-day free trial. It adds unlimited scans, a budget for every category, unlimited goals, categories and fixed costs, unlimited Shopping block, your own net worth categories, iPhone widgets, and mixing Nara’s accessories. Your store shows the price in your currency.
 
 ### How do I cancel Tookie+?
 
-You can cancel anytime from the store where you bought it. On iPhone: Settings → your name → Subscriptions, or “Manage subscription” inside Tookie. Cancellation takes effect at the end of the period you already paid for.
+You can cancel anytime from the store where you bought it. On iPhone: Settings → your name → Subscriptions, or “Manage subscription” inside Tookie. Cancellation takes effect at the end of the period you already paid for, and if you cancel at least 24 hours before the free trial ends, you won’t be charged.
 
 ### Does Tookie connect to my bank?
 
@@ -276,7 +276,7 @@ Mirá cuánto cuesta de verdad una compra antes de pagar: escribí un precio y m
 
 Gratis para empezar · Sin conectar tu banco · Sin anuncios ni venta de datos · Solo iPhone
 
-Gratis para empezar · Tookie+ es opcional
+Gratis para empezar · 3 días de prueba gratis de Tookie+ para quienes se suscriben por primera vez
 
 ## Tookie en pocas palabras
 
@@ -286,7 +286,7 @@ Tookie es una app para administrar tu dinero en iPhone que además te ayuda a ga
 - Para quién: Para quien quiere saber a dónde va su dinero, comprar menos por impulso y ahorrar para algo concreto, sin planillas.
 - Plataformas: iPhone (iOS).
 - Disponibilidad: En la App Store desde el 14 de diciembre de 2026, con el nombre «Tookie: Stop Wasting Money» (ID de la App Store 6809959988).
-- Precio: Gratis para empezar. Tookie+ cuesta US$ 39,99 por año o US$ 5,99 por mes.
+- Precio: Gratis para empezar. Tookie+ cuesta US$ 39,99 por año o US$ 5,99 por mes, con 3 días de prueba gratis para quien se suscribe por primera vez.
 - Cómo se cargan los gastos: A mano, en segundos, o con una foto del ticket que lee una IA. No se conecta a tu banco.
 - Qué podés llevar: Gastos e ingresos con su medio de pago (efectivo, tarjetas, cuenta bancaria, billetera virtual, cripto o los tuyos), compras en cuotas repartidas por mes, gastos fijos y tu sueldo que se cargan solos, presupuestos, metas de ahorro y patrimonio con las deudas.
 - Qué no hace: No importa movimientos del banco, no tiene versión para computadora ni para el navegador y funciona solo en iPhone.
@@ -328,7 +328,7 @@ Son referencias académicas: los autores y sus universidades no avalan, patrocin
 
 ## Gratis para empezar. Tookie+ si querés más.
 
-Empezá gratis. Cuando quieras más, Tookie+ suma todas las herramientas.
+Empezá gratis. Cuando quieras más, Tookie+ suma todas las herramientas, con 3 días de prueba gratis para quien se suscribe por primera vez.
 
 ### Gratis: US$ 0
 
@@ -352,7 +352,7 @@ Todas las herramientas para ahorrar y pensar antes de comprar.
 - Anual: US$ 39,99 por año (equivale a US$ 3,33 por mes)
 - Mensual: US$ 5,99 por mes (flexibilidad mes a mes)
 
-Cancelás cuando quieras
+3 días de prueba gratis para quien se suscribe por primera vez
 
 - Escaneo de tickets sin límite
 - Un tope para cada categoría, también en cantidad de compras
@@ -362,7 +362,7 @@ Cancelás cuando quieras
 - Widgets en el iPhone
 - Accesorios de Nara combinados, y 16 más
 
-Cancelás cuando quieras desde tu cuenta de Apple, y rige al final del período ya pagado.
+Si es tu primera vez con Tookie+, los dos planes empiezan con 3 días de prueba gratis: si cancelás al menos 24 horas antes de que termine, no se cobra nada. Cancelás cuando quieras desde tu cuenta de Apple, y rige al final del período ya pagado.
 
 Precios en dólares estadounidenses. En tu tienda vas a ver el precio en tu moneda, que puede variar según el país.
 
@@ -374,11 +374,11 @@ Sí, Tookie es gratis para empezar. Con el plan gratis cargás todos tus gastos 
 
 ### ¿Qué incluye Tookie+ y cuánto cuesta?
 
-Tookie+ cuesta US$ 39,99 por año o US$ 5,99 por mes. Suma escaneos sin límite, un tope para cada categoría, metas, categorías y gastos fijos sin límite, el Bloqueo de compras sin límite, tus propias categorías de patrimonio, widgets en el iPhone y accesorios de Nara combinados. En tu tienda vas a ver el precio en tu moneda.
+Tookie+ cuesta US$ 39,99 por año o US$ 5,99 por mes. Si es tu primera vez con Tookie+, los dos planes empiezan con 3 días de prueba gratis. Suma escaneos sin límite, un tope para cada categoría, metas, categorías y gastos fijos sin límite, el Bloqueo de compras sin límite, tus propias categorías de patrimonio, widgets en el iPhone y accesorios de Nara combinados. En tu tienda vas a ver el precio en tu moneda.
 
 ### ¿Cómo cancelo Tookie+?
 
-Lo cancelás cuando quieras desde la tienda donde lo compraste. En el iPhone: Ajustes → tu nombre → Suscripciones, o «Gestionar suscripción» dentro de Tookie. La cancelación rige al final del período ya pagado.
+Lo cancelás cuando quieras desde la tienda donde lo compraste. En el iPhone: Ajustes → tu nombre → Suscripciones, o «Gestionar suscripción» dentro de Tookie. La cancelación rige al final del período ya pagado, y si cancelás al menos 24 horas antes de que termine la prueba gratis, no se cobra nada.
 
 ### ¿Tookie se conecta a mi banco?
 
@@ -553,12 +553,12 @@ You need an account to use Tookie. In the App Store version, your account is cre
 
 - Free plan. You can use Tookie without paying, with some limits (for example, a number of receipt scans per month, of budgets by category, of fixed costs, of savings goals and of apps in Shopping block). Some features, such as widgets, are only available with Tookie+.
 - Tookie+. Removes those limits and adds features. It is offered as a monthly subscription, an annual subscription or a one-time “lifetime” purchase.
-- No free trial. The monthly and annual subscriptions are charged when you confirm the purchase. If you started a 3-day free trial while we offered it, you keep it: unless you cancel at least 24 hours before it ends, the plan you chose is charged automatically.
+- Free trial. If it is your first time subscribing (under the App Store rules), the monthly and annual plans may include a 3-day free trial. Unless you cancel at least 24 hours before the trial ends, the plan you chose is charged automatically.
 - Promotional offers. From time to time we may offer Tookie+ at a discount (for example, the annual plan at a lower price). These offers are charged when you confirm the purchase, with no free trial, and renew at the price stated in the offer. Before you confirm, the purchase screen shows you the price and how often it renews.
 - Invitation code. If you use someone else’s code, you get a discounted introductory price: for the first period of the monthly or annual subscription you choose, or on the “lifetime” purchase. That price is charged when you confirm the purchase; after the first period, the subscription renews at the price the purchase screen shows you before you confirm. You can also enter the code on some discounted offers: if the code gets you a lower price, the screen shows it to you; if not, the offer keeps its price. Under the App Store rules, a subscription’s introductory price is given only once: if you have already used a free trial or an introductory price for Tookie+, the discount may only be available for the “lifetime” purchase. You cannot use your own code.
 - Invite friends. If someone else uses your code to subscribe, you may receive rewards. What they are and the conditions that apply are explained in Profile → Invite friends.
-- Before you pay. The purchase screen shows you the price and how often it renews.
-- Payment. Payment is made through your App Store account: when you confirm the purchase or, if you were in a free trial, when the trial ends. Apple processes the payment, and RevenueCat, our subscription provider, validates the purchase to activate Tookie+. We never see your card details.
+- Before you pay. The purchase screen shows you the price, how often it renews and whether it includes a free trial.
+- Payment. Payment is made through your App Store account: when you confirm the purchase or, if you start with a free trial, when the trial ends. Apple processes the payment, and RevenueCat, our subscription provider, validates the purchase to activate Tookie+. We never see your card details.
 - Automatic renewal. Subscriptions renew automatically at the end of each period, at the plan’s current price (or the price of the offer you accepted), unless you cancel at least 24 hours before the end of the current period.
 - How to cancel. In iPhone Settings → your name → Subscriptions, or with “Manage subscription” inside the app. Cancellation takes effect at the end of the period already paid; there are no refunds for partial periods. Refunds are handled by Apple under its policies.
 - Deleting your account does not cancel your subscription. If you pay for a subscription, cancel it in the App Store before deleting your account.
@@ -631,12 +631,12 @@ Para usar Tookie necesitás una cuenta. En la versión de la App Store, la cuent
 
 - Plan gratis. Podés usar Tookie sin pagar, con algunos límites (por ejemplo, una cantidad de escaneos de tickets por mes, de presupuestos por categoría, de gastos fijos, de metas de ahorro y de apps en el Bloqueo de compras). Algunas funciones, como los widgets, son solo de Tookie+.
 - Tookie+. Quita esos límites y suma funciones. Se ofrece como suscripción mensual, suscripción anual o compra única “de por vida”.
-- Sin prueba gratis. Las suscripciones mensual y anual se cobran al confirmar la compra. Si empezaste una prueba gratis de 3 días cuando la ofrecíamos, la conservás: si no cancelás al menos 24 horas antes de que termine, se cobra automáticamente el plan elegido.
+- Prueba gratis. Si es la primera vez que te suscribís (según las reglas de la App Store), los planes mensual y anual pueden incluir una prueba gratis de 3 días. Si no cancelás al menos 24 horas antes de que termine la prueba, se cobra automáticamente el plan elegido.
 - Ofertas promocionales. De vez en cuando podemos ofrecerte Tookie+ con descuento (por ejemplo, el plan anual a un precio menor). Estas ofertas se cobran al confirmar la compra, sin prueba gratis, y se renuevan al precio indicado en la oferta. Antes de confirmar, la pantalla de compra te muestra el precio y cada cuánto se renueva.
 - Código de invitación. Si usás el código de otra persona, tenés un precio de introducción con descuento: en el primer período de la suscripción mensual o anual que elijas, o en la compra “de por vida”. Ese precio se cobra al confirmar la compra; después del primer período, la suscripción se renueva al precio que te muestra la pantalla de compra antes de confirmar. También podés poner el código en algunas ofertas con descuento: si con el código te corresponde un precio menor, la pantalla te lo muestra; si no, la oferta sigue con su precio. Según las reglas de la App Store, el precio de introducción de una suscripción se da una sola vez: si ya usaste una prueba gratis o un precio de introducción de Tookie+, el descuento puede quedar disponible solo para la compra “de por vida”. No podés usar tu propio código.
 - Invitar amigos. Si otra persona usa tu código para suscribirse, podés recibir recompensas. Cuáles son y en qué condiciones se dan se explica en Perfil → Invitar amigos.
-- Antes de pagar. La pantalla de compra te muestra el precio y cada cuánto se renueva.
-- Pago. Se hace con tu cuenta de la App Store: al confirmar la compra o, si estabas en una prueba gratis, cuando la prueba termina. Apple procesa el pago y RevenueCat, nuestro proveedor de suscripciones, valida la compra para activar Tookie+. Nosotros no vemos los datos de tu tarjeta.
+- Antes de pagar. La pantalla de compra te muestra el precio, cada cuánto se renueva y si incluye prueba gratis.
+- Pago. Se hace con tu cuenta de la App Store: al confirmar la compra o, si empezás con una prueba gratis, cuando la prueba termina. Apple procesa el pago y RevenueCat, nuestro proveedor de suscripciones, valida la compra para activar Tookie+. Nosotros no vemos los datos de tu tarjeta.
 - Renovación automática. Las suscripciones se renuevan solas al final de cada período, al precio vigente del plan (o al de la oferta que aceptaste), salvo que canceles al menos 24 horas antes de que termine el período en curso.
 - Cómo cancelar. Desde Ajustes del iPhone → tu nombre → Suscripciones, o con «Gestionar suscripción» dentro de la app. La cancelación rige al final del período ya pagado; no hay reembolsos por períodos parciales. Los reembolsos los gestiona Apple según sus políticas.
 - Borrar la cuenta no cancela la suscripción. Si pagás una suscripción, cancelala en la App Store antes de eliminar tu cuenta.
@@ -1196,7 +1196,7 @@ Shopping block, “Should I buy it?”, the category total after saving an expen
 
 https://tookieapps.com/pricing/
 
-Tookie is free to start, with no time limit: you log every expense and income, set budgets, use “Should I buy it?” and follow your net worth without paying. Tookie+ is the optional paid plan and costs US$39.99 a year or US$5.99 a month. Apple bills it, and you can cancel anytime in your iPhone’s settings.
+Tookie is free to start, with no time limit: you log every expense and income, set budgets, use “Should I buy it?” and follow your net worth without paying. Tookie+ is the optional paid plan and costs US$39.99 a year or US$5.99 a month, with a 3-day free trial for new subscribers. Apple bills it, and you can cancel anytime in your iPhone’s settings.
 
 ### The two plans at a glance
 
@@ -1288,11 +1288,11 @@ The free plan costs nothing. Tookie+ as a subscription comes at two prices, for 
 
 Prices in US dollars. Your store shows the price in your currency, which may vary by country.
 
-### When you pay for Tookie+
+### The 3-day free trial for new subscribers
 
-Apple charges the plan you chose, yearly or monthly, when you confirm the subscription. From that moment you have everything Tookie+ includes.
+If it is your first time with Tookie+, both the yearly and the monthly plan start with a 3-day free trial for new subscribers. During those days you have everything Tookie+ includes.
 
-There is no rush to decide: the free plan has no end date, so you can use Tookie for as long as you like before subscribing.
+If you cancel at least 24 hours before the trial ends, you aren’t charged. If you don’t, the plan you chose starts and Apple charges it. The trial is offered once: someone who has already used it starts paying from the first day.
 
 ### Billing, cancelling and restoring a purchase
 
@@ -1324,15 +1324,15 @@ Tookie is free to start and has no time limit. Tookie+, the optional paid plan, 
 
 ### Is the free plan a trial that ends?
 
-No. The free plan has no end date, and nothing is charged unless you choose to subscribe to Tookie+.
+No. The free plan has no end date. The 3-day free trial for new subscribers is something else: it belongs to Tookie+ and only starts if you choose to subscribe.
 
 ### Do I have to pay to log all my expenses?
 
 No. Expenses and income are unlimited on the free plan, including installments and entries with a future date.
 
-### When am I charged for Tookie+?
+### Will I be charged when the trial ends?
 
-When you confirm the subscription. The plan you chose, yearly or monthly, starts right away and Apple charges it to your Apple Account.
+Yes, unless you cancel at least 24 hours before it ends. Then the plan you chose, yearly or monthly, starts and Apple charges it to your Apple Account.
 
 ### Can I get a refund for Tookie+?
 
@@ -1448,11 +1448,11 @@ Yes, Tookie is free to start. On the free plan you log all your expenses and inc
 
 #### What does Tookie+ include and how much is it?
 
-Tookie+ costs US$39.99 a year or US$5.99 a month. It adds unlimited scans, a budget for every category, unlimited goals, categories and fixed costs, unlimited Shopping block, your own net worth categories, iPhone widgets, and mixing Nara’s accessories. Your store shows the price in your currency.
+Tookie+ costs US$39.99 a year or US$5.99 a month. If it’s your first time with Tookie+, both plans start with a 3-day free trial. It adds unlimited scans, a budget for every category, unlimited goals, categories and fixed costs, unlimited Shopping block, your own net worth categories, iPhone widgets, and mixing Nara’s accessories. Your store shows the price in your currency.
 
 #### How do I cancel Tookie+?
 
-You can cancel anytime from the store where you bought it. On iPhone: Settings → your name → Subscriptions, or “Manage subscription” inside Tookie. Cancellation takes effect at the end of the period you already paid for.
+You can cancel anytime from the store where you bought it. On iPhone: Settings → your name → Subscriptions, or “Manage subscription” inside Tookie. Cancellation takes effect at the end of the period you already paid for, and if you cancel at least 24 hours before the free trial ends, you won’t be charged.
 
 #### Does Tookie connect to my bank?
 
@@ -1506,7 +1506,7 @@ Tookie is an iPhone app to track expenses and income, set budgets, save for goal
 
 #### Is Tookie out yet?
 
-Yes. Tookie has been on the App Store for iPhone since December 14, 2026. Download it for free with the button at the end of this page.
+Yes. Tookie has been on the App Store for iPhone since December 14, 2026. Download it for free with the button at the end of this page; Tookie+ has a 3-day free trial for new subscribers.
 
 #### Who makes Tookie?
 
@@ -1709,7 +1709,7 @@ The list of paused apps and your “I’ll wait” counts are kept on your phone
 
 ### Free for 1 app, unlimited with Tookie+
 
-On the free plan you can pause 1 app, with no time limit. Pick the one that costs you the most. Tookie+ pauses as many as you want and costs US$39.99 a year or US$5.99 a month. If you later leave Tookie+ with several apps paused, nothing you entered is lost; to turn the block back on, you keep one app on the list. The pricing page lists everything that is free and everything Tookie+ adds.
+On the free plan you can pause 1 app, with no time limit. Pick the one that costs you the most. Tookie+ pauses as many as you want and costs US$39.99 a year or US$5.99 a month, with a 3-day free trial for new subscribers. If you later leave Tookie+ with several apps paused, nothing you entered is lost; to turn the block back on, you keep one app on the list. The pricing page lists everything that is free and everything Tookie+ adds.
 
 ### Shopping block, a Screen Time limit or a general pause app?
 
@@ -1868,7 +1868,7 @@ Goals that advance with contributions keep a history: each amount you added and 
 
 ### 1 goal free, unlimited with Tookie+
 
-The free plan includes 1 savings goal, with contributions, history and the link to “Should I buy it?”. For many people one clear goal is the right number to start with. Tookie+ lets you create as many as you want, for US$39.99 a year or US$5.99 a month. If you stop paying, the goals you created stay visible with everything you entered. The full split is on the page that compares the free plan and Tookie+.
+The free plan includes 1 savings goal, with contributions, history and the link to “Should I buy it?”. For many people one clear goal is the right number to start with. Tookie+ lets you create as many as you want, for US$39.99 a year or US$5.99 a month; new subscribers start with a 3-day free trial. If you stop paying, the goals you created stay visible with everything you entered. The full split is on the page that compares the free plan and Tookie+.
 
 ### Saving with someone else
 
@@ -1954,7 +1954,7 @@ The study did not test Tookie, and a budget is not a promise that you will spend
 
 ### Free and Tookie+
 
-On the free plan you get the limit for the month, 3 budgets by category in money, the notifications and the comparison with your usual. Tookie+ adds the four things listed above and costs US$39.99 a year or US$5.99 a month. If you leave Tookie+ later, you keep seeing what you entered. Everything else in each plan is on the Tookie pricing page.
+On the free plan you get the limit for the month, 3 budgets by category in money, the notifications and the comparison with your usual. Tookie+ adds the four things listed above and costs US$39.99 a year or US$5.99 a month. There is a 3-day free trial for new subscribers. If you leave Tookie+ later, you keep seeing what you entered. Everything else in each plan is on the Tookie pricing page.
 
 ### Is there a simple budget app for iPhone that doesn’t need my bank?
 
@@ -2040,7 +2040,7 @@ Optional: if you pay with Apple Pay, you can set up an automation in Apple’s S
 
 Logging is free and has no cap: expenses, income, installments, history and filters. The free plan also includes 3 custom categories for expenses and the same number for income, 3 active fixed costs and a budget for the month and 3 by category.
 
-Tookie+ removes those limits and costs US$39.99 a year or US$5.99 a month. The full list is on the pricing page.
+Tookie+ removes those limits and costs US$39.99 a year or US$5.99 a month, with a 3-day free trial for new subscribers. The full list is on the pricing page.
 
 ### Can I track my expenses without linking a bank account?
 
@@ -2122,7 +2122,7 @@ On the free plan, the first two photos each month in which nothing could be read
 
 ### 5 scans a month free, unlimited with Tookie+
 
-The free plan includes 5 scans a month, and logging by hand is unlimited on every plan, so you are never stuck. With Tookie+ scans are unlimited: it costs US$39.99 a year or US$5.99 a month. See everything that is free and everything Tookie+ adds.
+The free plan includes 5 scans a month, and logging by hand is unlimited on every plan, so you are never stuck. With Tookie+ scans are unlimited: it costs US$39.99 a year or US$5.99 a month, with a 3-day free trial for new subscribers. See everything that is free and everything Tookie+ adds.
 
 ### Is there a receipt scanner app for personal expenses, not business ones?
 
@@ -2198,7 +2198,7 @@ Your personal budgets keep working as before. If you have not used them yet, sta
 
 ### Who pays: one of you, at most
 
-Only the person who sends the invitation needs Tookie+. The other one joins with a free account and keeps everything the free plan includes. Tookie+ costs US$39.99 a year or US$5.99 a month, and it also adds an iPhone widget for couples, called Together. The pricing page lists what is free and what is paid.
+Only the person who sends the invitation needs Tookie+. The other one joins with a free account and keeps everything the free plan includes. Tookie+ costs US$39.99 a year or US$5.99 a month, with a 3-day free trial for new subscribers, and it also adds an iPhone widget for couples, called Together. The pricing page lists what is free and what is paid.
 
 As with everything in Tookie, what each of you logs is saved to your own account and is not sold or used for ads. The page on what Tookie knows about you has the details.
 
@@ -2277,7 +2277,7 @@ If automatic balances and investment tracking with live prices are what you need
 
 Free: every entry you want in the built-in categories, your debts with their percentage paid off, the net figure and the US account types. Tookie+ adds two things here: net worth categories of your own, and the chart that shows how your net worth is distributed across categories.
 
-Tookie+ costs US$39.99 a year or US$5.99 a month. If you stop paying, you still see everything you entered. See the full list of what is free and what is paid. And when the goal is to make the number grow, savings goals are the next step: they live in the same Net worth tab.
+Tookie+ costs US$39.99 a year or US$5.99 a month, with a 3-day free trial for new subscribers. If you stop paying, you still see everything you entered. See the full list of what is free and what is paid. And when the goal is to make the number grow, savings goals are the next step: they live in the same Net worth tab.
 
 ### Can I track my net worth without linking my accounts?
 
@@ -2959,7 +2959,7 @@ See how Tookie’s Shopping block works, the impulse-buying apps compared, and w
 
 ### How Tookie helps (honestly)
 
-Tookie is an iPhone expense tracker designed to help you spend less, not just to keep records. On the free plan you log every expense, see your running total per category, and use "Should I buy it?" to see how many hours of work something costs and how much of your goal it would cover. Shopping block, which pauses the stores you choose, works for 1 app on the free plan, and Tookie+ removes the limit (US$5.99 a month or US$39.99 a year).
+Tookie is an iPhone expense tracker designed to help you spend less, not just to keep records. On the free plan you log every expense, see your running total per category, and use "Should I buy it?" to see how many hours of work something costs and how much of your goal it would cover. Shopping block, which pauses the stores you choose, works for 1 app on the free plan, and Tookie+ removes the limit (US$5.99 a month or US$39.99 a year, with a 3-day free trial for new subscribers).
 Who it's not for: if you want your bank transactions imported automatically, Tookie isn't it. It doesn't connect to your bank; you add expenses by hand or with a photo of the receipt.
 
 ### What is the 24-hour rule for impulse buying?
@@ -2994,7 +2994,7 @@ App | Free plan | Paid plan | Good for |
 Goodbudget | 20 envelopes, 1 account, 2 devices | US$10/month or US$80/year (source) | Envelope budgeting, couples | 
 EveryDollar | Manual zero-based budget, no time limit | US$17.99/month or US$79.99/year, adds bank sync (source) | Ramsey’s zero-based method | 
 YNAB | 34-day trial | US$14.99/month or US$109/year (source); bank sync is optional | A strict "every dollar has a job" method | 
-Tookie | Unlimited expenses and income, 5 receipt scans a month, budgets, 1 savings goal | Tookie+: US$5.99/month or US$39.99/year | Spending less and stopping impulse buys, on iPhone |
+Tookie | Unlimited expenses and income, 5 receipt scans a month, budgets, 1 savings goal | Tookie+: US$5.99/month or US$39.99/year, 3-day free trial for new subscribers | Spending less and stopping impulse buys, on iPhone |
 
 ### How to make manual tracking stick
 
@@ -3139,7 +3139,7 @@ Copilot Money | About US$95 to US$119/year depending on the offer (source) | 1-m
 Rocket Money | Free; Premium is a monthly price you choose within a range (source) | Yes | Required | Finding and cancelling subscriptions | 
 EveryDollar | Free; Premium US$17.99/month or US$79.99/year (source) | Yes, manual | Premium only | Ramsey’s zero-based budget | 
 Goodbudget | Free; Premium US$10/month or US$80/year (source) | Yes, 20 envelopes | Premium only | Envelope budgeting, couples | 
-Tookie | Free; Tookie+ US$5.99/month or US$39.99/year | Yes: unlimited expenses, 5 scans a month, budgets, 1 goal | Never | Spending less and stopping impulse buys, on iPhone |
+Tookie | Free; Tookie+ US$5.99/month or US$39.99/year, 3-day free trial for new subscribers | Yes: unlimited expenses, 5 scans a month, budgets, 1 goal | Never | Spending less and stopping impulse buys, on iPhone |
 
 ### How to pick
 
@@ -4572,7 +4572,7 @@ If you want every card payment to appear by itself, a bank-linked app is the hon
 
 The free plan covers the everyday part, and logging has no cap: unlimited expenses and income, installments, future-dated entries, your expected paycheck, payment methods, 3 active fixed costs, a budget for the month and 3 by category, 1 savings goal, your net worth and 5 receipt scans a month.
 
-Tookie+ removes those limits and adds tools that look ahead, like an estimate of how your month will close at your current pace and a list of the expenses you pay every month, ready to turn into fixed costs. It costs US$39.99 a year or US$5.99 a month. Everything is on the pricing page.
+Tookie+ removes those limits and adds tools that look ahead, like an estimate of how your month will close at your current pace and a list of the expenses you pay every month, ready to turn into fixed costs. It costs US$39.99 a year or US$5.99 a month, with a 3-day free trial for new subscribers. Everything is on the pricing page.
 
 ### Is Tookie a full money manager or only an app for impulse buying?
 
@@ -4596,7 +4596,7 @@ No. You add each entry yourself, by hand in a few seconds or with a photo of the
 
 ### How much of the money manager is free?
 
-Tookie is free to start, and logging has no cap. Tookie+ removes the limits on fixed costs, category budgets, goals and scans, and costs US$39.99 a year or US$5.99 a month.
+Tookie is free to start, and logging has no cap. Tookie+ removes the limits on fixed costs, category budgets, goals and scans, and costs US$39.99 a year or US$5.99 a month, with a 3-day free trial for new subscribers.
 
 ## Track installment purchases without doing the math
 
@@ -4702,7 +4702,7 @@ To add up your subscriptions by hand first, the subscription cost calculator doe
 
 ### Free, and what Tookie+ adds
 
-Fixed costs, future-dated entries and your expected paycheck all work on the free plan. You can have 3 fixed costs active at a time, and editing or stopping one you already have is always free. Tookie+ removes the limit and adds the list of expenses that repeat. It costs US$39.99 a year or US$5.99 a month. See the pricing page or the overview of Tookie as a money manager.
+Fixed costs, future-dated entries and your expected paycheck all work on the free plan. You can have 3 fixed costs active at a time, and editing or stopping one you already have is always free. Tookie+ removes the limit and adds the list of expenses that repeat. It costs US$39.99 a year or US$5.99 a month, with a 3-day free trial for new subscribers. See the pricing page or the overview of Tookie as a money manager.
 
 ### Can Tookie add my rent and subscriptions every month by itself?
 
@@ -4795,7 +4795,7 @@ No. Amounts stay as you logged them. To compare months, it helps to look at what
 
 ### Is Tookie free to use in Argentina?
 
-Tookie is free to start, with unlimited expenses, income and installments. Tookie+ costs US$39.99 a year or US$5.99 a month.
+Tookie is free to start, with unlimited expenses, income and installments. Tookie+ costs US$39.99 a year or US$5.99 a month, with a 3-day free trial for new subscribers.
 
 ## Personal finance apps for iPhone: which one fits you (2026)
 
@@ -7131,7 +7131,7 @@ There are no ads in either plan, and what you log isn’t sold. What Tookie know
 
 ### What Tookie+ adds
 
-Tookie+ costs US$39.99 a year or US$5.99 a month. The pricing page lists both plans side by side.
+Tookie+ costs US$39.99 a year or US$5.99 a month, with a 3-day free trial for new subscribers. The pricing page lists both plans side by side.
 
 - Unlimited receipt scans.
 - A budget for every category, also counted in number of purchases.
@@ -7277,7 +7277,7 @@ Agreeing on the answers matters more than the app. The app only makes the agreem
 
 ### Starting with Tookie together
 
-Tookie+ costs US$39.99 a year or US$5.99 a month, and it includes an iPhone widget for couples called Together. Only the person who invites needs it.
+Tookie+ costs US$39.99 a year or US$5.99 a month, with a 3-day free trial for new subscribers, and it includes an iPhone widget for couples called Together. Only the person who invites needs it.
 
 1. Open Tookie together in your Profile: The person who sends the invitation needs Tookie+.
 2. Share the code: It is valid for 7 days.
@@ -7456,7 +7456,7 @@ Tookie is an expense and budget app for iPhone. It doesn’t connect to your ban
 - Shopping block. Choose the shopping apps you would rather not open on impulse. If you try to open one, a Tookie screen appears with a single button, “I’ll wait”. It covers 1 app on the free plan and as many as you want with Tookie+. Details on the Shopping block page.
 - The weekly review. Up to 5 purchases a week and one question for each: would you make it again? Free on every plan.
 
-Shopping block uses Apple’s Screen Time, and Tookie never sees which apps you have. It depends on your iPhone’s permissions and may not be available on every device. Tookie+ costs US$39.99 a year or US$5.99 a month.
+Shopping block uses Apple’s Screen Time, and Tookie never sees which apps you have. It depends on your iPhone’s permissions and may not be available on every device. Tookie+ costs US$39.99 a year or US$5.99 a month, with a 3-day free trial for new subscribers.
 
 ### What is impulse buying in simple terms?
 
@@ -7551,7 +7551,7 @@ Setting a limit can lower spending, even if you go over. (Marcel F. Lukas, Ray C
 - Fixed costs. Rent or a subscription logs itself every month, so a new fixed cost never stays hidden. The free plan includes 3 active fixed costs; Tookie+ removes the limit.
 - Budgets. The free plan includes the month’s limit plus 3 categories; with Tookie+, a budget for every category and a budget widget for your Home Screen. More on the budgets page.
 
-The study measured budgets in general, not Tookie. Tookie shows you the numbers; what to do with a raise is your decision. Tookie+ costs US$39.99 a year or US$5.99 a month.
+The study measured budgets in general, not Tookie. Tookie shows you the numbers; what to do with a raise is your decision. Tookie+ costs US$39.99 a year or US$5.99 a month, with a 3-day free trial for new subscribers.
 
 ### What is lifestyle creep?
 
@@ -7723,7 +7723,7 @@ That study was about credit card spending, not widgets. Seeing your numbers more
 
 The widgets are part of Tookie+. Without it, a widget only says that it is part of Tookie+ and opens Tookie when you tap it; there is nothing to buy inside the widget.
 
-What the widgets show comes from what you log on any plan. Budgets themselves are free: the free plan includes unlimited expenses and income, the month’s limit plus 3 categories and 1 savings goal (more on the budgets page). Tookie+ adds a budget for every category, unlimited goals and the widgets. It costs US$39.99 a year or US$5.99 a month. The pricing page has the full list.
+What the widgets show comes from what you log on any plan. Budgets themselves are free: the free plan includes unlimited expenses and income, the month’s limit plus 3 categories and 1 savings goal (more on the budgets page). Tookie+ adds a budget for every category, unlimited goals and the widgets. It costs US$39.99 a year or US$5.99 a month, with a 3-day free trial for new subscribers. The pricing page has the full list.
 
 ### Is there a budget widget for iPhone?
 
@@ -8379,7 +8379,7 @@ In 2011, Andrea Isoni, Graham Loomes and Robert Sugden used the same procedures 
 
 Tookie is an expense and budget app for iPhone. Its weekly review shows up to 5 of your purchases and asks whether you would make each one again, which is the buyer’s question, asked after the fact. Subscriptions you save as fixed costs log themselves every month, so the ones that started as a trial don’t blend into the background.
 
-The same applies to Tookie itself: if you subscribe to Tookie+, the honest question before each renewal is the one above.
+The same applies to Tookie itself: Tookie+ has a 3-day free trial for new subscribers, and the honest question at the end of it is the one above.
 
 The weekly review is free on every plan. Fixed costs: 3 on the free plan, unlimited with Tookie+.
 
@@ -16177,7 +16177,7 @@ Everything Tookie stores, in plain words, is in what Tookie knows about you.
 
 ### Logging by hand and 5 scans are free; typing a sentence needs Tookie+
 
-Logging by hand is free and unlimited on every plan, and the receipt scanner includes 5 scans a month at no cost. “Type it and I’ll log it” is part of Tookie+, together with “Ask Nara”, which answers questions about your own numbers; see the AI money assistant. Tookie+ costs US$39.99 a year or US$5.99 a month. To see how other apps use AI, read AI budgeting apps compared.
+Logging by hand is free and unlimited on every plan, and the receipt scanner includes 5 scans a month at no cost. “Type it and I’ll log it” is part of Tookie+, together with “Ask Nara”, which answers questions about your own numbers; see the AI money assistant. Tookie+ costs US$39.99 a year or US$5.99 a month, with a 3-day free trial for new subscribers. To see how other apps use AI, read AI budgeting apps compared.
 
 ### What is an AI expense tracker?
 
@@ -16255,7 +16255,7 @@ Write “log a lunch today for 18” and Nara answers with the expense prepared 
 
 ### “Ask Nara” comes with Tookie+
 
-“Ask Nara” is part of Tookie+, together with “Type it and I’ll log it” and the end-of-month forecast. Tookie+ costs US$39.99 a year or US$5.99 a month. Without it, the free plan still shows your balance, categories and budgets in Summary, which answer most of these questions with a few taps.
+“Ask Nara” is part of Tookie+, together with “Type it and I’ll log it” and the end-of-month forecast. Tookie+ costs US$39.99 a year or US$5.99 a month, with a 3-day free trial for new subscribers. Without it, the free plan still shows your balance, categories and budgets in Summary, which answer most of these questions with a few taps.
 
 To compare Nara with other assistants, see Cleo alternatives and AI budgeting apps compared.
 
@@ -16269,7 +16269,7 @@ No. Nara doesn’t recommend stocks, crypto, funds or other products. She explai
 
 ### Is “Ask Nara” free?
 
-It is part of Tookie+. The free plan includes the Summary, budgets and categories, which answer many of the same questions by hand.
+It is part of Tookie+, which has a 3-day free trial for new subscribers. The free plan includes the Summary, budgets and categories, which answer many of the same questions by hand.
 
 ### Does Nara see all my transactions?
 
@@ -16345,7 +16345,7 @@ Running total after a purchase | $180 on Transportation this month | Decide befo
 
 ### Most insights are free; the full list of repeating expenses needs Tookie+
 
-The Expenses summary card, the running total after each purchase, category tracking in Summary and the comparison with your usual are free. In “Expenses that repeat”, the free plan shows how many there are and how much they add up to; Tookie+ shows the full list with the buttons. Tookie+ costs US$39.99 a year or US$5.99 a month. For the month as a whole, see the monthly spending report.
+The Expenses summary card, the running total after each purchase, category tracking in Summary and the comparison with your usual are free. In “Expenses that repeat”, the free plan shows how many there are and how much they add up to; Tookie+ shows the full list with the buttons. Tookie+ costs US$39.99 a year or US$5.99 a month, with a 3-day free trial for new subscribers. For the month as a whole, see the monthly spending report.
 
 ### What are spending insights?
 
@@ -16574,7 +16574,7 @@ So a streak helps some people and annoys others. In Tookie the game is a layer o
 
 ### The streak and achievements are free; combining accessories needs Tookie+
 
-Free: the streak, the 47 achievements with their celebration, the accessories you earn (one at a time), the blue hoodie and your first challenge. Tookie+ adds combining accessories, the 16 that don’t need an achievement and every challenge. It costs US$39.99 a year or US$5.99 a month. To turn the habit into savings, start with how to build a saving habit and a savings goal.
+Free: the streak, the 47 achievements with their celebration, the accessories you earn (one at a time), the blue hoodie and your first challenge. Tookie+ adds combining accessories, the 16 that don’t need an achievement and every challenge. It costs US$39.99 a year or US$5.99 a month, with a 3-day free trial for new subscribers. To turn the habit into savings, start with how to build a saving habit and a savings goal.
 
 ### What is a gamified budget app?
 
@@ -16657,7 +16657,7 @@ If it comes out positive, decide where the extra goes before it disappears; see 
 
 ### The forecast comes with Tookie+
 
-The card is part of Tookie+, which costs US$39.99 a year or US$5.99 a month. On the free plan, Summary still shows the month’s balance, your budgets and what’s pending to receive or pay, which are the pieces of the same math. For income and the automatic salary, see the income tracker.
+The card is part of Tookie+, which costs US$39.99 a year or US$5.99 a month, with a 3-day free trial for new subscribers. On the free plan, Summary still shows the month’s balance, your budgets and what’s pending to receive or pay, which are the pieces of the same math. For income and the automatic salary, see the income tracker.
 
 ### How do I know if I’ll have enough money until payday?
 
@@ -16739,7 +16739,7 @@ Takeout on Thursday | $28 | 1.4 hours | Money saved
 
 ### Money saved is free on every plan
 
-Money saved, “Should I buy it?” and “I’ll think about it tomorrow” are free, and achievements reward the money you save with the tools. On the free plan you can have 1 savings goal at a time; Tookie+ removes the limit and costs US$39.99 a year or US$5.99 a month.
+Money saved, “Should I buy it?” and “I’ll think about it tomorrow” are free, and achievements reward the money you save with the tools. On the free plan you can have 1 savings goal at a time; Tookie+ removes the limit and costs US$39.99 a year or US$5.99 a month, with a 3-day free trial for new subscribers.
 
 ### How do I track money saved by not buying something?
 
@@ -23401,7 +23401,7 @@ MX$ 15,891 in current monetary spending, according to INEGI’s ENIGH 2024. Food
 
 ### Is Tookie free in Mexico?
 
-Tookie is free to start, with unlimited expenses, income and installments. Tookie+ costs US$39.99 a year or US$5.99 a month.
+Tookie is free to start, with unlimited expenses, income and installments. Tookie+ costs US$39.99 a year or US$5.99 a month, with a 3-day free trial for new subscribers.
 
 ## How to track your spending in Spain: euros, Bizum and direct debits
 
@@ -23477,7 +23477,7 @@ No. Tookie doesn’t connect to banks, cards or Bizum, and never asks for your p
 
 ### Is Tookie free in Spain?
 
-Tookie is free to start, with unlimited expenses and income and 3 active fixed costs. Tookie+ costs US$39.99 a year or US$5.99 a month.
+Tookie is free to start, with unlimited expenses and income and 3 active fixed costs. Tookie+ costs US$39.99 a year or US$5.99 a month, with a 3-day free trial for new subscribers.
 
 ## Budget app in the UK: pounds, open banking, or no bank at all
 
@@ -23553,7 +23553,7 @@ Yes, if you choose English (UK) in Profile → Language. Texts use British spell
 
 ### Is Tookie free in the UK?
 
-Tookie is free to start, with unlimited expenses and income and 5 receipt scans a month. Tookie+ costs US$39.99 a year or US$5.99 a month.
+Tookie is free to start, with unlimited expenses and income and 5 receipt scans a month. Tookie+ costs US$39.99 a year or US$5.99 a month, with a 3-day free trial for new subscribers.
 
 ## Daily spending calculator
 
@@ -24741,7 +24741,7 @@ Sync is where one-time apps usually charge again. Money Manager sells data sync 
 
 Tookie’s free plan has no time limit and no ads, and it never connects to your bank. It includes unlimited expenses and income, installment purchases, your salary as expected income on payday, 3 fixed costs that log themselves, 1 savings goal, a monthly limit plus 3 category budgets, and Tools, including “Should I buy it?”. If that covers you, you never pay.
 
-Tookie+ adds more category budgets, goals and fixed costs, unlimited receipt scans and the AI features. It costs US$39.99 a year or US$5.99 a month, or once as Tookie+ Lifetime, offered on the plans screen when you first set up Tookie, with its price in your currency. The full list is on pricing, and the free plan is covered step by step in free budget app for iPhone.
+Tookie+ adds more category budgets, goals and fixed costs, unlimited receipt scans and the AI features. It costs US$39.99 a year or US$5.99 a month, with a 3-day free trial for new subscribers, or once as Tookie+ Lifetime, offered on the plans screen when you first set up Tookie, with its price in your currency. The full list is on pricing, and the free plan is covered step by step in free budget app for iPhone.
 
 ### Which one to choose
 
@@ -25577,7 +25577,7 @@ El Bloqueo de compras, «¿Lo compro?», el total por categoría al guardar un g
 
 https://tookieapps.com/es/precios/
 
-Tookie es gratis para empezar, sin límite de tiempo: cargás todos tus gastos e ingresos, armás presupuestos, usás «¿Lo compro?» y seguís tu patrimonio sin pagar. Tookie+ es el plan pago, opcional: cuesta US$ 39,99 por año o US$ 5,99 por mes. Lo cobra Apple y lo cancelás cuando quieras desde los ajustes del iPhone.
+Tookie es gratis para empezar, sin límite de tiempo: cargás todos tus gastos e ingresos, armás presupuestos, usás «¿Lo compro?» y seguís tu patrimonio sin pagar. Tookie+ es el plan pago, opcional: cuesta US$ 39,99 por año o US$ 5,99 por mes, con 3 días de prueba gratis para quienes se suscriben por primera vez. Lo cobra Apple y lo cancelás cuando quieras desde los ajustes del iPhone.
 
 ### Los dos planes, de un vistazo
 
@@ -25669,11 +25669,11 @@ El plan gratis no cuesta nada. Como suscripción, Tookie+ tiene dos precios, par
 
 Precios en dólares estadounidenses. En tu tienda vas a ver el precio en tu moneda, que puede variar según el país.
 
-### Cuándo se paga Tookie+
+### Los 3 días de prueba gratis para quienes se suscriben por primera vez
 
-Apple cobra el plan que elegiste, anual o mensual, cuando confirmás la suscripción. Desde ese momento tenés todo lo que incluye Tookie+.
+Si es tu primera vez con Tookie+, tanto el plan anual como el mensual empiezan con 3 días de prueba gratis para quienes se suscriben por primera vez. En esos días tenés todo lo que incluye Tookie+.
 
-No hay apuro para decidir: el plan gratis no vence, así que podés usar Tookie todo el tiempo que quieras antes de suscribirte.
+Si cancelás al menos 24 horas antes de que termine la prueba, no se cobra nada. Si no, empieza el plan que elegiste y Apple lo cobra. La prueba se ofrece una sola vez: quien ya la usó empieza a pagar desde el primer día.
 
 ### Cobro, cancelación y cómo restaurar una compra
 
@@ -25705,15 +25705,15 @@ Tookie es gratis para empezar y no tiene límite de tiempo. Tookie+, el plan pag
 
 ### ¿El plan gratis es una prueba que se termina?
 
-No. El plan gratis no vence, y no se cobra nada salvo que elijas suscribirte a Tookie+.
+No. El plan gratis no vence. Los 3 días de prueba gratis para quienes se suscriben por primera vez son otra cosa: son de Tookie+ y empiezan solo si elegís suscribirte.
 
 ### ¿Tengo que pagar para cargar todos mis gastos?
 
 No. Los gastos y los ingresos no tienen límite en el plan gratis, con las compras en cuotas y los movimientos con fecha futura incluidos.
 
-### ¿Cuándo me cobran Tookie+?
+### ¿Me cobran cuando termina la prueba?
 
-Cuando confirmás la suscripción. El plan que elegiste, anual o mensual, empieza en el momento y Apple lo cobra en tu cuenta de Apple.
+Sí, salvo que canceles al menos 24 horas antes de que termine. En ese momento empieza el plan que elegiste, anual o mensual, y Apple lo cobra en tu cuenta de Apple.
 
 ### ¿Puedo pedir un reembolso de Tookie+?
 
@@ -25829,11 +25829,11 @@ Sí, Tookie es gratis para empezar. Con el plan gratis cargás todos tus gastos 
 
 #### ¿Qué incluye Tookie+ y cuánto cuesta?
 
-Tookie+ cuesta US$ 39,99 por año o US$ 5,99 por mes. Suma escaneos sin límite, un tope para cada categoría, metas, categorías y gastos fijos sin límite, el Bloqueo de compras sin límite, tus propias categorías de patrimonio, widgets en el iPhone y accesorios de Nara combinados. En tu tienda vas a ver el precio en tu moneda.
+Tookie+ cuesta US$ 39,99 por año o US$ 5,99 por mes. Si es tu primera vez con Tookie+, los dos planes empiezan con 3 días de prueba gratis. Suma escaneos sin límite, un tope para cada categoría, metas, categorías y gastos fijos sin límite, el Bloqueo de compras sin límite, tus propias categorías de patrimonio, widgets en el iPhone y accesorios de Nara combinados. En tu tienda vas a ver el precio en tu moneda.
 
 #### ¿Cómo cancelo Tookie+?
 
-Lo cancelás cuando quieras desde la tienda donde lo compraste. En el iPhone: Ajustes → tu nombre → Suscripciones, o «Gestionar suscripción» dentro de Tookie. La cancelación rige al final del período ya pagado.
+Lo cancelás cuando quieras desde la tienda donde lo compraste. En el iPhone: Ajustes → tu nombre → Suscripciones, o «Gestionar suscripción» dentro de Tookie. La cancelación rige al final del período ya pagado, y si cancelás al menos 24 horas antes de que termine la prueba gratis, no se cobra nada.
 
 #### ¿Tookie se conecta a mi banco?
 
@@ -25887,7 +25887,7 @@ Tookie es una app para iPhone para llevar gastos e ingresos, armar presupuestos,
 
 #### ¿Tookie ya salió?
 
-Sí. Tookie está en el App Store para iPhone desde el 14 de diciembre de 2026. Bajala gratis con el botón del final de esta página.
+Sí. Tookie está en el App Store para iPhone desde el 14 de diciembre de 2026. Bajala gratis con el botón del final de esta página; Tookie+ tiene 3 días de prueba gratis para quienes se suscriben por primera vez.
 
 #### ¿Quién hace Tookie?
 
@@ -26090,7 +26090,7 @@ La lista de apps en pausa y la cuenta de tus «Elijo esperar» se guardan en tu 
 
 ### Gratis con 1 app, sin límite con Tookie+
 
-Con el plan gratis podés poner en pausa 1 app, sin límite de tiempo. Elegí la que más caro te sale. Con Tookie+ ponés en pausa todas las que quieras: cuesta US$ 39,99 por año o US$ 5,99 por mes. Si más adelante dejás Tookie+ con varias apps en pausa, no perdés nada de lo que cargaste; para volver a activar el bloqueo, dejás una sola app en la lista. En la página de precios está todo lo que es gratis y todo lo que suma Tookie+.
+Con el plan gratis podés poner en pausa 1 app, sin límite de tiempo. Elegí la que más caro te sale. Con Tookie+ ponés en pausa todas las que quieras: cuesta US$ 39,99 por año o US$ 5,99 por mes, con 3 días de prueba gratis para quienes se suscriben por primera vez. Si más adelante dejás Tookie+ con varias apps en pausa, no perdés nada de lo que cargaste; para volver a activar el bloqueo, dejás una sola app en la lista. En la página de precios está todo lo que es gratis y todo lo que suma Tookie+.
 
 ### ¿Bloqueo de compras, un límite de Tiempo en pantalla o una app de pausas?
 
@@ -26249,7 +26249,7 @@ Las metas que avanzan con aportes guardan un historial: cada monto que sumaste y
 
 ### 1 meta gratis, sin límite con Tookie+
 
-El plan gratis trae 1 meta de ahorro, con aportes, historial y la conexión con «¿Lo compro?». Para mucha gente, una sola meta clara es el número justo para arrancar. Con Tookie+ creás todas las que quieras, por US$ 39,99 por año o US$ 5,99 por mes. Si dejás de pagar, las metas que creaste siguen a la vista con todo lo que cargaste. El reparto completo está en la página que compara el plan gratis con Tookie+.
+El plan gratis trae 1 meta de ahorro, con aportes, historial y la conexión con «¿Lo compro?». Para mucha gente, una sola meta clara es el número justo para arrancar. Con Tookie+ creás todas las que quieras, por US$ 39,99 por año o US$ 5,99 por mes; hay 3 días de prueba gratis para quienes se suscriben por primera vez. Si dejás de pagar, las metas que creaste siguen a la vista con todo lo que cargaste. El reparto completo está en la página que compara el plan gratis con Tookie+.
 
 ### Ahorrar con otra persona
 
@@ -26335,7 +26335,7 @@ El estudio no probó a Tookie, y un presupuesto no es una promesa de que vas a g
 
 ### Gratis y Tookie+
 
-Con el plan gratis tenés el límite del mes, 3 presupuestos por categoría en dinero, las notificaciones y la comparación con lo habitual. Tookie+ suma las cuatro cosas de la lista de arriba y cuesta US$ 39,99 por año o US$ 5,99 por mes. Si después dejás Tookie+, seguís viendo lo que cargaste. Todo lo demás de cada plan está en la página de precios de Tookie.
+Con el plan gratis tenés el límite del mes, 3 presupuestos por categoría en dinero, las notificaciones y la comparación con lo habitual. Tookie+ suma las cuatro cosas de la lista de arriba y cuesta US$ 39,99 por año o US$ 5,99 por mes. Hay 3 días de prueba gratis para quienes se suscriben por primera vez. Si después dejás Tookie+, seguís viendo lo que cargaste. Todo lo demás de cada plan está en la página de precios de Tookie.
 
 ### ¿Hay una app de presupuesto simple para iPhone que no pida mi banco?
 
@@ -26421,7 +26421,7 @@ Opcional: si pagás con Apple Pay, podés armar vos una automatización en la ap
 
 Cargar es gratis y no tiene tope: gastos, ingresos, cuotas, historial y filtros. El plan gratis también trae 3 categorías propias de gastos y la misma cantidad de ingresos, 3 gastos fijos activos y un presupuesto para el mes y 3 por categoría.
 
-Tookie+ saca esos límites y cuesta US$ 39,99 por año o US$ 5,99 por mes. La lista completa está en la página de precios.
+Tookie+ saca esos límites y cuesta US$ 39,99 por año o US$ 5,99 por mes, con 3 días de prueba gratis para quienes se suscriben por primera vez. La lista completa está en la página de precios.
 
 ### ¿Puedo controlar mis gastos sin conectar una cuenta bancaria?
 
@@ -26503,7 +26503,7 @@ En el plan gratis, las dos primeras fotos de cada mes en las que no se pudo leer
 
 ### 5 escaneos gratis por mes, sin límite con Tookie+
 
-El plan gratis trae 5 escaneos por mes, y cargar a mano no tiene límite en ningún plan, así que nunca te quedás sin poder anotar. Con Tookie+ los escaneos no tienen límite: cuesta US$ 39,99 por año o US$ 5,99 por mes. Mirá todo lo que es gratis y lo que suma Tookie+.
+El plan gratis trae 5 escaneos por mes, y cargar a mano no tiene límite en ningún plan, así que nunca te quedás sin poder anotar. Con Tookie+ los escaneos no tienen límite: cuesta US$ 39,99 por año o US$ 5,99 por mes, con 3 días de prueba gratis para quienes se suscriben por primera vez. Mirá todo lo que es gratis y lo que suma Tookie+.
 
 ### ¿Hay una app para escanear tickets de compra y cargar el gasto?
 
@@ -26579,7 +26579,7 @@ Tus presupuestos personales siguen funcionando como siempre. Si todavía no los 
 
 ### Quién paga: uno de los dos, como mucho
 
-Solo necesita Tookie+ quien envía la invitación. La otra persona se suma con una cuenta gratis y conserva todo lo que trae el plan gratis. Tookie+ cuesta US$ 39,99 por año o US$ 5,99 por mes, y también suma un widget del iPhone para parejas, llamado «En pareja». En la página de precios está qué es gratis y qué es pago.
+Solo necesita Tookie+ quien envía la invitación. La otra persona se suma con una cuenta gratis y conserva todo lo que trae el plan gratis. Tookie+ cuesta US$ 39,99 por año o US$ 5,99 por mes, con 3 días de prueba gratis para quienes se suscriben por primera vez, y también suma un widget del iPhone para parejas, llamado «En pareja». En la página de precios está qué es gratis y qué es pago.
 
 Como todo en Tookie, lo que carga cada uno se guarda en su propia cuenta y no se vende ni se usa para publicidad. El detalle está en qué sabe Tookie de vos.
 
@@ -26658,7 +26658,7 @@ Si necesitás saldos que se actualicen solos y seguimiento de inversiones con pr
 
 Gratis: todos los ítems que quieras en las categorías que vienen armadas, tus deudas con su porcentaje pagado, el neto y las cuentas de Estados Unidos. Tookie+ suma dos cosas acá: categorías de patrimonio propias y el gráfico que muestra cómo se reparte tu patrimonio entre categorías.
 
-Tookie+ cuesta US$ 39,99 por año o US$ 5,99 por mes. Si dejás de pagar, seguís viendo todo lo que cargaste. Mirá la lista completa de lo que es gratis y lo que es pago. Y cuando el objetivo es que el número crezca, las metas de ahorro son el paso que sigue: están en la misma pestaña Patrimonio.
+Tookie+ cuesta US$ 39,99 por año o US$ 5,99 por mes, con 3 días de prueba gratis para quienes se suscriben por primera vez. Si dejás de pagar, seguís viendo todo lo que cargaste. Mirá la lista completa de lo que es gratis y lo que es pago. Y cuando el objetivo es que el número crezca, las metas de ahorro son el paso que sigue: están en la misma pestaña Patrimonio.
 
 ### ¿Puedo calcular mi patrimonio neto sin conectar mis cuentas?
 
@@ -27340,7 +27340,7 @@ Mirá cómo funciona el Bloqueo de compras de Tookie, la comparación de apps pa
 
 ### Cómo ayuda Tookie (sin exagerar)
 
-Tookie es una app de gastos para iPhone pensada para que gastes menos, no solo para anotar. Con el plan gratis cargás todos tus gastos, ves cuánto llevás en cada categoría y usás «¿Lo compro?» para ver cuántas horas de trabajo te cuesta algo y cuánto de tu meta cubriría. El Bloqueo de compras, que pone en pausa las tiendas que elegís, funciona con 1 app en el plan gratis, y Tookie+ le quita el límite (US$ 5,99 por mes o US$ 39,99 por año).
+Tookie es una app de gastos para iPhone pensada para que gastes menos, no solo para anotar. Con el plan gratis cargás todos tus gastos, ves cuánto llevás en cada categoría y usás «¿Lo compro?» para ver cuántas horas de trabajo te cuesta algo y cuánto de tu meta cubriría. El Bloqueo de compras, que pone en pausa las tiendas que elegís, funciona con 1 app en el plan gratis, y Tookie+ le quita el límite (US$ 5,99 por mes o US$ 39,99 por año, con 3 días de prueba gratis para quienes se suscriben por primera vez para quien se suscribe por primera vez).
 Para quién no es: si querés que los movimientos del banco entren solos, Tookie no es para vos. No se conecta a tu banco: los gastos los cargás a mano o con una foto del ticket.
 
 ### ¿Qué es la regla de las 24 horas para las compras por impulso?
@@ -27375,7 +27375,7 @@ App | Plan gratis | Plan pago | Sirve para |
 Goodbudget | 20 sobres, 1 cuenta, 2 dispositivos | US$ 10 por mes o US$ 80 por año (fuente) | Presupuesto por sobres, parejas | 
 EveryDollar | Presupuesto manual, sin límite de tiempo | US$ 17,99 por mes o US$ 79,99 por año; suma conexión con el banco (fuente) | El método de Ramsey. La app del celular es solo para EE.UU. | 
 YNAB | 34 días de prueba | US$ 14,99 por mes o US$ 109 por año (fuente); conectar el banco es opcional | Un método estricto: "cada dólar tiene un trabajo" | 
-Tookie | Gastos e ingresos sin límite, 5 escaneos de tickets por mes, presupuestos, 1 meta de ahorro | Tookie+: US$ 5,99 por mes o US$ 39,99 por año | Gastar menos y frenar las compras por impulso, en iPhone, en 16 idiomas y 38 monedas |
+Tookie | Gastos e ingresos sin límite, 5 escaneos de tickets por mes, presupuestos, 1 meta de ahorro | Tookie+: US$ 5,99 por mes o US$ 39,99 por año, 3 días de prueba gratis para quienes se suscriben por primera vez | Gastar menos y frenar las compras por impulso, en iPhone, en 16 idiomas y 38 monedas |
 
 ### Cómo hacer que cargar a mano te dure
 
@@ -27522,7 +27522,7 @@ Copilot Money | Entre US$ 95 y US$ 119 por año según la oferta (fuente) | 1 
 Rocket Money | Gratis; Premium es un precio mensual que elegís dentro de un rango (fuente) | Sí | Obligatorio | Encontrar y cancelar suscripciones | 
 EveryDollar | Gratis; Premium US$ 17,99 por mes o US$ 79,99 por año (fuente) | Sí, manual | Solo Premium | El presupuesto base cero de Ramsey (app del celular solo en EE.UU.) | 
 Goodbudget | Gratis; Premium US$ 10 por mes o US$ 80 por año (fuente) | Sí, 20 sobres | Solo Premium | Presupuesto por sobres, parejas | 
-Tookie | Gratis; Tookie+ US$ 5,99 por mes o US$ 39,99 por año | Sí: gastos sin límite, 5 escaneos por mes, presupuestos, 1 meta | Nunca | Gastar menos y frenar las compras por impulso, en iPhone, en 16 idiomas |
+Tookie | Gratis; Tookie+ US$ 5,99 por mes o US$ 39,99 por año, 3 días de prueba gratis para quienes se suscriben por primera vez | Sí: gastos sin límite, 5 escaneos por mes, presupuestos, 1 meta | Nunca | Gastar menos y frenar las compras por impulso, en iPhone, en 16 idiomas |
 
 ### Cómo elegir
 
@@ -28955,7 +28955,7 @@ Si querés que cada pago con tarjeta aparezca solo, lo honesto es recomendarte u
 
 El plan gratis cubre el día a día, y cargar no tiene tope: gastos e ingresos sin límite, cuotas, movimientos con fecha futura, tu sueldo previsto, medios de pago, 3 gastos fijos activos, un presupuesto para el mes y 3 por categoría, 1 meta de ahorro, tu patrimonio y 5 escaneos de tickets por mes.
 
-Tookie+ saca esos límites y suma herramientas que miran hacia adelante, como una estimación de cómo cerrás el mes a este ritmo y la lista de lo que pagás todos los meses, lista para pasar a gasto fijo. Cuesta US$ 39,99 por año o US$ 5,99 por mes. Todo está en la página de precios.
+Tookie+ saca esos límites y suma herramientas que miran hacia adelante, como una estimación de cómo cerrás el mes a este ritmo y la lista de lo que pagás todos los meses, lista para pasar a gasto fijo. Cuesta US$ 39,99 por año o US$ 5,99 por mes, con 3 días de prueba gratis para quienes se suscriben por primera vez. Todo está en la página de precios.
 
 ### ¿Tookie es una app para administrar el dinero o solo para dejar de comprar por impulso?
 
@@ -28979,7 +28979,7 @@ No. Cada movimiento lo cargás vos, a mano en segundos o con una foto del ticket
 
 ### ¿Cuánto de la app es gratis?
 
-Tookie es gratis para empezar y cargar no tiene tope. Tookie+ saca los límites de gastos fijos, presupuestos por categoría, metas y escaneos, y cuesta US$ 39,99 por año o US$ 5,99 por mes.
+Tookie es gratis para empezar y cargar no tiene tope. Tookie+ saca los límites de gastos fijos, presupuestos por categoría, metas y escaneos, y cuesta US$ 39,99 por año o US$ 5,99 por mes, con 3 días de prueba gratis para quienes se suscriben por primera vez.
 
 ## Controlá tus compras en cuotas sin hacer cuentas
 
@@ -29091,7 +29091,7 @@ Para sumar tus suscripciones a mano primero, la calculadora de suscripciones lo 
 
 ### Gratis, y lo que suma Tookie+
 
-Los gastos fijos, los movimientos con fecha futura y tu sueldo previsto funcionan en el plan gratis. Podés tener 3 gastos fijos activos a la vez, y editar o cortar uno que ya tenés siempre es gratis. Tookie+ saca el límite y suma la lista de lo que se repite. Cuesta US$ 39,99 por año o US$ 5,99 por mes. Mirá la página de precios o el repaso de Tookie como app para administrar tu dinero.
+Los gastos fijos, los movimientos con fecha futura y tu sueldo previsto funcionan en el plan gratis. Podés tener 3 gastos fijos activos a la vez, y editar o cortar uno que ya tenés siempre es gratis. Tookie+ saca el límite y suma la lista de lo que se repite. Cuesta US$ 39,99 por año o US$ 5,99 por mes, con 3 días de prueba gratis para quienes se suscriben por primera vez. Mirá la página de precios o el repaso de Tookie como app para administrar tu dinero.
 
 ### ¿Tookie carga solo el alquiler y las suscripciones cada mes?
 
@@ -29184,7 +29184,7 @@ No. Los montos quedan como los cargaste. Para comparar meses ayuda mirar qué pa
 
 ### ¿Tookie es gratis en Argentina?
 
-Tookie es gratis para empezar, con gastos, ingresos y cuotas sin límite. Tookie+ cuesta US$ 39,99 por año o US$ 5,99 por mes.
+Tookie es gratis para empezar, con gastos, ingresos y cuotas sin límite. Tookie+ cuesta US$ 39,99 por año o US$ 5,99 por mes, con 3 días de prueba gratis para quienes se suscriben por primera vez.
 
 ## Mejores apps de finanzas personales para iPhone: cuál te conviene (2026)
 
@@ -31516,7 +31516,7 @@ No hay publicidad en ningún plan, y lo que cargás no se vende. Qué sabe Tooki
 
 ### Qué suma Tookie+
 
-Tookie+ cuesta US$ 39,99 por año o US$ 5,99 por mes. La página de precios muestra los dos planes lado a lado.
+Tookie+ cuesta US$ 39,99 por año o US$ 5,99 por mes, con 3 días de prueba gratis para quienes se suscriben por primera vez. La página de precios muestra los dos planes lado a lado.
 
 - Escaneos de tickets sin límite.
 - Un presupuesto para cada categoría, también en cantidad de compras.
@@ -31662,7 +31662,7 @@ Ponerse de acuerdo en las respuestas importa más que la app. La app solo hace v
 
 ### Cómo empezar con Tookie en pareja
 
-Tookie+ cuesta US$ 39,99 por año o US$ 5,99 por mes, e incluye un widget para parejas en el iPhone, llamado En pareja. Lo necesita solo quien invita.
+Tookie+ cuesta US$ 39,99 por año o US$ 5,99 por mes, con 3 días de prueba gratis para quienes se suscriben por primera vez, e incluye un widget para parejas en el iPhone, llamado En pareja. Lo necesita solo quien invita.
 
 1. Abrí Tookie en pareja desde tu Perfil: Quien envía la invitación necesita Tookie+.
 2. Pasale el código: Vale por 7 días.
@@ -31841,7 +31841,7 @@ Tookie es una app de gastos y presupuesto para iPhone. No se conecta a tu banco 
 - Bloqueo de compras. Elegís las apps de compras que preferís no abrir por impulso. Si intentás abrir una, aparece una pantalla de Tookie con un solo botón, «Elijo esperar». Cubre 1 app en el plan gratis y todas las que quieras con Tookie+. Detalles en la página del Bloqueo de compras.
 - La revisión semanal. Hasta 5 compras por semana y una pregunta para cada una: ¿la volverías a hacer? Gratis en todos los planes.
 
-El Bloqueo de compras usa Tiempo en pantalla de Apple, y Tookie nunca ve qué apps tenés. Depende de los permisos de tu iPhone y puede no estar disponible en todos los equipos. Tookie+ cuesta US$ 39,99 por año o US$ 5,99 por mes.
+El Bloqueo de compras usa Tiempo en pantalla de Apple, y Tookie nunca ve qué apps tenés. Depende de los permisos de tu iPhone y puede no estar disponible en todos los equipos. Tookie+ cuesta US$ 39,99 por año o US$ 5,99 por mes, con 3 días de prueba gratis para quienes se suscriben por primera vez.
 
 ### ¿Qué es la compra por impulso?
 
@@ -31936,7 +31936,7 @@ Ponerte un límite puede bajar el gasto, aunque te pases. (Marcel F. Lukas, Ray 
 - Gastos fijos. El alquiler o una suscripción se cargan solos cada mes, así un gasto fijo nuevo nunca queda escondido. El plan gratis incluye 3 gastos fijos activos; Tookie+ saca el límite.
 - Presupuestos. El plan gratis incluye el tope del mes y 3 categorías; con Tookie+, un tope para cada categoría y un widget de presupuesto para la pantalla de inicio. Más en la página de presupuestos.
 
-El estudio midió presupuestos en general, no Tookie. Tookie te muestra los números; qué hacer con un aumento lo decidís vos. Tookie+ cuesta US$ 39,99 por año o US$ 5,99 por mes.
+El estudio midió presupuestos en general, no Tookie. Tookie te muestra los números; qué hacer con un aumento lo decidís vos. Tookie+ cuesta US$ 39,99 por año o US$ 5,99 por mes, con 3 días de prueba gratis para quienes se suscriben por primera vez.
 
 ### ¿Qué es la inflación del estilo de vida?
 
@@ -32108,7 +32108,7 @@ Ese estudio era sobre gastos con tarjeta de crédito, no sobre widgets. Ver tus 
 
 Los widgets son parte de Tookie+. Sin Tookie+, el widget solo dice que es parte de Tookie+ y abre Tookie cuando lo tocás; adentro del widget no hay nada para comprar.
 
-Lo que muestran los widgets sale de lo que cargás con cualquier plan. Los presupuestos en sí son gratis: el plan gratis incluye gastos e ingresos sin límite, el tope del mes y 3 categorías, y 1 meta de ahorro (más en la página de presupuestos). Tookie+ suma un tope para cada categoría, metas sin límite y los widgets. Cuesta US$ 39,99 por año o US$ 5,99 por mes. La página de precios tiene la lista completa.
+Lo que muestran los widgets sale de lo que cargás con cualquier plan. Los presupuestos en sí son gratis: el plan gratis incluye gastos e ingresos sin límite, el tope del mes y 3 categorías, y 1 meta de ahorro (más en la página de presupuestos). Tookie+ suma un tope para cada categoría, metas sin límite y los widgets. Cuesta US$ 39,99 por año o US$ 5,99 por mes, con 3 días de prueba gratis para quienes se suscriben por primera vez. La página de precios tiene la lista completa.
 
 ### ¿Hay un widget de presupuesto para iPhone?
 
@@ -32766,7 +32766,7 @@ En 2011, Andrea Isoni, Graham Loomes y Robert Sugden usaron los mismos procedimi
 
 Tookie es una app de gastos y presupuesto para iPhone. Su revisión semanal te muestra hasta 5 de tus compras y te pregunta si volverías a hacer cada una: la pregunta del comprador, hecha después. Las suscripciones que guardás como gastos fijos se cargan solas cada mes, así las que empezaron como prueba no se pierden de vista.
 
-Lo mismo vale para Tookie: si te suscribís a Tookie+, la pregunta honesta antes de cada renovación es la de arriba.
+Lo mismo vale para Tookie: Tookie+ tiene 3 días de prueba gratis para quienes se suscriben por primera vez, y la pregunta honesta al terminar es la de arriba.
 
 La revisión semanal es gratis en todos los planes. Gastos fijos: 3 en el plan gratis, sin límite con Tookie+.
 
@@ -40579,7 +40579,7 @@ Todo lo que guarda Tookie, en palabras simples, está en qué sabe Tookie de vos
 
 ### Cargar a mano y 5 escaneos son gratis; escribir una frase es de Tookie+
 
-Cargar a mano es gratis y sin límite en todos los planes, y el escáner de tickets trae 5 escaneos por mes sin costo. «Escribilo y lo cargo yo» es parte de Tookie+, junto con «Preguntale a Nara», que responde preguntas sobre tus propios números; mirá el asistente financiero con IA. Tookie+ cuesta US$ 39,99 por año o US$ 5,99 por mes. Para ver cómo usan la IA otras apps, leé apps de finanzas con IA.
+Cargar a mano es gratis y sin límite en todos los planes, y el escáner de tickets trae 5 escaneos por mes sin costo. «Escribilo y lo cargo yo» es parte de Tookie+, junto con «Preguntale a Nara», que responde preguntas sobre tus propios números; mirá el asistente financiero con IA. Tookie+ cuesta US$ 39,99 por año o US$ 5,99 por mes, con 3 días de prueba gratis para quienes se suscriben por primera vez. Para ver cómo usan la IA otras apps, leé apps de finanzas con IA.
 
 ### ¿Qué es una app de gastos con inteligencia artificial?
 
@@ -40657,7 +40657,7 @@ Escribí «anotá un almuerzo de hoy por 9.000» y Nara responde con el gasto pr
 
 ### «Preguntale a Nara» viene con Tookie+
 
-«Preguntale a Nara» es parte de Tookie+, junto con «Escribilo y lo cargo yo» y el pronóstico de fin de mes. Tookie+ cuesta US$ 39,99 por año o US$ 5,99 por mes. Sin Tookie+, el plan gratis igual te muestra en el Resumen tu balance, tus categorías y tus presupuestos, que responden casi todas estas preguntas con un par de toques.
+«Preguntale a Nara» es parte de Tookie+, junto con «Escribilo y lo cargo yo» y el pronóstico de fin de mes. Tookie+ cuesta US$ 39,99 por año o US$ 5,99 por mes, con 3 días de prueba gratis para quienes se suscriben por primera vez. Sin Tookie+, el plan gratis igual te muestra en el Resumen tu balance, tus categorías y tus presupuestos, que responden casi todas estas preguntas con un par de toques.
 
 Para comparar a Nara con otros asistentes, mirá alternativas a Cleo y apps de finanzas con IA.
 
@@ -40671,7 +40671,7 @@ No. Nara no recomienda acciones, cripto, fondos ni otros productos. Te explica t
 
 ### ¿«Preguntale a Nara» es gratis?
 
-Es parte de Tookie+. El plan gratis trae el Resumen, los presupuestos y las categorías, que responden muchas de las mismas preguntas a mano.
+Es parte de Tookie+, que tiene 3 días de prueba gratis para quienes se suscriben por primera vez. El plan gratis trae el Resumen, los presupuestos y las categorías, que responden muchas de las mismas preguntas a mano.
 
 ### ¿Nara ve todos mis movimientos?
 
@@ -40747,7 +40747,7 @@ Acumulado después de una compra | $ 95.000 en Transporte este mes | Decidí ant
 
 ### Casi todo el análisis es gratis; la lista completa de lo que se repite es de Tookie+
 
-La tarjeta del resumen de Gastos, el acumulado después de cada compra, el seguimiento por categoría del Resumen y la comparación con lo habitual son gratis. En «Gastos que se repiten», el plan gratis te muestra cuántos son y cuánto suman; Tookie+ te muestra la lista completa con los botones. Tookie+ cuesta US$ 39,99 por año o US$ 5,99 por mes. Para el mes completo, mirá el resumen mensual de gastos.
+La tarjeta del resumen de Gastos, el acumulado después de cada compra, el seguimiento por categoría del Resumen y la comparación con lo habitual son gratis. En «Gastos que se repiten», el plan gratis te muestra cuántos son y cuánto suman; Tookie+ te muestra la lista completa con los botones. Tookie+ cuesta US$ 39,99 por año o US$ 5,99 por mes, con 3 días de prueba gratis para quienes se suscriben por primera vez. Para el mes completo, mirá el resumen mensual de gastos.
 
 ### ¿Qué es un análisis de gastos?
 
@@ -40976,7 +40976,7 @@ O sea: una racha a algunos los ayuda y a otros los cansa. En Tookie el juego es 
 
 ### La racha y los logros son gratis; combinar accesorios es de Tookie+
 
-Gratis: la racha, los 47 logros con su festejo, los accesorios que ganás (de a uno), el buzo azul y tu primer reto. Tookie+ suma combinar accesorios, los 16 que no necesitan logro y todos los retos. Cuesta US$ 39,99 por año o US$ 5,99 por mes. Para convertir el hábito en ahorro, empezá por cómo crear el hábito de ahorrar y una meta de ahorro.
+Gratis: la racha, los 47 logros con su festejo, los accesorios que ganás (de a uno), el buzo azul y tu primer reto. Tookie+ suma combinar accesorios, los 16 que no necesitan logro y todos los retos. Cuesta US$ 39,99 por año o US$ 5,99 por mes, con 3 días de prueba gratis para quienes se suscriben por primera vez. Para convertir el hábito en ahorro, empezá por cómo crear el hábito de ahorrar y una meta de ahorro.
 
 ### ¿Qué es una app de ahorro gamificada?
 
@@ -41059,7 +41059,7 @@ Si da positivo, decidí a dónde va lo que sobra antes de que se diluya; mirá q
 
 ### El pronóstico viene con Tookie+
 
-La tarjeta es parte de Tookie+, que cuesta US$ 39,99 por año o US$ 5,99 por mes. Con el plan gratis, el Resumen igual te muestra el balance del mes, tus presupuestos y lo que queda por cobrar o pagar, que son las piezas de la misma cuenta. Para los ingresos y el sueldo automático, mirá cómo registrar ingresos.
+La tarjeta es parte de Tookie+, que cuesta US$ 39,99 por año o US$ 5,99 por mes, con 3 días de prueba gratis para quienes se suscriben por primera vez. Con el plan gratis, el Resumen igual te muestra el balance del mes, tus presupuestos y lo que queda por cobrar o pagar, que son las piezas de la misma cuenta. Para los ingresos y el sueldo automático, mirá cómo registrar ingresos.
 
 ### ¿Cómo sé si llego a fin de mes?
 
@@ -41141,7 +41141,7 @@ Delivery del jueves | $ 16.800 | 1,4 horas | Dinero ahorrado
 
 ### Dinero ahorrado es gratis en todos los planes
 
-Dinero ahorrado, «¿Lo compro?» y «Lo pienso mañana» son gratis, y los logros premian el dinero que ahorrás con las herramientas. Con el plan gratis podés tener 1 meta de ahorro por vez; Tookie+ saca el límite y cuesta US$ 39,99 por año o US$ 5,99 por mes.
+Dinero ahorrado, «¿Lo compro?» y «Lo pienso mañana» son gratis, y los logros premian el dinero que ahorrás con las herramientas. Con el plan gratis podés tener 1 meta de ahorro por vez; Tookie+ saca el límite y cuesta US$ 39,99 por año o US$ 5,99 por mes, con 3 días de prueba gratis para quienes se suscriben por primera vez.
 
 ### ¿Cómo registro el dinero que ahorré por no comprar algo?
 
@@ -47790,7 +47790,7 @@ MX$ 15,891 de gasto corriente monetario, según la ENIGH 2024 del INEGI. Aliment
 
 ### ¿Tookie es gratis en México?
 
-Tookie es gratis para empezar, con gastos, ingresos y cuotas sin límite. Tookie+ cuesta US$ 39,99 por año o US$ 5,99 por mes.
+Tookie es gratis para empezar, con gastos, ingresos y cuotas sin límite. Tookie+ cuesta US$ 39,99 por año o US$ 5,99 por mes, con 3 días de prueba gratis para quienes se suscriben por primera vez.
 
 ## Cómo controlar tus gastos en España: euros, Bizum y recibos domiciliados
 
@@ -47866,7 +47866,7 @@ No. Tookie no se conecta con bancos, tarjetas ni Bizum, y nunca te pide tus cont
 
 ### ¿Tookie es gratis en España?
 
-Tookie es gratis para empezar, con gastos e ingresos sin límite y 3 gastos fijos activos. Tookie+ cuesta US$ 39,99 por año o US$ 5,99 por mes.
+Tookie es gratis para empezar, con gastos e ingresos sin límite y 3 gastos fijos activos. Tookie+ cuesta US$ 39,99 por año o US$ 5,99 por mes, con 3 días de prueba gratis para quienes se suscriben por primera vez.
 
 ## App de gastos en el Reino Unido: libras, banca abierta o nada de banco
 
@@ -47942,7 +47942,7 @@ Sí, si elegís inglés del Reino Unido en Perfil → Idioma. Los textos usan la
 
 ### ¿Tookie es gratis en el Reino Unido?
 
-Tookie es gratis para empezar, con gastos e ingresos sin límite y 5 escaneos de tickets por mes. Tookie+ cuesta US$ 39,99 por año o US$ 5,99 por mes.
+Tookie es gratis para empezar, con gastos e ingresos sin límite y 5 escaneos de tickets por mes. Tookie+ cuesta US$ 39,99 por año o US$ 5,99 por mes, con 3 días de prueba gratis para quienes se suscriben por primera vez.
 
 ## Calculadora de gasto diario
 
@@ -49126,7 +49126,7 @@ La sincronización es donde las apps de pago único suelen volver a cobrar. Mone
 
 El plan gratis de Tookie no vence, no tiene anuncios y nunca se conecta a tu banco. Incluye gastos e ingresos sin límite, compras en cuotas, tu sueldo como ingreso previsto el día de cobro, 3 gastos fijos que se cargan solos, 1 meta de ahorro, un tope para el mes más 3 presupuestos por categoría, y Herramientas, con «¿Lo compro?». Si con eso te alcanza, no pagás nunca.
 
-Tookie+ suma más presupuestos por categoría, metas y gastos fijos, escaneos de tickets sin límite y las funciones con IA. Cuesta US$ 39,99 por año o US$ 5,99 por mes, o una sola vez como Tookie+ de por vida, que se ofrece en la pantalla de planes cuando empezás a usar Tookie, con el precio en tu moneda. La lista completa está en precios, y el plan gratis, paso a paso, en app de presupuesto gratis para iPhone.
+Tookie+ suma más presupuestos por categoría, metas y gastos fijos, escaneos de tickets sin límite y las funciones con IA. Cuesta US$ 39,99 por año o US$ 5,99 por mes, con 3 días de prueba gratis para quienes se suscriben por primera vez, o una sola vez como Tookie+ de por vida, que se ofrece en la pantalla de planes cuando empezás a usar Tookie, con el precio en tu moneda. La lista completa está en precios, y el plan gratis, paso a paso, en app de presupuesto gratis para iPhone.
 
 ### Cuál elegir
 
