@@ -131,6 +131,8 @@ transition: border-color var(--mov-rapido) ease, box-shadow var(--mov-rapido) ea
 .legal-cuerpo .pagina-cta__texto { margin-top: var(--e-xs); color: var(--tinta-suave); }
 .pagina-cta .aviso-lanzamiento { max-width: none; margin-top: var(--e-l); }
 .pagina-cta .captacion__confianza { font-size: 13px; }
+.pagina-cta__iphone { margin-top: var(--e-xl); padding-top: var(--e-l); border-top: 1px solid var(--borde-control); }
+.legal-cuerpo .pagina-cta__iphone p { margin-bottom: var(--e-m); font-weight: 600; color: var(--tinta); }
 .pagina-cta__insignias { display: flex; flex-wrap: wrap; align-items: center; gap: var(--e-m); }
 .herramienta {
 margin-top: var(--e-xxl);

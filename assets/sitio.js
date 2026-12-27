@@ -8,7 +8,7 @@
 //      que cuentan, el link del menú de la sección que se está leyendo y el selector de funciones.
 //   6. Carrusel de la ciencia.
 //   7. Aviso de visitas (27/11/2026): una señal por visita a la función `visita-web` de Supabase.
-//   8. Lista de espera (27/11/2026; 07/12/2026): los campos de correo (sin JavaScript no se muestran) y la
+//   8. Lista de espera (27/11/2026; 07/12/2026; la de Android, 26/12/2026): los campos de correo (sin JavaScript no se muestran) y la
 //      tarjeta de «ya te anotaste», compartida por todos los bloques de la página.
 //   9. «Avisame» (`data-ir-aviso`): lleva al campo del correo más cercano y deja el cursor ahí.
 //  10. Barra fija del teléfono (solo la portada).
@@ -552,8 +552,11 @@
   // `tookie-lista-espera`, sin cookies), TODOS los bloques de la página muestran la tarjeta de Nara
   // (<template id="plantilla-anotado">) en lugar del campo, la píldora del encabezado dice «Ya estás en la
   // lista» y la barra fija no aparece. «Usar otro correo» vuelve todo atrás.
-  var CLAVE_LISTA = 'tookie-lista-espera';
+  // Desde el 26/12/2026 los campos son los de la lista de Android (`data-lista="android"`: la franja de arriba de
+  // la portada y la página /android/), con su propia marca: haber estado en la del iPhone no cuenta.
   var formularios = lista('[data-lista-espera]');
+  var esAndroid = !!formularios.length && formularios[0].getAttribute('data-lista') === 'android';
+  var CLAVE_LISTA = esAndroid ? 'tookie-lista-android' : 'tookie-lista-espera';
   var plantillaAnotado = document.getElementById('plantilla-anotado');
   var conPlantilla = !!(plantillaAnotado && plantillaAnotado.content && plantillaAnotado.content.firstElementChild);
   var pildoras = lista('[data-texto-anotado]');
@@ -660,7 +663,8 @@
           var ref = new URL(document.referrer).hostname;
           if (ref !== host) o = ref;
         }
-        return o;
+        // Si llegó a la web por otra página, el sitio de donde vino lo guardó el aviso de visitas (§7).
+        return o || sessionStorage.getItem('tookie-origen') || '';
       } catch (error) {
         return '';
       }
@@ -710,10 +714,11 @@
         var datos = {
           email: email,
           sitio: trampa ? trampa.value : '',
-          idioma: (raiz.lang || '').indexOf('es') === 0 ? 'es' : 'en',
+          idioma: (raiz.lang || 'en').slice(0, 2).toLowerCase(),
           pagina: location.pathname,
           origen: origen(),
         };
+        if (esAndroid) datos.lista = 'android';
         fetch(destino, { method: 'POST', headers: { 'Content-Type': 'text/plain' }, body: JSON.stringify(datos) })
           .then(function (r) {
             return r.json().catch(function () {

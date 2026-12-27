@@ -143,7 +143,7 @@ In the app, go to Profile → Delete account. It’s permanent: your account and
 
 ### Which phones does Tookie work on?
 
-Tookie is an iPhone app. It is distributed only through the App Store.
+Tookie is an iPhone app. It is distributed only through the App Store. Tookie for Android (https://tookieapps.com/android/) is planned for 2027, with no confirmed date: you can join the waitlist.
 
 ### Which languages and currencies does it support?
 
@@ -402,7 +402,7 @@ Desde la app, en Perfil → Eliminar cuenta. Es permanente: se borran tu cuenta 
 
 ### ¿En qué teléfonos funciona Tookie?
 
-Tookie es una app para iPhone. Se distribuye solo por el App Store.
+Tookie es una app para iPhone. Se distribuye solo por el App Store. Tookie para Android (https://tookieapps.com/es/android/) está previsto para 2027, sin fecha confirmada: te podés anotar en la lista de espera.
 
 ### ¿En qué idiomas y monedas funciona?
 
@@ -685,7 +685,7 @@ support@tookieapps.com
 
 URL: https://tookieapps.com/privacidad.html#en
 
-Last updated: December 16, 2026
+Last updated: December 26, 2026
 
 This policy explains what data the Tookie app (“the app”) handles, what it is used for and who it is shared with. The app is developed and operated by Santino Castrataro (“we”, “us”). It also explains what happens when you visit this website (section 14). If you have any questions, write to us at support@tookieapps.com.
 
@@ -865,6 +865,8 @@ To know how many people visit the site, each visit sends a notice to our server 
 
 Before Tookie came out on the App Store, the home page had a field where you could leave your email so we could let you know when it launched. If you used it, we stored your email, the page’s language and the website you came from (only its address) on our server (Supabase). We use it only to send you that notice: we do not share it with anyone, we do not send you advertising, and once we have let you know, we delete it. If you want us to delete it sooner, write to us at support@tookieapps.com. Your browser keeps a marker to remember that you already signed up.
 
+Tookie is not available on Android yet. The home page and the “Tookie for Android” page have a field where you can leave your email so we can let you know when it comes out. If you use it, we store your email, the page’s language, the page where you signed up and the website you came from (only its address) on our server (Supabase), on a separate list. We use it only to send you that notice: we do not share it with anyone, we do not send you advertising, and once we have let you know, we delete it. If you want us to delete it sooner, write to us at support@tookieapps.com. Your browser keeps a marker to remember that you already signed up.
+
 Like any web server, the service that hosts the site (currently GitHub Pages, by GitHub) may log technical data about each visit, such as the IP address, the browser and the page requested, to deliver it and keep it secure. GitHub handles those logs under its own policies.
 
 Links to the app stores, our social networks and the studies we cite take you to other websites, which have their own privacy policies.
@@ -884,7 +886,7 @@ support@tookieapps.com
 
 Dirección: https://tookieapps.com/privacidad.html#es
 
-Última actualización: 16 de diciembre de 2026
+Última actualización: 26 de diciembre de 2026
 
 Esta política explica qué datos maneja la aplicación Tookie (“la app”), para qué los usa y con quién se comparten. La app la desarrolla y opera Santino Castrataro (“nosotros”). También explica qué pasa cuando visitás este sitio web (sección 14). Si tenés dudas, escribinos a support@tookieapps.com.
 
@@ -1063,6 +1065,8 @@ Este sitio no usa cookies ni herramientas de analítica o de publicidad de otras
 Para saber cuánta gente visita el sitio, cada visita manda un aviso a nuestro servidor (Supabase) con la página que abriste, su idioma, la zona horaria de tu navegador (por ejemplo, “America/Buenos_Aires”), si entraste desde un celular o una computadora y el sitio desde el que llegaste (solo su dirección, por ejemplo “linkedin.com”). No guardamos tu dirección IP ni nada que te identifique, y no se cruza con tu cuenta de la app. Para no contar dos veces la misma visita, tu navegador guarda una marca que se borra sola al cerrar la pestaña. Si tocás el botón de la App Store, se manda un aviso igual, que además dice en qué parte de la página estaba el botón; no sabemos si después bajás la app. También se manda un aviso igual, con esos mismos datos, cuando pasás a otra página del sitio, usás una calculadora (solo cuál: lo que escribís no sale de tu navegador), abrís una pregunta frecuente, llegás al final de una página, cambiás de idioma o abrís un link a otro sitio (solo su dirección, por ejemplo “pnas.org”), para saber qué partes del sitio le sirven a la gente.
 
 Antes de que Tookie saliera en el App Store, la página de inicio tenía un campo para dejar tu correo y que te avisáramos cuando saliera. Si lo usaste, guardamos en nuestro servidor (Supabase) tu correo, el idioma de la página y el sitio desde el que llegaste (solo su dirección). Lo usamos solo para mandarte ese aviso: no lo compartimos con nadie, no te mandamos publicidad y, una vez que te avisamos, lo borramos. Si querés que lo borremos antes, escribinos a support@tookieapps.com. Tu navegador guarda una marca para recordar que ya te anotaste.
+
+Tookie todavía no está disponible para Android. La página de inicio y la página “Tookie para Android” tienen un campo para dejar tu correo y que te avisemos cuando salga. Si lo usás, guardamos en nuestro servidor (Supabase) tu correo, el idioma de la página, en qué página te anotaste y el sitio desde el que llegaste (solo su dirección), en una lista aparte. Lo usamos solo para mandarte ese aviso: no lo compartimos con nadie, no te mandamos publicidad y, una vez que te avisamos, lo borramos. Si querés que lo borremos antes, escribinos a support@tookieapps.com. Tu navegador guarda una marca para recordar que ya te anotaste.
 
 Como cualquier servidor web, el servicio que aloja el sitio (hoy, GitHub Pages, de GitHub) puede registrar datos técnicos de cada visita, como la dirección IP, el navegador y la página pedida, para entregarla y protegerla. Esos registros los maneja GitHub según sus propias políticas.
 
@@ -1379,7 +1383,7 @@ Many of these tools are inspired by published research on how people decide with
 A fair description includes the limits. If one of these matters to you, Tookie is not the right app, and it is better to know it now.
 
 - No bank connection. Tookie does not connect to your bank, your cards or digital wallets, and does not import transactions on its own. You add each one.
-- iPhone only. There is no version for other phones, tablets or computers.
+- iPhone only. There is no version for other phones, tablets or computers today. Tookie for Android is planned for 2027, with no confirmed date.
 - It does not move money. It does not hold money, pay bills, cancel subscriptions for you, lend, or give credit scores.
 - No investing or tax guidance. It does not track investments with live prices, and its projections are estimates. Tookie does not give financial advice.
 - It does not stop a purchase. Shopping block pauses apps on your iPhone, not websites and not payments.
@@ -1476,7 +1480,7 @@ In the app, go to Profile → Delete account. It’s permanent: your account and
 
 #### Which phones does Tookie work on?
 
-Tookie is an iPhone app. It is distributed only through the App Store.
+Tookie is an iPhone app. It is distributed only through the App Store. Tookie for Android is planned for 2027, with no confirmed date: you can join the waitlist.
 
 #### Which languages and currencies does it support?
 
@@ -1613,6 +1617,84 @@ Yes. Each expense or income keeps its own currency, out of 38, and totals are co
 #### How do I get help?
 
 Write to support@tookieapps.com, or use the contact form inside the app, in Profile.
+
+## Tookie for Android is coming in 2027
+
+https://tookieapps.com/android/
+
+Tookie is not available on Android yet. The Android app is planned for 2027 and there is no confirmed date. Today Tookie, the expense tracker that shows a price in hours of your work, is only on iPhone. If you leave your email on this page, we’ll write to you once, the day it comes out on Google Play.
+
+### Is Tookie available on Android today?
+
+Not yet. There is no Tookie app on Google Play, no APK to install and no early version to try. Tookie has been in the App Store since December 14, 2026, and it works on iPhone.
+
+The Android app is planned for 2027. We don’t have a confirmed date, so we won’t give you a month that we might have to move later. When there is one, you’ll see it here first.
+
+Where you can use Tookie
+Phone | Today | Where to get it
+iPhone | Available | App Store
+Android | Planned for 2027, no confirmed date | Google Play, when it’s out
+
+### How the Android waitlist works
+
+1. Leave your email: Type it in the box on this page. You don’t need an account and it doesn’t commit you to anything.
+2. We keep it on its own list: It is used only for the Android notice. We don’t share it and we don’t send you advertising.
+3. You get one email: It goes out the day Tookie for Android is released, with the link to Google Play. After that we delete your address.
+
+If you want us to delete your email before that, write to us from the same address. The details are in the privacy policy.
+
+### What is Tookie?
+
+Tookie is an expense tracker and budget app that helps you think twice before you buy. This is what it does on iPhone today:
+
+- It turns a price into hours of your work. Should I buy it? shows how long you would work to pay for something, so you decide with that number in front of you.
+- It tracks expenses without your bank. You log each one in seconds, in any of 38 currencies. See how the expense tracker works.
+- It reads receipts. You take a photo and the receipt scanner fills in the store, the amount, the category and the date for you to check.
+- It keeps your limits and goals in view. You set budgets by category and follow your savings goals.
+- It comes with Nara. She is the helper who keeps you company in the app, and she never scolds you.
+
+We haven’t announced which of these tools the first Android version will include. Some of them, such as Shopping block, rely on parts of the iPhone that work differently on Android.
+
+### Found a “Tookie” app or APK for Android?
+
+It isn’t ours. Until this page says otherwise, any app or file that presents itself as the Android version of Tookie does not come from us. Don’t install it, and don’t type your email, a password or a card number into it.
+
+When the real one is out, you’ll find the link to Google Play here, on tookieapps.com, and in the email we send to the waitlist.
+
+### What you can use on your Android phone today
+
+This website works in any browser, and its calculators are free and don’t ask for an account. A few to start with:
+
+- Hours of work calculator: how long you work to pay for something.
+- Small expenses calculator: what a daily coffee adds up to in a year.
+- 50/30/20 calculator: a simple way to split your paycheck.
+- Savings goal calculator: how much to put aside each month to get there.
+
+If you want a method while you wait, start with how to track your expenses. A notebook or a spreadsheet is enough.
+
+### When is Tookie for Android coming out?
+
+In 2027. There is no confirmed date yet. The people on the waitlist get an email the day it’s out.
+
+### Is Tookie on Google Play?
+
+Not yet. Today Tookie is only in the App Store, for iPhone. When the Android app is released, the link to Google Play will be on this page.
+
+### Is there a Tookie APK to download?
+
+No. We don’t publish any APK. If you find one with our name, it isn’t ours and it’s better not to install it.
+
+### Will Tookie for Android be free?
+
+We haven’t announced the plans for Android. On iPhone, Tookie is free to start and Tookie+ is an optional paid plan.
+
+### Can I try Tookie on Android before it’s out?
+
+There is no test version open right now. If that changes, we’ll say so on this page.
+
+### What do you do with my email?
+
+We use it only to tell you that Tookie is out on Android. It’s one email, and then we delete your address. We don’t share it with anyone.
 
 ## Everything Tookie does, and what’s free
 
@@ -25760,7 +25842,7 @@ Muchas de estas herramientas se inspiran en investigación publicada sobre cómo
 Una descripción justa incluye los límites. Si alguno de estos es importante para vos, Tookie no es la app indicada, y conviene saberlo ahora.
 
 - No se conecta al banco. Tookie no se conecta a tu banco, a tus tarjetas ni a billeteras virtuales, y no importa movimientos por su cuenta. Cada uno lo cargás vos.
-- Solo para iPhone. No hay versión para otros teléfonos, tabletas ni computadoras.
+- Solo para iPhone. Hoy no hay versión para otros teléfonos, tabletas ni computadoras. Tookie para Android está previsto para 2027, sin fecha confirmada.
 - No mueve dinero. No guarda dinero, no paga cuentas, no cancela suscripciones por vos, no presta ni da puntajes de crédito.
 - No orienta sobre inversiones ni impuestos. No sigue inversiones con precios en vivo, y sus proyecciones son estimaciones. Tookie no da asesoramiento financiero.
 - No frena una compra. El Bloqueo de compras pone en pausa apps de tu iPhone, no sitios web ni pagos.
@@ -25857,7 +25939,7 @@ Desde la app, en Perfil → Eliminar cuenta. Es permanente: se borran tu cuenta 
 
 #### ¿En qué teléfonos funciona Tookie?
 
-Tookie es una app para iPhone. Se distribuye solo por el App Store.
+Tookie es una app para iPhone. Se distribuye solo por el App Store. Tookie para Android está previsto para 2027, sin fecha confirmada: te podés anotar en la lista de espera.
 
 #### ¿En qué idiomas y monedas funciona?
 
@@ -25994,6 +26076,84 @@ Sí. Cada gasto o ingreso se guarda en su moneda, entre 38, y los totales se pas
 #### ¿Cómo pido ayuda?
 
 Escribí a support@tookieapps.com, o usá el formulario «Escribinos» dentro de la app, en Perfil.
+
+## Tookie para Android llega en 2027
+
+https://tookieapps.com/es/android/
+
+Tookie todavía no está disponible para Android. La app está prevista para 2027 y no hay fecha confirmada. Hoy Tookie, la app de gastos que te muestra un precio en horas de tu trabajo, está solo en iPhone. Si dejás tu correo en esta página, te escribimos una sola vez, el día que salga en Google Play.
+
+### ¿Tookie está disponible hoy para Android?
+
+Todavía no. No hay una app de Tookie en Google Play, ni un APK para instalar, ni una versión para probar antes. Tookie está en el App Store desde el 14 de diciembre de 2026 y funciona en iPhone.
+
+La app para Android está prevista para 2027. No tenemos una fecha confirmada, así que preferimos no decirte un mes que después haya que cambiar. Cuando la haya, la vas a ver primero acá.
+
+Dónde podés usar Tookie
+Teléfono | Hoy | De dónde se baja
+iPhone | Disponible | App Store
+Android | Previsto para 2027, sin fecha confirmada | Google Play, cuando salga
+
+### Cómo funciona la lista de espera de Android
+
+1. Dejás tu correo: Lo escribís en el campo de esta página. No hace falta una cuenta y no te compromete a nada.
+2. Lo guardamos en una lista aparte: Se usa solo para el aviso de Android. No lo compartimos con nadie y no te mandamos publicidad.
+3. Recibís un solo correo: Sale el día que Tookie llegue a Android, con el link a Google Play. Después borramos tu dirección.
+
+Si querés que borremos tu correo antes, escribinos desde esa misma dirección. Los detalles están en la política de privacidad.
+
+### ¿Qué es Tookie?
+
+Tookie es una app para llevar tus gastos y tus presupuestos que te ayuda a pensarlo dos veces antes de comprar. Esto es lo que hace hoy en iPhone:
+
+- Pasa un precio a horas de tu trabajo. ¿Lo compro? te muestra cuánto tendrías que trabajar para pagar algo, y vos decidís con ese número adelante.
+- Lleva tus gastos sin tu banco. Cargás cada uno en segundos, en cualquiera de 38 monedas. Mirá cómo funciona el control de gastos.
+- Lee tickets. Sacás una foto y el escáner de tickets completa el comercio, el monto, la categoría y la fecha para que los revises.
+- Tiene a la vista tus límites y tus metas. Ponés presupuestos por categoría y seguís tus metas de ahorro.
+- Viene con Nara. Es la ayudante que te acompaña en la app, y nunca te reta.
+
+Todavía no anunciamos cuáles de estas herramientas va a traer la primera versión para Android. Algunas, como el Bloqueo de compras, usan partes del iPhone que en Android funcionan de otra manera.
+
+### ¿Encontraste una app o un APK de «Tookie» para Android?
+
+No es nuestro. Mientras esta página no diga otra cosa, cualquier app o archivo que se presente como la versión de Tookie para Android no es nuestro. No lo instales, y no escribas ahí tu correo, una contraseña ni el número de una tarjeta.
+
+Cuando salga la de verdad, vas a encontrar el link a Google Play acá, en tookieapps.com, y en el correo que le mandamos a la lista de espera.
+
+### Qué podés usar hoy en tu Android
+
+Esta web funciona en cualquier navegador, y sus calculadoras son gratis y no piden una cuenta. Algunas para empezar:
+
+- Calculadora de horas de trabajo: cuánto trabajás para pagar algo.
+- Calculadora de gastos hormiga: cuánto suma en un año un café por día.
+- Calculadora 50/30/20: una forma simple de repartir tu sueldo.
+- Calculadora de meta de ahorro: cuánto separar por mes para llegar.
+
+Si querés un método mientras esperás, empezá por cómo llevar el control de tus gastos. Alcanza con un cuaderno o una planilla.
+
+### ¿Cuándo sale Tookie para Android?
+
+En 2027. Todavía no hay fecha confirmada. Quienes están en la lista de espera reciben un correo el día que salga.
+
+### ¿Tookie está en Google Play?
+
+Todavía no. Hoy Tookie está solo en el App Store, para iPhone. Cuando salga la app para Android, el link a Google Play va a estar en esta página.
+
+### ¿Hay un APK de Tookie para descargar?
+
+No. No publicamos ningún APK. Si encontrás uno con nuestro nombre, no es nuestro y conviene no instalarlo.
+
+### ¿Tookie para Android va a ser gratis?
+
+Todavía no anunciamos los planes para Android. En iPhone, Tookie es gratis para empezar y Tookie+ es un plan pago opcional.
+
+### ¿Puedo probar Tookie en Android antes de que salga?
+
+Por ahora no hay una versión de prueba abierta. Si eso cambia, lo vamos a decir en esta página.
+
+### ¿Qué hacen con mi correo?
+
+Lo usamos solo para avisarte que Tookie salió en Android. Es un solo correo, y después borramos tu dirección. No lo compartimos con nadie.
 
 ## Todo lo que hace Tookie, y qué es gratis
 
