@@ -401,12 +401,17 @@
     var enteros = !!o.enteros;
     var esp = o.junto ? '' : ' ';
     var entre = o.junto && o.junto !== '2' ? '' : ' ';
+    // Cada formato se arma una sola vez: crear un Intl.NumberFormat es lento y se usan siempre los mismos.
+    var formatos = {};
     var nf = function (opciones) {
+      var clave = JSON.stringify(opciones);
+      if (formatos[clave]) return formatos[clave];
       try {
-        return new Intl.NumberFormat(locale, opciones);
+        formatos[clave] = new Intl.NumberFormat(locale, opciones);
       } catch (error) {
-        return new Intl.NumberFormat(undefined, opciones);
+        formatos[clave] = new Intl.NumberFormat(undefined, opciones);
       }
+      return formatos[clave];
     };
     var df = function (opciones) {
       try {
@@ -828,6 +833,42 @@
       horasAnio: horas * 52,
       real: real,
       menos: real === null ? null : saturar(porHora - real),
+    };
+  }
+
+  /**
+   * F.29 · Un cobro, visto por hora, día, semana, cada dos semanas, mes y año (páginas de números, 27/12/2026).
+   * e = { monto, cada: 'hora'|'dia'|'semana'|'quincena'|'mes', horas (por semana), dias (por semana, 5 si falta),
+   *       recargo? (% de la hora extra), extra? (horas extra por semana) }.
+   * Año de 52 semanas: cobrar cada dos semanas son 26 cobros, no 24.
+   */
+  var CADA_COBRO = ['hora', 'dia', 'semana', 'quincena', 'mes'];
+  function cobro(e) {
+    if (!positivo(e.monto) || !positivo(e.horas)) return null;
+    var cada = CADA_COBRO.indexOf(e.cada) >= 0 ? e.cada : 'mes';
+    var horas = Math.min(168, e.horas);
+    var dias = positivo(e.dias) ? Math.min(7, e.dias) : 5;
+    var veces = { hora: horas * 52, dia: dias * 52, semana: 52, quincena: 26, mes: 12 }[cada];
+    var anual = saturar(e.monto * veces);
+    var porHora = saturar(anual / (horas * 52));
+    var recargo = positivo(e.recargo) ? Math.min(1000, e.recargo) : 0;
+    var extra = positivo(e.extra) ? Math.min(168, e.extra) : 0;
+    var horaExtra = recargo > 0 || extra > 0 ? saturar(porHora * (1 + recargo / 100)) : null;
+    return {
+      cada: cada,
+      horas: horas,
+      dias: dias,
+      porHora: porHora,
+      porDia: saturar(anual / (dias * 52)),
+      porSemana: saturar(anual / 52),
+      porQuincena: saturar(anual / 26),
+      porMes: saturar(anual / 12),
+      porAnio: anual,
+      recargo: recargo,
+      extra: extra,
+      horaExtra: horaExtra,
+      semanaExtra: extra > 0 ? saturar(horaExtra * extra) : null,
+      semanaTotal: extra > 0 ? saturar(anual / 52 + horaExtra * extra) : null,
     };
   }
 
@@ -1506,6 +1547,25 @@
         html += linea('', frase(T.rMenos, { monto: F.monto(r.menos) }));
       }
       html += linea('nota', frase(T.supuestoHoras, { horas: F.numero(r.horasAnio) }));
+      return html;
+    },
+  };
+
+  DEF.cobro = {
+    estado: function (v, F) {
+      return { monto: F.leer(v.monto), cada: CADA_COBRO.indexOf(v.cada) >= 0 ? v.cada : 'mes', horas: F.leer(v.horasSemana), dias: F.leer(v.diasSemana), recargo: F.leer(v.recargo), extra: F.leer(v.horasExtra) };
+    },
+    calcular: cobro,
+    vista: function (e, T, F) {
+      var r = cobro(e);
+      if (!r) return vacio(T);
+      // Con hora extra, eso es lo que se vino a buscar: va primero.
+      var html = r.horaExtra === null ? '' : linea('principal', frase(T.rExtra, { monto: F.monto(r.horaExtra) }));
+      if (r.semanaExtra !== null) html += linea('', frase(T.rSemanaExtra, { horas: F.numero(r.extra, 1), monto: F.monto(r.semanaExtra), total: F.monto(r.semanaTotal) }));
+      html += linea(r.horaExtra === null ? 'principal' : '', frase(T.rAnio, { monto: F.monto(r.porAnio) }));
+      var partes = [['mes', T.rMes, r.porMes], ['quincena', T.rQuincena, r.porQuincena], ['semana', T.rSemana, r.porSemana], ['dia', T.rDia, r.porDia], ['hora', T.rHora, r.porHora]];
+      for (var i = 0; i < partes.length; i += 1) if (partes[i][0] !== r.cada) html += linea('', frase(partes[i][1], { monto: F.monto(partes[i][2]) }));
+      html += linea('nota', frase(T.supuesto, { horas: F.numero(r.horas, 1), dias: F.numero(r.dias, 1) }));
       return html;
     },
   };
@@ -2301,6 +2361,108 @@
   EJEMPLOS.presupuestoMensual.it = { ingreso: 3000, gastos: { cVivienda: 900, cServicios: 120, cSuper: 330, cTransporte: 150, cSeguros: 75, cDeudas: 75, cSalidas: 225, cSuscripciones: 75, cCompras: 190, cOtros: 110, cAhorro: 450 } };
   EJEMPLOS.presupuestoMensual.ko = { ingreso: 5600000, gastos: { cVivienda: 1680000, cServicios: 210000, cSuper: 630000, cTransporte: 280000, cSeguros: 140000, cDeudas: 140000, cSalidas: 420000, cSuscripciones: 140000, cCompras: 350000, cOtros: 210000, cAhorro: 840000 } };
 
+  // Neerlandés, polaco y turco (27/12/2026): los números del inglés en euros (× 1), eslotis (× 4) y liras (× 40), con
+  // los nombres traducidos. Los arma un programa; las páginas traducidas usan estos números.
+  EJEMPLOS.horas.nl = { precio: 120, pago: 28.13, modo: 'hora' };
+  EJEMPLOS.horas.pl = { precio: 480, pago: 112.5, modo: 'hora' };
+  EJEMPLOS.horas.tr = { precio: 4800, pago: 1125, modo: 'hora' };
+  EJEMPLOS.deudas.nl = { deudas: [{ nombre: 'Creditcard', saldo: 4800, tasaAnual: 24.99, pagoMinimo: 144 }, { nombre: 'Klantenkaart', saldo: 900, tasaAnual: 19.99, pagoMinimo: 35 }, { nombre: 'Autolening', saldo: 9500, tasaAnual: 7.9, pagoMinimo: 285 }], extra: 100, orden: 'avalancha' };
+  EJEMPLOS.deudas.pl = { deudas: [{ nombre: 'Karta kredytowa', saldo: 19200, tasaAnual: 24.99, pagoMinimo: 576 }, { nombre: 'Karta sklepowa', saldo: 3600, tasaAnual: 19.99, pagoMinimo: 140 }, { nombre: 'Kredyt na auto', saldo: 38000, tasaAnual: 7.9, pagoMinimo: 1140 }], extra: 400, orden: 'avalancha' };
+  EJEMPLOS.deudas.tr = { deudas: [{ nombre: 'Kredi kartı', saldo: 192000, tasaAnual: 24.99, pagoMinimo: 5760 }, { nombre: 'Mağaza kartı', saldo: 36000, tasaAnual: 19.99, pagoMinimo: 1400 }, { nombre: 'Araç kredisi', saldo: 380000, tasaAnual: 7.9, pagoMinimo: 11400 }], extra: 4000, orden: 'avalancha' };
+  EJEMPLOS.hormiga.nl = { monto: 6.5, veces: 5, pago: 28.13, modo: 'hora', anios: 10, tasa: 10 };
+  EJEMPLOS.hormiga.pl = { monto: 26, veces: 5, pago: 112.5, modo: 'hora', anios: 10, tasa: 10 };
+  EJEMPLOS.hormiga.tr = { monto: 260, veces: 5, pago: 1125, modo: 'hora', anios: 10, tasa: 10 };
+  EJEMPLOS.oportunidad.nl = { precio: 120, anios: 20, tasa: 10 };
+  EJEMPLOS.oportunidad.pl = { precio: 480, anios: 20, tasa: 10 };
+  EJEMPLOS.oportunidad.tr = { precio: 4800, anios: 20, tasa: 10 };
+  EJEMPLOS.suscripciones.nl = { filas: [{ nombre: 'Video', precio: 15.49, cada: 'mes' }, { nombre: 'Muziek', precio: 11.99, cada: 'mes' }, { nombre: 'Cloudopslag', precio: 2.99, cada: 'mes' }, { nombre: 'Sportschool', precio: 35, cada: 'mes' }, { nombre: 'Een app', precio: 59.99, cada: 'anio' }], pago: 28.13, modo: 'hora' };
+  EJEMPLOS.suscripciones.pl = { filas: [{ nombre: 'Wideo', precio: 61.96, cada: 'mes' }, { nombre: 'Muzyka', precio: 47.96, cada: 'mes' }, { nombre: 'Dysk w chmurze', precio: 11.96, cada: 'mes' }, { nombre: 'Siłownia', precio: 140, cada: 'mes' }, { nombre: 'Aplikacja', precio: 239.96, cada: 'anio' }], pago: 112.52, modo: 'hora' };
+  EJEMPLOS.suscripciones.tr = { filas: [{ nombre: 'Video', precio: 619.6, cada: 'mes' }, { nombre: 'Müzik', precio: 479.6, cada: 'mes' }, { nombre: 'Bulut depolama', precio: 119.6, cada: 'mes' }, { nombre: 'Spor salonu', precio: 1400, cada: 'mes' }, { nombre: 'Bir uygulama', precio: 2399.6, cada: 'anio' }], pago: 1125.2, modo: 'hora' };
+  EJEMPLOS.metaAhorro.nl = { meta: 2400, ahorrado: 300, modo: 'fecha', meses: 10, porMes: 210, saltear: 12 };
+  EJEMPLOS.metaAhorro.pl = { meta: 9600, ahorrado: 1200, modo: 'fecha', meses: 10, porMes: 840, saltear: 48 };
+  EJEMPLOS.metaAhorro.tr = { meta: 96000, ahorrado: 12000, modo: 'fecha', meses: 10, porMes: 8400, saltear: 480 };
+  EJEMPLOS.costoUso.nl = { a: { precio: 180, usos: 90 }, b: { precio: 60, usos: 12 } };
+  EJEMPLOS.costoUso.pl = { a: { precio: 720, usos: 90 }, b: { precio: 240, usos: 12 } };
+  EJEMPLOS.costoUso.tr = { a: { precio: 7200, usos: 90 }, b: { precio: 2400, usos: 12 } };
+  EJEMPLOS.espera.nl = { precio: 120, pago: 28.13, modo: 'hora' };
+  EJEMPLOS.espera.pl = { precio: 480, pago: 112.5, modo: 'hora' };
+  EJEMPLOS.espera.tr = { precio: 4800, pago: 1125, modo: 'hora' };
+  EJEMPLOS.reglasNoComprar.nl = { duracion: 'mes', puedo: [0, 1, 2, 3, 4], pausa: [0, 1, 3], pases: 1, tentacion: 0, destino: 'Mijn reispot' };
+  EJEMPLOS.reglasNoComprar.pl = { duracion: 'mes', puedo: [0, 1, 2, 3, 4], pausa: [0, 1, 3], pases: 1, tentacion: 0, destino: 'Na moją podróż' };
+  EJEMPLOS.reglasNoComprar.tr = { duracion: 'mes', puedo: [0, 1, 2, 3, 4], pausa: [0, 1, 3], pases: 1, tentacion: 0, destino: 'Seyahat birikimim' };
+  EJEMPLOS.regla503020.nl = { ingreso: 4000, reparto: '50-30-20' };
+  EJEMPLOS.regla503020.pl = { ingreso: 16000, reparto: '50-30-20' };
+  EJEMPLOS.regla503020.tr = { ingreso: 160000, reparto: '50-30-20' };
+  EJEMPLOS.fondoEmergencia.nl = { gastos: 2500, meses: 6, ahorrado: 1000, porMes: 300 };
+  EJEMPLOS.fondoEmergencia.pl = { gastos: 10000, meses: 6, ahorrado: 4000, porMes: 1200 };
+  EJEMPLOS.fondoEmergencia.tr = { gastos: 100000, meses: 6, ahorrado: 40000, porMes: 12000 };
+  EJEMPLOS.interesCompuesto.nl = { capital: 1000, aporte: 100, tasa: 7, anios: 20 };
+  EJEMPLOS.interesCompuesto.pl = { capital: 4000, aporte: 400, tasa: 7, anios: 20 };
+  EJEMPLOS.interesCompuesto.tr = { capital: 40000, aporte: 4000, tasa: 7, anios: 20 };
+  EJEMPLOS.sueldoHora.nl = { sueldo: 52000, cada: 'anio', horas: 40, viaje: 5 };
+  EJEMPLOS.sueldoHora.pl = { sueldo: 208000, cada: 'anio', horas: 40, viaje: 5 };
+  EJEMPLOS.sueldoHora.tr = { sueldo: 2080000, cada: 'anio', horas: 40, viaje: 5 };
+  EJEMPLOS.alquiler.nl = { ingreso: 5000, alquiler: 1400, deposito: 1, otros: 600 };
+  EJEMPLOS.alquiler.pl = { ingreso: 20000, alquiler: 5600, deposito: 1, otros: 2400 };
+  EJEMPLOS.alquiler.tr = { ingreso: 200000, alquiler: 56000, deposito: 1, otros: 24000 };
+  EJEMPLOS.patrimonioNeto.nl = { aEfectivo: 2500, aAhorro: 8000, aInversiones: 15000, aAuto: 9000, dAuto: 6000, dPrestamos: 18000, dTarjetas: 1200 };
+  EJEMPLOS.patrimonioNeto.pl = { aEfectivo: 10000, aAhorro: 32000, aInversiones: 60000, aAuto: 36000, dAuto: 24000, dPrestamos: 72000, dTarjetas: 4800 };
+  EJEMPLOS.patrimonioNeto.tr = { aEfectivo: 100000, aAhorro: 320000, aInversiones: 600000, aAuto: 360000, dAuto: 240000, dPrestamos: 720000, dTarjetas: 48000 };
+  EJEMPLOS.tasaAhorro.nl = { ingreso: 4000, ahorro: 400, objetivo: 20 };
+  EJEMPLOS.tasaAhorro.pl = { ingreso: 16000, ahorro: 1600, objetivo: 20 };
+  EJEMPLOS.tasaAhorro.tr = { ingreso: 160000, ahorro: 16000, objetivo: 20 };
+  EJEMPLOS.presupuestoMensual.nl = { ingreso: 4000, gastos: { cVivienda: 1200, cServicios: 150, cSuper: 450, cTransporte: 200, cSeguros: 100, cDeudas: 100, cSalidas: 300, cSuscripciones: 100, cCompras: 250, cOtros: 150, cAhorro: 600 } };
+  EJEMPLOS.presupuestoMensual.pl = { ingreso: 16000, gastos: { cVivienda: 4800, cServicios: 600, cSuper: 1800, cTransporte: 800, cSeguros: 400, cDeudas: 400, cSalidas: 1200, cSuscripciones: 400, cCompras: 1000, cOtros: 600, cAhorro: 2400 } };
+  EJEMPLOS.presupuestoMensual.tr = { ingreso: 160000, gastos: { cVivienda: 48000, cServicios: 6000, cSuper: 18000, cTransporte: 8000, cSeguros: 4000, cDeudas: 4000, cSalidas: 12000, cSuscripciones: 4000, cCompras: 10000, cOtros: 6000, cAhorro: 24000 } };
+  EJEMPLOS.gastoDiario.nl = { ingreso: 4000, fijos: 1900, ahorro: 400, gastado: 700, dias: 16 };
+  EJEMPLOS.gastoDiario.pl = { ingreso: 16000, fijos: 7600, ahorro: 1600, gastado: 2800, dias: 16 };
+  EJEMPLOS.gastoDiario.tr = { ingreso: 160000, fijos: 76000, ahorro: 16000, gastado: 28000, dias: 16 };
+  EJEMPLOS.dividirGastos.nl = { nombreA: 'Daan', ingresoA: 6000, nombreB: 'Sophie', ingresoB: 4000, gastos: 3000 };
+  EJEMPLOS.dividirGastos.pl = { nombreA: 'Ola', ingresoA: 24000, nombreB: 'Kuba', ingresoB: 16000, gastos: 12000 };
+  EJEMPLOS.dividirGastos.tr = { nombreA: 'Elif', ingresoA: 240000, nombreB: 'Mert', ingresoB: 160000, gastos: 120000 };
+  EJEMPLOS.inflacion.nl = { monto: 1000, tasa: 3, cada: 'anio', anios: 10 };
+  EJEMPLOS.inflacion.pl = { monto: 4000, tasa: 3, cada: 'anio', anios: 10 };
+  EJEMPLOS.inflacion.tr = { monto: 40000, tasa: 3, cada: 'anio', anios: 10 };
+  EJEMPLOS.fire.nl = { gastos: 40000, retiro: 4, ahorrado: 50000, aporte: 1500, tasa: 5 };
+  EJEMPLOS.fire.pl = { gastos: 160000, retiro: 4, ahorrado: 200000, aporte: 6000, tasa: 5 };
+  EJEMPLOS.fire.tr = { gastos: 1600000, retiro: 4, ahorrado: 2000000, aporte: 60000, tasa: 5 };
+  EJEMPLOS.deudaTarjeta.nl = { saldo: 5000, tasa: 22, pago: 200 };
+  EJEMPLOS.deudaTarjeta.pl = { saldo: 20000, tasa: 22, pago: 800 };
+  EJEMPLOS.deudaTarjeta.tr = { saldo: 200000, tasa: 22, pago: 8000 };
+  EJEMPLOS.cuotasContado.nl = { contado: 1140, cuotas: 12, cuota: 100, tasa: 3, cada: 'anio' };
+  EJEMPLOS.cuotasContado.pl = { contado: 4560, cuotas: 12, cuota: 400, tasa: 3, cada: 'anio' };
+  EJEMPLOS.cuotasContado.tr = { contado: 45600, cuotas: 12, cuota: 4000, tasa: 3, cada: 'anio' };
+  EJEMPLOS.autoAccesible.nl = { ingreso: 6000, entrada: 4000, tasa: 7, plazo: 48, otros: 250 };
+  EJEMPLOS.autoAccesible.pl = { ingreso: 24000, entrada: 16000, tasa: 7, plazo: 48, otros: 1000 };
+  EJEMPLOS.autoAccesible.tr = { ingreso: 240000, entrada: 160000, tasa: 7, plazo: 48, otros: 10000 };
+  EJEMPLOS.sinkingFunds.nl = { filas: [{ nombre: 'Autoverzekering', monto: 1200, meses: 6 }, { nombre: 'Cadeaus voor de feestdagen', monto: 600, meses: 12 }, { nombre: 'Vakantie', monto: 2400, meses: 8, ahorrado: 400 }, { nombre: 'Autoreparaties', monto: 800, meses: 12 }] };
+  EJEMPLOS.sinkingFunds.pl = { filas: [{ nombre: 'Ubezpieczenie auta', monto: 4800, meses: 6 }, { nombre: 'Prezenty świąteczne', monto: 2400, meses: 12 }, { nombre: 'Wakacje', monto: 9600, meses: 8, ahorrado: 1600 }, { nombre: 'Naprawy auta', monto: 3200, meses: 12 }] };
+  EJEMPLOS.sinkingFunds.tr = { filas: [{ nombre: 'Araba sigortası', monto: 48000, meses: 6 }, { nombre: 'Yılbaşı hediyeleri', monto: 24000, meses: 12 }, { nombre: 'Tatil', monto: 96000, meses: 8, ahorrado: 16000 }, { nombre: 'Araba tamiri', monto: 32000, meses: 12 }] };
+  EJEMPLOS.presupuestoViaje.nl = { pasajes: 1200, alojamiento: 1050, porDia: 75, dias: 7, personas: 2, colchon: 10, ahorrado: 630, meses: 6 };
+  EJEMPLOS.presupuestoViaje.pl = { pasajes: 4800, alojamiento: 4200, porDia: 300, dias: 7, personas: 2, colchon: 10, ahorrado: 2520, meses: 6 };
+  EJEMPLOS.presupuestoViaje.tr = { pasajes: 48000, alojamiento: 42000, porDia: 3000, dias: 7, personas: 2, colchon: 10, ahorrado: 25200, meses: 6 };
+  EJEMPLOS.duracionAhorros.nl = { ahorros: 12000, gastos: 3200, ingresos: 800, recorte: 400 };
+  EJEMPLOS.duracionAhorros.pl = { ahorros: 48000, gastos: 12800, ingresos: 3200, recorte: 1600 };
+  EJEMPLOS.duracionAhorros.tr = { ahorros: 480000, gastos: 128000, ingresos: 32000, recorte: 16000 };
+  EJEMPLOS.descuento.nl = { precio: 120, tipo: 'porcentaje', pct1: 20, pct2: 10, impuesto: 8, pago: 28.13, modo: 'hora' };
+  EJEMPLOS.descuento.pl = { precio: 480, tipo: 'porcentaje', pct1: 20, pct2: 10, impuesto: 8, pago: 112.5, modo: 'hora' };
+  EJEMPLOS.descuento.tr = { precio: 4800, tipo: 'porcentaje', pct1: 20, pct2: 10, impuesto: 8, pago: 1125, modo: 'hora' };
+
+  // Páginas de números, segunda tanda (27/12/2026): cuánto es un cobro por año. Montos redondos de cada idioma.
+  EJEMPLOS.cobro = {
+    en: { monto: 5000, cada: 'mes', horas: 40, dias: 5 },
+    es: { monto: 12000, cada: 'mes', horas: 40, dias: 5 },
+    pt: { monto: 3000, cada: 'mes', horas: 44, dias: 5 },
+    de: { monto: 3000, cada: 'mes', horas: 40, dias: 5 },
+    ja: { monto: 250000, cada: 'mes', horas: 40, dias: 5 },
+    fr: { monto: 2000, cada: 'mes', horas: 35, dias: 5 },
+    it: { monto: 1500, cada: 'mes', horas: 40, dias: 5 },
+    ko: { monto: 3000000, cada: 'mes', horas: 40, dias: 5 },
+    nl: { monto: 3000, cada: 'mes', horas: 40, dias: 5 },
+    pl: { monto: 6000, cada: 'mes', horas: 40, dias: 5 },
+    tr: { monto: 50000, cada: 'mes', horas: 45, dias: 5 },
+  };
+
   // ───────────────────────────── En el navegador ─────────────────────────────
 
   function valoresDe(form) {
@@ -2448,7 +2610,7 @@
     TASA_INICIAL: TASA_INICIAL,
     ANIOS_INICIAL: ANIOS_INICIAL,
     TOPE_MESES: TOPE_MESES,
-    IDS: ['horas', 'deudas', 'hormiga', 'oportunidad', 'suscripciones', 'metaAhorro', 'costoUso', 'espera', 'reglasNoComprar', 'regla503020', 'fondoEmergencia', 'interesCompuesto', 'sueldoHora', 'alquiler', 'patrimonioNeto', 'tasaAhorro', 'presupuestoMensual', 'gastoDiario', 'dividirGastos', 'inflacion', 'fire', 'deudaTarjeta', 'cuotasContado', 'autoAccesible', 'sinkingFunds', 'presupuestoViaje', 'duracionAhorros', 'descuento'],
+    IDS: ['horas', 'deudas', 'hormiga', 'oportunidad', 'suscripciones', 'metaAhorro', 'costoUso', 'espera', 'reglasNoComprar', 'regla503020', 'fondoEmergencia', 'interesCompuesto', 'sueldoHora', 'alquiler', 'patrimonioNeto', 'tasaAhorro', 'presupuestoMensual', 'gastoDiario', 'dividirGastos', 'inflacion', 'fire', 'deudaTarjeta', 'cuotasContado', 'autoAccesible', 'sinkingFunds', 'presupuestoViaje', 'duracionAhorros', 'descuento', 'cobro'],
     EJEMPLOS: EJEMPLOS,
     DEF: DEF,
     // cuentas puras
@@ -2493,6 +2655,8 @@
     presupuestoViaje: presupuestoViaje,
     duracionAhorros: duracionAhorros,
     descuento: descuento,
+    cobro: cobro,
+    CADA_COBRO: CADA_COBRO,
     TIPOS_DESCUENTO: TIPOS_DESCUENTO,
     ACTIVOS: ACTIVOS,
     PASIVOS: PASIVOS,
