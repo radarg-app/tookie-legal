@@ -378,17 +378,17 @@ Datos clave (Español):
 
 ## Every page, by language
 
-- [llms-en.txt](https://tookieapps.com/llms-en.txt): 1548 pages in English, each with its short answer.
-- [llms-es.txt](https://tookieapps.com/llms-es.txt): 1548 pages in Spanish, each with its short answer.
-- [llms-pt.txt](https://tookieapps.com/llms-pt.txt): 1548 pages in Portuguese, each with its short answer.
-- [llms-de.txt](https://tookieapps.com/llms-de.txt): 1548 pages in German, each with its short answer.
-- [llms-ja.txt](https://tookieapps.com/llms-ja.txt): 1548 pages in Japanese, each with its short answer.
-- [llms-fr.txt](https://tookieapps.com/llms-fr.txt): 1548 pages in French, each with its short answer.
-- [llms-it.txt](https://tookieapps.com/llms-it.txt): 1548 pages in Italian, each with its short answer.
-- [llms-ko.txt](https://tookieapps.com/llms-ko.txt): 1548 pages in Korean, each with its short answer.
-- [llms-nl.txt](https://tookieapps.com/llms-nl.txt): 1548 pages in Dutch, each with its short answer.
-- [llms-pl.txt](https://tookieapps.com/llms-pl.txt): 1548 pages in Polish, each with its short answer.
-- [llms-tr.txt](https://tookieapps.com/llms-tr.txt): 1548 pages in Turkish, each with its short answer.
+- [llms-en.txt](https://tookieapps.com/llms-en.txt): 1648 pages in English, each with its short answer.
+- [llms-es.txt](https://tookieapps.com/llms-es.txt): 1648 pages in Spanish, each with its short answer.
+- [llms-pt.txt](https://tookieapps.com/llms-pt.txt): 1648 pages in Portuguese, each with its short answer.
+- [llms-de.txt](https://tookieapps.com/llms-de.txt): 1648 pages in German, each with its short answer.
+- [llms-ja.txt](https://tookieapps.com/llms-ja.txt): 1648 pages in Japanese, each with its short answer.
+- [llms-fr.txt](https://tookieapps.com/llms-fr.txt): 1648 pages in French, each with its short answer.
+- [llms-it.txt](https://tookieapps.com/llms-it.txt): 1648 pages in Italian, each with its short answer.
+- [llms-ko.txt](https://tookieapps.com/llms-ko.txt): 1648 pages in Korean, each with its short answer.
+- [llms-nl.txt](https://tookieapps.com/llms-nl.txt): 1648 pages in Dutch, each with its short answer.
+- [llms-pl.txt](https://tookieapps.com/llms-pl.txt): 1648 pages in Polish, each with its short answer.
+- [llms-tr.txt](https://tookieapps.com/llms-tr.txt): 1648 pages in Turkish, each with its short answer.
 
 ## Press
 
