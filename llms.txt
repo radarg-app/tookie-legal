@@ -394,6 +394,13 @@ Datos clave (Español):
 
 - [Press kit](https://tookieapps.com/press/): Facts, screenshots, the app icon and art of Nara for writing about Tookie, the iPhone expense tracker that helps you think twice before you buy.
 
+## Country guides
+
+- [Money guides for the United States](https://tookieapps.com/us/): Plain guides on the money topics that only exist in the United States: paychecks, credit scores, medical bills, taxes, benefits and more. Full list: https://tookieapps.com/llms-us.txt
+- [Money guides for the United Kingdom](https://tookieapps.com/uk/): Plain guides on the money topics that only exist in the UK: council tax, payslips, energy bills, Universal Credit, ISAs and more. Full list: https://tookieapps.com/llms-uk.txt
+- [日本のお金ガイド：制度・税金・支払い](https://tookieapps.com/ja/japan/): 年末調整、ふるさと納税、国民健康保険、ポイ活、引き落としなど、日本ならではのお金の疑問をやさしく解説するガイド集です。 Full list: https://tookieapps.com/llms-japan.txt
+- [Geld-Ratgeber für Deutschland](https://tookieapps.com/de/deutschland/): Verständliche Ratgeber zu Geldthemen, die es so nur in Deutschland gibt: Rundfunkbeitrag, Nebenkosten, Schufa, Steuern, Verträge und mehr. Full list: https://tookieapps.com/llms-germany.txt
+
 ## Optional
 
 - [Full text of the site (llms-full.txt)](https://tookieapps.com/llms-full.txt)
